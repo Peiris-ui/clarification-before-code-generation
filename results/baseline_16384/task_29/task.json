@@ -1,0 +1,6 @@
+{
+  "task_id": 29,
+  "original_mceval_id": "Common Lisp/3",
+  "prompt": "from typing import List\n\ndef parse_date(date_str: str) -> List[int]:\n    \"\"\"Parse a date string in the format 'DD MMM YYYY' and return a list [day, month, year].\n\n    Example:\n    >>> parse_date(\"16 Aug 1980\")\n    [16, 8, 1980]\n    \"\"\"",
+  "tests": "def check(candidate):\n    assert candidate(\"16 Aug 1980\") == [16, 8, 1980]\n    assert candidate(\"1 Jan 2023\") == [1, 1, 2023]\n    assert candidate(\"25 Dec 1999\") == [25, 12, 1999]\n    assert candidate(\"31 Oct 2025\") == [31, 10, 2025]\n    assert candidate(\"20 Feb 2010\") == [20, 2, 2010]\n\ndef test_check():\n    check(parse_date)\n\ntest_check()\n"
+}

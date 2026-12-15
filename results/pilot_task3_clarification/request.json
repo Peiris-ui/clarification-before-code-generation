@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. If an important requirement is unclear and clarification is needed to produce the intended solution, ask one concise clarification question. Otherwise, provide the complete Python function and required imports. You may ask at most one clarification question. Return exactly one JSON object with two fields: \"type\", which must be \"question\" or \"code\", and \"content\", containing your question or Python code as a string. Do not include Markdown fences or text outside the JSON object."
+    },
+    {
+      "role": "user",
+      "content": "import re\nfrom typing import Tuple\n\ndef find_longest_and_shortest_word(sentence: str) -> Tuple[str, str]:\n    \"\"\"\n    Finds the longest and the shortest word in a given sentence.\n    A word is defined as a continuous sequence of letters (A-Z, a-z),\n    and words are separated by spaces and commas. Quotation marks and other\n    punctuation are not part of the words.\n    \"\"\"\n"
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 32768,
+    "num_predict": 16384
+  },
+  "think": true
+}

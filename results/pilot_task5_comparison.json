@@ -1,0 +1,30 @@
+{
+  "task_id": 5,
+  "purpose": "Pilot comparison; excluded from main experiment results",
+  "runs": [
+    {
+      "condition": "incomplete_prompt_optional_clarification",
+      "response_type": "code",
+      "asked_question": false,
+      "test_status": "ASSERTION_FAILURE",
+      "elapsed_seconds": 81.56513862499924,
+      "generation_folder": "results/pilot_task5_clarification",
+      "evaluation_folder": "results/evaluation_pilot_task5_20261115T180906960726Z"
+    },
+    {
+      "condition": "original_prompt_optional_clarification",
+      "response_type": "code",
+      "asked_question": false,
+      "test_status": "PASS",
+      "elapsed_seconds": 129.5579411660001,
+      "generation_folder": "results/pilot_task5_original_clarification",
+      "evaluation_folder": "results/evaluation_pilot_task5_original_20261115T181347819145Z"
+    }
+  ],
+  "observation": "The incomplete-prompt response used secure/not secure and failed the benchmark. The original-prompt response used YES/NO and passed. Neither response asked a clarification question.",
+  "limitations": [
+    "One attempt per condition on one pilot task.",
+    "This comparison does not demonstrate a benefit from clarification.",
+    "Removing examples also removes their illustrative information; the manipulation is not limited to deleting output-label text."
+  ]
+}

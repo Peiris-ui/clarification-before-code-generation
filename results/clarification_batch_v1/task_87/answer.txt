@@ -1,0 +1,4 @@
+{
+  "type": "code",
+  "content": "from typing import List\n\ndef diagonal_sum(matrix: List[List[int]]) -> int:\n    n = len(matrix)\n    total = 0\n    for i in range(n):\n        total += matrix[i][i]\n        total += matrix[i][n - 1 - i]\n    return total"
+}

@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "from typing import List\n\ndef split_array_same_average(nums: List[int]) -> bool:\n    \"\"\"\n    Check if it is possible to split the given integer list into two non-empty lists\n    with the same average.\n\n    >>> split_array_same_average([1,2,3,4,5,6,7,8])\n    True\n\n    >>> split_array_same_average([3,1])\n    False\n    \"\"\""
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 32768,
+    "num_predict": 16384
+  },
+  "think": true
+}

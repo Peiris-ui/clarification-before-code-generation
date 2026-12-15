@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "def decode(encoded: str, original: str, message: str) -> str:\n    \"\"\"\n    Decodes an encrypted message using a cipher derived from a known encoded-original pair.\n\n    The function builds a mapping from encoded letters to their original letters and uses this\n    mapping to decode a given encrypted message. If a contradiction is found during mapping\n    construction, or not all letters are represented in the mapping, the function returns \"Failed\".\n\n    Args:\n        encoded (str): A string representing the encoded information.\n        original (str): A string representing the original information corresponding to the encoded string.\n        message (str): A string representing the encrypted message to be decoded.\n\n    Returns:\n        str: The decoded message if successful, or \"Failed\" if the decoding is not possible.\n\n    Examples:\n        >>> decode(\"AA\", \"AB\", \"EOWIE\")\n        'Failed'\n        >>> decode(\"MSRTZCJKPFLQYVAWBINXUEDGHOOILSMIJFRCOPPQCEUNYDUMPP\", \"YIZSDWAHLNOVFUCERKJXQMGTBPPKOIYKANZWPLLVWMQJFGQYLL\", \"FLSO\")\n        'NOIP'\n    \"\"\""
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 4096
+  },
+  "think": true
+}

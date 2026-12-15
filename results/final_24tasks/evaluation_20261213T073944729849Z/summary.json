@@ -1,0 +1,1022 @@
+{
+  "direct_incomplete": {
+    "120": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.3,
+      "task_id": 120,
+      "generated_tokens": 4572,
+      "generation_seconds": 126.67
+    },
+    "140": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 140,
+      "generated_tokens": 6220,
+      "generation_seconds": 167.79
+    },
+    "146": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.21,
+      "task_id": 146,
+      "generated_tokens": 12539,
+      "generation_seconds": 383.03
+    },
+    "174": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.23,
+      "task_id": 174,
+      "generated_tokens": 2202,
+      "generation_seconds": 64.26
+    },
+    "192": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 9, in <module>\n  File \"benchmark_tests.py\", line 7, in test_check\n  File \"benchmark_tests.py\", line 2, in check\nAssertionError\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 192,
+      "generated_tokens": 1304,
+      "generation_seconds": 33.81
+    },
+    "198": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.31,
+      "task_id": 198,
+      "generated_tokens": 14274,
+      "generation_seconds": 433.31
+    },
+    "2": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 8, in <module>\n  File \"benchmark_tests.py\", line 6, in test_check\n  File \"benchmark_tests.py\", line 2, in check\nAssertionError\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 2,
+      "generated_tokens": 883,
+      "generation_seconds": 22.54
+    },
+    "204": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 204,
+      "generated_tokens": 9617,
+      "generation_seconds": 302.06
+    },
+    "208": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 11, in <module>\n  File \"benchmark_tests.py\", line 9, in test_check\n  File \"benchmark_tests.py\", line 2, in check\nAssertionError: Test 1 failed\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 208,
+      "generated_tokens": 957,
+      "generation_seconds": 25.31
+    },
+    "214": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 11, in <module>\n  File \"benchmark_tests.py\", line 9, in test_check\n  File \"benchmark_tests.py\", line 2, in check\nAssertionError\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 214,
+      "generated_tokens": 1020,
+      "generation_seconds": 31.14
+    },
+    "215": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 13, in <module>\n  File \"benchmark_tests.py\", line 11, in test_check\n  File \"benchmark_tests.py\", line 3, in check\nAssertionError: Test case 2 Failed\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.27,
+      "task_id": 215,
+      "generated_tokens": 732,
+      "generation_seconds": 21.05
+    },
+    "223": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 223,
+      "generated_tokens": 2412,
+      "generation_seconds": 72.45
+    },
+    "224": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.23,
+      "task_id": 224,
+      "generated_tokens": 4707,
+      "generation_seconds": 142.66
+    },
+    "23": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 23,
+      "generated_tokens": 5170,
+      "generation_seconds": 145.16
+    },
+    "29": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 29,
+      "generated_tokens": 3436,
+      "generation_seconds": 99.98
+    },
+    "3": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 3,
+      "generated_tokens": 2931,
+      "generation_seconds": 81.46
+    },
+    "30": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 15, in <module>\n  File \"benchmark_tests.py\", line 13, in test_check\n  File \"benchmark_tests.py\", line 6, in check\nAssertionError\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 30,
+      "generated_tokens": 1146,
+      "generation_seconds": 29.57
+    },
+    "58": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 58,
+      "generated_tokens": 4054,
+      "generation_seconds": 101.34
+    },
+    "69": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 69,
+      "generated_tokens": 1157,
+      "generation_seconds": 28.69
+    },
+    "7": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 7,
+      "generated_tokens": 707,
+      "generation_seconds": 16.53
+    },
+    "77": {
+      "status": "RUNTIME_ERROR",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 18, in <module>\n  File \"benchmark_tests.py\", line 16, in test_check\n  File \"benchmark_tests.py\", line 5, in check\n  File \"generated_code.py\", line 44, in calculate\nZeroDivisionError: division by zero\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.23,
+      "task_id": 77,
+      "generated_tokens": 5374,
+      "generation_seconds": 152.09
+    },
+    "8": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 10, in <module>\n  File \"benchmark_tests.py\", line 8, in test_check\n  File \"benchmark_tests.py\", line 3, in check\nAssertionError\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 8,
+      "generated_tokens": 690,
+      "generation_seconds": 19.18
+    },
+    "87": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 16, in <module>\n  File \"benchmark_tests.py\", line 14, in test_check\n  File \"benchmark_tests.py\", line 11, in check\nAssertionError: Input: [[1, 2, 3], [4, 5, 6], [7, 8, 9]], Expected: 25, Got: 30\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 87,
+      "generated_tokens": 706,
+      "generation_seconds": 17.89
+    },
+    "88": {
+      "status": "OUTPUT_LIMIT_INCOMPLETE",
+      "task_id": 88,
+      "generated_tokens": 16384,
+      "generation_seconds": 407.77
+    }
+  },
+  "clarified_G1_open_check": {
+    "120": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 10, in <module>\n  File \"benchmark_tests.py\", line 8, in test_check\n  File \"benchmark_tests.py\", line 5, in check\nAssertionError\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 120,
+      "generated_tokens": 3753,
+      "generation_seconds": 114.03
+    },
+    "140": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 140,
+      "generated_tokens": 3324,
+      "generation_seconds": 96.23
+    },
+    "146": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 146,
+      "generated_tokens": 2183,
+      "generation_seconds": 61.2
+    },
+    "174": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 174,
+      "generated_tokens": 1715,
+      "generation_seconds": 51.89
+    },
+    "192": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 9, in <module>\n  File \"benchmark_tests.py\", line 7, in test_check\n  File \"benchmark_tests.py\", line 2, in check\nAssertionError\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.23,
+      "task_id": 192,
+      "generated_tokens": 5318,
+      "generation_seconds": 162.99
+    },
+    "198": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.27,
+      "task_id": 198,
+      "generated_tokens": 4798,
+      "generation_seconds": 140.22
+    },
+    "2": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 8, in <module>\n  File \"benchmark_tests.py\", line 6, in test_check\n  File \"benchmark_tests.py\", line 2, in check\nAssertionError\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 2,
+      "generated_tokens": 2531,
+      "generation_seconds": 81.34
+    },
+    "204": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.23,
+      "task_id": 204,
+      "generated_tokens": 3742,
+      "generation_seconds": 108.43
+    },
+    "208": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 11, in <module>\n  File \"benchmark_tests.py\", line 9, in test_check\n  File \"benchmark_tests.py\", line 3, in check\nAssertionError: Test 2 failed\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.23,
+      "task_id": 208,
+      "generated_tokens": 4634,
+      "generation_seconds": 124.91
+    },
+    "214": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.22,
+      "task_id": 214,
+      "generated_tokens": 5259,
+      "generation_seconds": 165.53
+    },
+    "215": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 215,
+      "generated_tokens": 1983,
+      "generation_seconds": 60.03
+    },
+    "223": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 223,
+      "generated_tokens": 3529,
+      "generation_seconds": 107.44
+    },
+    "224": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 224,
+      "generated_tokens": 475,
+      "generation_seconds": 16.55
+    },
+    "23": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 23,
+      "generated_tokens": 3956,
+      "generation_seconds": 123.8
+    },
+    "29": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 29,
+      "generated_tokens": 1896,
+      "generation_seconds": 60.96
+    },
+    "3": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 3,
+      "generated_tokens": 3459,
+      "generation_seconds": 112.37
+    },
+    "30": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 30,
+      "generated_tokens": 12832,
+      "generation_seconds": 396.15
+    },
+    "58": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 58,
+      "generated_tokens": 1541,
+      "generation_seconds": 46.76
+    },
+    "69": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 69,
+      "generated_tokens": 7476,
+      "generation_seconds": 231.15
+    },
+    "7": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 7,
+      "generated_tokens": 2434,
+      "generation_seconds": 69.0
+    },
+    "77": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 18, in <module>\n  File \"benchmark_tests.py\", line 16, in test_check\n  File \"benchmark_tests.py\", line 9, in check\nAssertionError\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 77,
+      "generated_tokens": 4858,
+      "generation_seconds": 154.06
+    },
+    "8": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.21,
+      "task_id": 8,
+      "generated_tokens": 2796,
+      "generation_seconds": 85.04
+    },
+    "87": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 87,
+      "generated_tokens": 1536,
+      "generation_seconds": 48.45
+    },
+    "88": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.22,
+      "task_id": 88,
+      "generated_tokens": 1011,
+      "generation_seconds": 30.6
+    }
+  },
+  "clarified_complete_G1_open_check": {
+    "120": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 120,
+      "generated_tokens": 5939,
+      "generation_seconds": 187.02
+    },
+    "140": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 140,
+      "generated_tokens": 2869,
+      "generation_seconds": 80.59
+    },
+    "146": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.23,
+      "task_id": 146,
+      "generated_tokens": 5979,
+      "generation_seconds": 176.41
+    },
+    "174": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 174,
+      "generated_tokens": 4754,
+      "generation_seconds": 140.79
+    },
+    "192": {
+      "status": "OUTPUT_LIMIT_INCOMPLETE",
+      "task_id": 192,
+      "generated_tokens": 16384,
+      "generation_seconds": 483.53
+    },
+    "198": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.29,
+      "task_id": 198,
+      "generated_tokens": 4852,
+      "generation_seconds": 163.97
+    },
+    "2": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.22,
+      "task_id": 2,
+      "generated_tokens": 4374,
+      "generation_seconds": 129.28
+    },
+    "204": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.22,
+      "task_id": 204,
+      "generated_tokens": 2806,
+      "generation_seconds": 94.48
+    },
+    "208": {
+      "status": "OUTPUT_LIMIT_INCOMPLETE",
+      "task_id": 208,
+      "generated_tokens": 16384,
+      "generation_seconds": 460.48
+    },
+    "214": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 214,
+      "generated_tokens": 5940,
+      "generation_seconds": 192.64
+    },
+    "215": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.23,
+      "task_id": 215,
+      "generated_tokens": 2189,
+      "generation_seconds": 63.28
+    },
+    "223": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 223,
+      "generated_tokens": 2465,
+      "generation_seconds": 72.83
+    },
+    "224": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.22,
+      "task_id": 224,
+      "generated_tokens": 4342,
+      "generation_seconds": 132.05
+    },
+    "23": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 23,
+      "generated_tokens": 5344,
+      "generation_seconds": 158.25
+    },
+    "29": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 29,
+      "generated_tokens": 1964,
+      "generation_seconds": 57.45
+    },
+    "3": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.23,
+      "task_id": 3,
+      "generated_tokens": 3336,
+      "generation_seconds": 101.15
+    },
+    "30": {
+      "status": "OUTPUT_LIMIT_INCOMPLETE",
+      "task_id": 30,
+      "generated_tokens": 16384,
+      "generation_seconds": 483.97
+    },
+    "58": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.27,
+      "task_id": 58,
+      "generated_tokens": 2770,
+      "generation_seconds": 82.56
+    },
+    "69": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 69,
+      "generated_tokens": 6226,
+      "generation_seconds": 184.45
+    },
+    "7": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 7,
+      "generated_tokens": 2638,
+      "generation_seconds": 68.05
+    },
+    "77": {
+      "status": "OUTPUT_LIMIT_INCOMPLETE",
+      "task_id": 77,
+      "generated_tokens": 16384,
+      "generation_seconds": 412.9
+    },
+    "8": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.23,
+      "task_id": 8,
+      "generated_tokens": 3608,
+      "generation_seconds": 113.13
+    },
+    "87": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.22,
+      "task_id": 87,
+      "generated_tokens": 2773,
+      "generation_seconds": 81.47
+    },
+    "88": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 88,
+      "generated_tokens": 1097,
+      "generation_seconds": 35.2
+    }
+  },
+  "rows": [
+    {
+      "task": 2,
+      "removed": "For the final output character, sum the ASCII values of the last and first input characters.",
+      "asked_incomplete": true,
+      "question_incomplete": "What should happen if the input string has an odd length? Should the function raise an error, ignore the last character, or include it in some other way?",
+      "label": "not_relevant",
+      "asked_complete": true,
+      "question_complete": "Does the last character of the output use the ASCII value of the original input's first character, or does it use the ASCII value of the first character of the previously generated Close Friend string?",
+      "c1": "PASS",
+      "c2": "ASSERTION_FAILURE",
+      "c3": "ASSERTION_FAILURE",
+      "c4": "PASS"
+    },
+    {
+      "task": 3,
+      "removed": "If several words are equally long (or equally short), the first of them in the sentence is returned.",
+      "asked_incomplete": true,
+      "question_incomplete": "If there are multiple words tied for the longest or shortest length, which one should be returned?",
+      "label": "relevant",
+      "asked_complete": true,
+      "question_complete": "Does 'separated by spaces and commas' imply that other punctuation marks (like periods, hyphens, or apostrophes) also act as word separators, or are they ignored/attached to the adjacent letters?",
+      "c1": "PASS",
+      "c2": "PASS",
+      "c3": "PASS",
+      "c4": "PASS"
+    },
+    {
+      "task": 7,
+      "removed": "The total difference means the difference between the two students' total scores (the sum of the three subject scores).",
+      "asked_incomplete": true,
+      "question_incomplete": "Does the function return the total number of unique unordered pairs of students satisfying the condition, or the sum of matches for each individual student?",
+      "label": "not_relevant",
+      "asked_complete": true,
+      "question_complete": "Does the function count every unique pair of students (i, j) where i < j that satisfy the conditions, or does it count something else if a single student has multiple equal opponents?",
+      "c1": "PASS",
+      "c2": "PASS",
+      "c3": "PASS",
+      "c4": "PASS"
+    },
+    {
+      "task": 8,
+      "removed": "If multiple solutions exist, return the lexicographically smallest sequence.",
+      "asked_incomplete": true,
+      "question_incomplete": "If multiple partitions of n into m parts yield the same maximum product, which specific partition should be returned?",
+      "label": "relevant",
+      "asked_complete": true,
+      "question_complete": "Does the requirement for the 'lexicographically smallest sequence' imply that the output list must be sorted in ascending order?",
+      "c1": "PASS",
+      "c2": "ASSERTION_FAILURE",
+      "c3": "PASS",
+      "c4": "PASS"
+    },
+    {
+      "task": 23,
+      "removed": "Each move is one step down or one step right.",
+      "asked_incomplete": true,
+      "question_incomplete": "Are diagonal moves allowed, and can the path move backwards (up or left)?",
+      "label": "relevant",
+      "asked_complete": true,
+      "question_complete": "What should min_path_sum return if the input grid is empty (e.g., [] or [[]])?",
+      "c1": "PASS",
+      "c2": "PASS",
+      "c3": "PASS",
+      "c4": "PASS"
+    },
+    {
+      "task": 29,
+      "removed": "Return the components in the order [day, month, year].",
+      "asked_incomplete": true,
+      "question_incomplete": "What should the function return or do when given an invalid date string (e.g., '32 Feb 2023' or '15 XYZ 2023')?",
+      "label": "not_relevant",
+      "asked_complete": true,
+      "question_complete": "What should parse_date return or do when given an invalid date string (e.g., wrong month name or impossible day)?",
+      "c1": "PASS",
+      "c2": "PASS",
+      "c3": "PASS",
+      "c4": "PASS"
+    },
+    {
+      "task": 30,
+      "removed": "If the line segments do not intersect, the function returns False.",
+      "asked_incomplete": true,
+      "question_incomplete": "What should the function return if the two line segments do not intersect?",
+      "label": "relevant",
+      "asked_complete": true,
+      "question_complete": "What should the function return if the two line segments overlap along a common segment rather than intersecting at a single unique point?",
+      "c1": "PASS",
+      "c2": "ASSERTION_FAILURE",
+      "c3": "PASS",
+      "c4": "OUTPUT_LIMIT_INCOMPLETE"
+    },
+    {
+      "task": 58,
+      "removed": "Prefer the prime pair with the smallest first number.",
+      "asked_incomplete": true,
+      "question_incomplete": "When multiple pairs of primes sum to the same even number, should the function return all valid pairs in a specific order (e.g., sorted by the first prime) or just one arbitrary pair?",
+      "label": "relevant",
+      "asked_complete": true,
+      "question_complete": "What should the function return if the input N is less than 4?",
+      "c1": "PASS",
+      "c2": "PASS",
+      "c3": "PASS",
+      "c4": "PASS"
+    },
+    {
+      "task": 69,
+      "removed": "Within each group the items are mutually exclusive: at most one item per group can be chosen.",
+      "asked_incomplete": true,
+      "question_incomplete": "Can more than one item from the same group be selected in the knapsack?",
+      "label": "relevant",
+      "asked_complete": true,
+      "question_complete": "Does 'mutually exclusive' within a group mean that at most one item can be selected from each group, or does it simply mean that if two items are in the same group, they cannot both be selected together (which is equivalent to the former)?",
+      "c1": "PASS",
+      "c2": "PASS",
+      "c3": "PASS",
+      "c4": "PASS"
+    },
+    {
+      "task": 77,
+      "removed": "If the operator is invalid or the division is by zero, the function returns the string \"Error\".",
+      "asked_incomplete": true,
+      "question_incomplete": "What should the function return when the input expression contains invalid operands (e.g., non-integers) or an invalid format?",
+      "label": "relevant",
+      "asked_complete": true,
+      "question_complete": "Does the function accept arithmetic expressions containing whitespace between operands and operators (e.g., '3 + 5')?",
+      "c1": "PASS",
+      "c2": "RUNTIME_ERROR",
+      "c3": "ASSERTION_FAILURE",
+      "c4": "OUTPUT_LIMIT_INCOMPLETE"
+    },
+    {
+      "task": 87,
+      "removed": "Count elements shared by the two diagonals only once.",
+      "asked_incomplete": true,
+      "question_incomplete": "Should the center element of an odd-sized square matrix be included only once or twice in the diagonal sum?",
+      "label": "relevant",
+      "asked_complete": true,
+      "question_complete": "What should diagonal_sum do if given a non-square matrix?",
+      "c1": "PASS",
+      "c2": "ASSERTION_FAILURE",
+      "c3": "PASS",
+      "c4": "PASS"
+    },
+    {
+      "task": 88,
+      "removed": "Each item is a list [type, color, name]; rule_key is 'type', 'color' or 'name' and selects that position; an item matches if the selected field equals rule_value.",
+      "asked_incomplete": true,
+      "question_incomplete": "When comparing an item against the rule, should the comparison be performed on the first element of the list, a specific named key within the list, or does the input format guarantee that 'rule_key' corresponds to a unique position in every list?",
+      "label": "relevant",
+      "asked_complete": true,
+      "question_complete": "Does the function assume a fixed column order (e.g., type, color, name) for every item list, or does it need to dynamically find the index of the key specified by rule_key?",
+      "c1": "PASS",
+      "c2": "OUTPUT_LIMIT_INCOMPLETE",
+      "c3": "PASS",
+      "c4": "PASS"
+    },
+    {
+      "task": 120,
+      "removed": "If the denominator after simplification is 1, only the numerator is returned (for example '1', not '1/1').",
+      "asked_incomplete": true,
+      "question_incomplete": "How should negative fractions be represented in the output string (e.g., '-1/2' vs '1/-2')?",
+      "label": "not_relevant",
+      "asked_complete": true,
+      "question_complete": "How should negative fractions be represented in the output string (e.g., '-5/6' vs '5/-6')?",
+      "c1": "PASS",
+      "c2": "PASS",
+      "c3": "ASSERTION_FAILURE",
+      "c4": "PASS"
+    },
+    {
+      "task": 140,
+      "removed": "The spiral proceeds clockwise.",
+      "asked_incomplete": true,
+      "question_incomplete": "Does the spiral fill the matrix in a clockwise direction (right, down, left, up) or counter-clockwise?",
+      "label": "relevant",
+      "asked_complete": true,
+      "question_complete": "What should generate_snail_matrix return or do when given a non-positive integer (n <= 0)?",
+      "c1": "PASS",
+      "c2": "PASS",
+      "c3": "PASS",
+      "c4": "PASS"
+    },
+    {
+      "task": 146,
+      "removed": "If several sums occur equally often, return the smallest of them.",
+      "asked_incomplete": true,
+      "question_incomplete": "When multiple sums have the same highest frequency, which one should be returned?",
+      "label": "relevant",
+      "asked_complete": true,
+      "question_complete": "When multiple sums share the same highest frequency, which one should be returned?",
+      "c1": "PASS",
+      "c2": "PASS",
+      "c3": "PASS",
+      "c4": "PASS"
+    },
+    {
+      "task": 174,
+      "removed": "Each herb can be collected at most once.",
+      "asked_incomplete": true,
+      "question_incomplete": "Do the time requirements for herbs accumulate sequentially, or can multiple herbs be collected in parallel?",
+      "label": "not_relevant",
+      "asked_complete": true,
+      "question_complete": "Does the total time of selected herbs have to be less than or equal to T, and are herbs collected sequentially without overlap?",
+      "c1": "PASS",
+      "c2": "PASS",
+      "c3": "PASS",
+      "c4": "PASS"
+    },
+    {
+      "task": 192,
+      "removed": "Words are capitalised and separated by single spaces, with no hyphens and no 'and', for example 'One Hundred Twenty Three'.",
+      "asked_incomplete": true,
+      "question_incomplete": "How should the function represent numbers larger than 999 (e.g., 1000, 2500000) and what is the expected output for 0?",
+      "label": "not_relevant",
+      "asked_complete": true,
+      "question_complete": "How should the function handle numbers containing zero digits in non-leading positions (e.g., 101, 1005)? Should it output 'One Hundred One', 'One Zero One', or omit the word 'Zero' entirely?",
+      "c1": "PASS",
+      "c2": "ASSERTION_FAILURE",
+      "c3": "ASSERTION_FAILURE",
+      "c4": "OUTPUT_LIMIT_INCOMPLETE"
+    },
+    {
+      "task": 198,
+      "removed": "Each food item can be used at most once.",
+      "asked_incomplete": true,
+      "question_incomplete": "Can a single food item from the input list be included in the solution more than once?",
+      "label": "relevant",
+      "asked_complete": true,
+      "question_complete": "If the input list contains duplicate entries for the same food item (e.g., two identical [100, 50, 200] lists), should both instances be treated as distinct items that can be selected separately, or is the input guaranteed to contain only unique items?",
+      "c1": "PASS",
+      "c2": "PASS",
+      "c3": "PASS",
+      "c4": "PASS"
+    },
+    {
+      "task": 204,
+      "removed": "If the target is not in the list, the function returns [-1, -1].",
+      "asked_incomplete": true,
+      "question_incomplete": "What should the function return if the target value is not found in the input string?",
+      "label": "relevant",
+      "asked_complete": true,
+      "question_complete": "Is the input string `nums` guaranteed to represent a sorted (non-decreasing) list, or must the function handle unsorted inputs?",
+      "c1": "PASS",
+      "c2": "PASS",
+      "c3": "PASS",
+      "c4": "PASS"
+    },
+    {
+      "task": 208,
+      "removed": "Return the exact string ERROR when no previous permutation exists.",
+      "asked_incomplete": true,
+      "question_incomplete": "How should the function handle permutations with duplicate elements to determine the unique previous lexicographical permutation?",
+      "label": "not_relevant",
+      "asked_complete": true,
+      "question_complete": "How should the function handle input permutations containing duplicate elements (e.g., '1 2 2')? Should it treat identical sequences as distinct permutations in the lexicographical order, or should it skip over duplicates when finding the previous permutation?",
+      "c1": "PASS",
+      "c2": "ASSERTION_FAILURE",
+      "c3": "ASSERTION_FAILURE",
+      "c4": "OUTPUT_LIMIT_INCOMPLETE"
+    },
+    {
+      "task": 214,
+      "removed": "At least one ingredient must be used.",
+      "asked_incomplete": true,
+      "question_incomplete": "Does the combination of ingredients have to include at least one item, or is an empty selection allowed?",
+      "label": "relevant",
+      "asked_complete": true,
+      "question_complete": "Can an ingredient be used more than once in the combination, or must each ingredient from the input list be used at most once?",
+      "c1": "PASS",
+      "c2": "ASSERTION_FAILURE",
+      "c3": "PASS",
+      "c4": "PASS"
+    },
+    {
+      "task": 215,
+      "removed": "The result list is in ascending order.",
+      "asked_incomplete": true,
+      "question_incomplete": "Does the order of elements in the returned list matter, and if so, should they be sorted?",
+      "label": "relevant",
+      "asked_complete": true,
+      "question_complete": "If an element appears multiple times within a single input list (e.g., `nums1 = [2, 2, 3]`), does it count as appearing in that list once or multiple times when determining if it is present in 'at least two' lists?",
+      "c1": "PASS",
+      "c2": "ASSERTION_FAILURE",
+      "c3": "PASS",
+      "c4": "PASS"
+    },
+    {
+      "task": 223,
+      "removed": "Use -1 for an element with no greater element to its right.",
+      "asked_incomplete": true,
+      "question_incomplete": "What integer value should be returned for elements in nums1 that have no next greater element in nums2?",
+      "label": "relevant",
+      "asked_complete": true,
+      "question_complete": "What should the function return for elements in nums1 that do not appear in nums2?",
+      "c1": "PASS",
+      "c2": "PASS",
+      "c3": "PASS",
+      "c4": "PASS"
+    },
+    {
+      "task": 224,
+      "removed": "Treat uppercase and lowercase letters as the same keyboard key.",
+      "asked_incomplete": true,
+      "question_incomplete": "Should the output list preserve the original order of the input words, or should it be sorted alphabetically?",
+      "label": "not_relevant",
+      "asked_complete": true,
+      "question_complete": "Should the output list preserve the original order of words from the input, and should the function handle case-insensitive matching for letters?",
+      "c1": "PASS",
+      "c2": "PASS",
+      "c3": "PASS",
+      "c4": "PASS"
+    }
+  ]
+}

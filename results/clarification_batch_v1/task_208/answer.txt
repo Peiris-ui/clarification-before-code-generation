@@ -1,0 +1,4 @@
+{
+  "type": "code",
+  "content": "from typing import List, Union\n\ndef previous_permutation(n: int, permutation: str) -> Union[List[int], str]:\n    nums = list(map(int, permutation.split()))\n    \n    # Find the first decreasing element from the right\n    i = len(nums) - 2\n    while i >= 0 and nums[i] <= nums[i + 1]:\n        i -= 1\n    \n    if i < 0:\n        return \"No previous permutation\"\n    \n    # Find the element to swap with\n    j = len(nums) - 1\n    while nums[j] >= nums[i]:\n        j -= 1\n    \n    # Swap\n    nums[i], nums[j] = nums[j], nums[i]\n    \n    # Reverse the suffix\n    nums[i + 1:] = nums[i + 1:][::-1]\n    \n    return nums"
+}

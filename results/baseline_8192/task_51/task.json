@@ -1,0 +1,6 @@
+{
+  "task_id": 51,
+  "original_mceval_id": "Elixir/33",
+  "prompt": "def total_time(floors: list[int]) -> int:\n    \"\"\"\n    Calculates the total time for an elevator trip given the floors each passenger wishes to visit.\n    The elevator takes 6 seconds to go up a floor, 4 seconds to go down a floor,\n    5 seconds for each stop to open the door (only if someone is getting off),\n    and an additional 1 second for each person getting off.\n    The elevator starts and ends at the ground floor (floor 0).\n    >>> total_time([2, 3])\n    42\n    >>> total_time([1, 5, 2])\n    68\n    \"\"\"",
+  "tests": "def check(candidate):\n    # calculates total elevator time for a given trip\n    assert candidate([2, 3]) == 42\n    assert candidate([1, 5, 2]) == 68\n\n    # handles a single passenger\n    assert candidate([3]) == 36\n\n    # handles passengers to the same floor\n    assert candidate([2, 2, 2]) == 28\n\ndef test_check():\n    check(total_time)\n\ntest_check()\n"
+}

@@ -1,0 +1,11 @@
+{
+  "status": "ASSERTION_FAILURE",
+  "phase": "benchmark_tests",
+  "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 36, in <module>\n  File \"benchmark_tests.py\", line 22, in test_check_scenario\nAssertionError: Test case 2 failed\n",
+  "stdout": "\nRESULT_32114ab7383b4862a04cfce6698f1967:{\"status\": \"ASSERTION_FAILURE\", \"phase\": \"benchmark_tests\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in <module>\\n  File \\\"benchmark_tests.py\\\", line 36, in <module>\\n  File \\\"benchmark_tests.py\\\", line 22, in test_check_scenario\\nAssertionError: Test case 2 failed\\n\"}\n",
+  "stderr": "",
+  "returncode": 0,
+  "elapsed_seconds": 0.3,
+  "task_id": 155,
+  "finish_reason": "stop"
+}

@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "def number_to_words(num: int) -> str:\n    \"\"\"\n    Convert a non-negative integer to its English representation.\n\n    Args:\n        num: The number to be converted.\n\n    Returns:\n        The English representation of the number.\n\n    Examples:\n        >>> number_to_words(123)\n        'One Hundred Twenty Three'\n\n        >>> number_to_words(12345)\n        'Twelve Thousand Three Hundred Forty Five'\n\n        >>> number_to_words(1234567)\n        'One Million Two Hundred Thirty Four Thousand Five Hundred Sixty Seven'\n    \"\"\"\n"
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 4096
+  },
+  "think": true
+}

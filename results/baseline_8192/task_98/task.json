@@ -1,0 +1,6 @@
+{
+  "task_id": 98,
+  "original_mceval_id": "Java/19",
+  "prompt": "from typing import List\n\ndef split_array_same_average(nums: List[int]) -> bool:\n    \"\"\"\n    Check if it is possible to split the given integer list into two non-empty lists\n    with the same average.\n\n    >>> split_array_same_average([1,2,3,4,5,6,7,8])\n    True\n\n    >>> split_array_same_average([3,1])\n    False\n    \"\"\"",
+  "tests": "def check(candidate):\n    assert candidate([1, 2, 3, 4, 5, 6, 7, 8]) == True\n    assert candidate([1, 2, 3, 4, 5, 6, 7, 9]) == False\n    assert candidate([1, 2, 3, 4, 5, 6, 7, 10]) == True\n    assert candidate([1, 2, 3, 4, 5, 6, 7, 8, 9, 10]) == True\n\ndef test_check():\n    check(split_array_same_average)\n\ntest_check()\nprint(\"All tests passed\")\n"
+}

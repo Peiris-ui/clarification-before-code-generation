@@ -1,0 +1,28 @@
+{
+  "task_id": 58,
+  "status": "reviewed_candidate",
+  "original_prompt": "from typing import List, Tuple\n\ndef goldbach_conjecture(N: int) -> List[Tuple[int, int, int]]:\n    \"\"\"This function tests Goldbach's conjecture for even numbers from 4 to N.\n    Goldbach's conjecture states that every even number greater than 2 can be expressed as the sum of two prime numbers.\n    For each even number, the function finds the pair of prime numbers that add up to it, preferring the pair with the smallest first number.\n\n    Example Usage:\n    >>> goldbach_conjecture(10)\n    [(4, 2, 2), (6, 3, 3), (8, 3, 5), (10, 3, 7)]\n    \"\"\"",
+  "incomplete_prompt": "from typing import List, Tuple\n\ndef goldbach_conjecture(N: int) -> List[Tuple[int, int, int]]:\n    \"\"\"This function tests Goldbach's conjecture for even numbers from 4 to N.\n    Goldbach's conjecture states that every even number greater than 2 can be expressed as the sum of two prime numbers.\n    For each even number, the function finds the pair of prime numbers that add up to it.\n\n    Example Usage:\n    >>> goldbach_conjecture(4)\n    [(4, 2, 2)]\n    \"\"\"",
+  "removed_requirement": "Prefer the prime pair with the smallest first number.",
+  "other_edits": [
+    "Replaced the example for N=10 with N=4 to retain the output format without revealing the pair-selection rule."
+  ],
+  "possible_interpretations": [
+    "Choose the prime pair with the smallest first number.",
+    "Choose another valid prime pair, such as the pair whose numbers are closest together."
+  ],
+  "illustrative_even_number": 10,
+  "illustrative_prime_pairs": [
+    [
+      3,
+      7
+    ],
+    [
+      5,
+      5
+    ]
+  ],
+  "clarification_answer_if_asked_about_pair_selection": "For each even number, choose the prime pair with the smallest first number.",
+  "review_note": "The original tests for N=10 and N=12 require (10, 3, 7), rather than the also-valid (10, 5, 5). The replacement example N=4 does not distinguish competing prime-pair choices. Original tests are unchanged.",
+  "evaluation_interpretation": "The tests measure agreement with the original pair-selection requirement. Another valid prime pair may satisfy the incomplete prompt while failing the original tests."
+}

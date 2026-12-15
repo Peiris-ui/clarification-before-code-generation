@@ -1,0 +1,829 @@
+=== task 3 (C#/31) ===
+import re
+from typing import Tuple
+
+def find_longest_and_shortest_word(sentence: str) -> Tuple[str, str]:
+    """
+    Finds the first longest and the first shortest word in a given sentence.
+    A word is defined as a continuous sequence of letters (A-Z, a-z),
+    and words are separated by spaces and commas. Quotation marks and other
+    punctuation are not part of the words.
+
+    Examples:
+    >>> find_longest_and_shortest_word("The quick, brown fox jumps over a lazy dog")
+    ("quick", "a")
+
+    >>> find_longest_and_shortest_word("Hello world, this is an example sentence")
+    ("sentence", "is")
+    """
+
+=== task 11 (C/19) ===
+import math
+
+def count_permutations_of_binary_string(n: int, m: int) -> int:
+    """
+    Count the number of different permutation schemes for a binary string of length n,
+    where the number of '1's is m and the number of '0's is n - m.
+    
+    Parameters:
+    - n (int): Length of the binary string.
+    - m (int): Number of '1's in the binary string.
+    
+    Returns:
+    int: The total number of different permutation schemes.
+    """
+
+=== task 12 (C/23) ===
+def count_acute_triangles(edges_count: int, *edges: int) -> int:
+    """
+    Count the number of acute-angled triangles that can be formed by selecting any 3 edges out of a given set of edges.
+    
+    Args:
+        edges_count: The number of edges passed.
+        *edges: An arbitrary number of integer arguments representing the lengths of the edges.
+    
+    Returns:
+        int: The count of distinct acute-angled triangles that can be formed.
+    
+    Examples:
+        >>> count_acute_triangles(4, 1, 1, 1, 1)
+        4
+    """
+
+=== task 13 (C/40) ===
+def count_power_numbers(n: int, k: int) -> int:
+    """
+    Given two positive integers n and k, find the number of positive integers x, where 1 <= x <= n, that can be expressed as x = a**b with a and b being positive integers and b >= k.
+    Different legal representations of the same number are counted only once.
+        >>> count_power_numbers(99, 1)
+        99
+    """
+
+=== task 16 (C/43) ===
+import math
+from typing import List
+
+def countPermutations(n: int, k: int, q: List[int]) -> int:
+    """
+    Given a permutation q of n elements and an integer k, find the number of permutations p of n elements such that f(p) = q, where f(p) is the lexicographically smallest permutation that can be obtained by dividing p into exactly k non-empty contiguous segments and sorting each segment (that is, choose k-1 breakpoints 1 <= x_1 < x_2 < ... < x_{k-1} < n, and divide it into [1, x_1], (x_1, x_2], ..., (x_{k-1}, n]). The result should be modulo 998244353.
+    >>> countPermutations(2, 1, [1, 2])
+    2
+    """
+
+=== task 30 (Common Lisp/17) ===
+def segments_intersect(x1: float, y1: float, x2: float, y2: float, x3: float, y3: float, x4: float, y4: float):
+    """Define a function that accepts 8 real numbers representing the endpoints of two line segments in two-dimensional space. If the line segments do not intersect, return False, or return a tuple representing the x and y coordinates of the intersection point.
+
+    Example:
+    >>> segments_intersect(0, 0, 1, 1, 1, 0, 0, 1)
+    (0.5, 0.5)
+    """
+
+=== task 32 (Common Lisp/27) ===
+from typing import List
+
+def calculate_year_end_amount(monthly_budgets: List[int]) -> float:
+    """Calculates whether Jinjin can follow her savings plan without running out of money in any month.
+    'monthly_budgets' is a list of 12 integers representing Jinjin's monthly budget.
+    If successful, returns the total amount of money Jinjin will have by year-end, including 20% interest on savings.
+    Otherwise, returns -X, where X is the first month Jinjin runs out of money.
+    Example:
+    >>> calculate_year_end_amount([290, 230, 280, 200, 300, 170, 340, 50, 90, 80, 200, 60])
+    -7
+    """
+
+=== task 33 (Common Lisp/32) ===
+from typing import List
+
+def create_largest_number(numbers: List[int]) -> str:
+    """This function takes a list of positive integers and rearranges them to form the largest possible number. 
+    It does this by concatenating the integers in an order such that their digit-wise combination yields the maximum value.
+    
+    Example:
+    >>> create_largest_number([56, 9, 45])
+    '95645'
+    >>> create_largest_number([5, 50, 56])
+    '56550'
+    """
+
+=== task 34 (Common Lisp/35) ===
+def construct_preorder(inorder: str, postorder: str) -> str:
+    """This function reconstructs the preorder traversal of a binary tree from its inorder and postorder traversals.
+    The nodes of the binary tree are represented by distinct uppercase letters.
+    It is assumed that the tree has no more than 8 nodes.
+    Example:
+    >>> construct_preorder("DBEAC", "DEBCA")
+    'ABCDE'
+    >>> construct_preorder("HGFEIDBA", "HGFIEDBA")
+    'ABDEFGHI'
+    """
+
+=== task 37 (Dart/1) ===
+def horse_control(dx: int, dy: int, hx: int, hy: int) -> int:
+    """
+    The function horse_control takes four integer arguments: dx, dy, hx, and hy.
+    The dx and dy parameters define the dimensions of a rectangular grid, while
+    hx and hy represent the coordinates of a horse (similar to a knight in chess) on this grid.
+    The function calculates the number of ways to travel from the top-left corner of the grid
+    to the bottom-right corner by only moving right or down, without passing through any of the
+    cells that the horse controls.
+
+    In chess, a knight can move in an L-shape: two cells in one direction and then one cell
+    perpendicular to that direction. This function first marks all the cells within the grid that
+    the horse controls, including the cell where the horse is located. Then, using dynamic programming,
+    it calculates the total number of paths to each cell, accumulating the count from the top and
+    left neighboring cells, but skipping any cells that are blocked by the horse's control.
+
+    Example:
+    >>> horse_control(6,6,3,3)
+    6
+    """
+
+=== task 39 (Dart/16) ===
+from typing import List
+
+def max_energy(beads: List[int]) -> int:
+    """Calculates the maximum energy that can be obtained by breaking a circular necklace of beads.
+
+    This function simulates the energy released when breaking a circular necklace of beads into individual parts.
+    The energy obtained from breaking the necklace at a certain point is the product of the values of the beads
+    at the breaking points. The function uses a dynamic programming approach to find the sequence of breaks
+    that maximizes the total energy released.
+
+    Arguments:
+      beads (list of int): A list of integers representing the value of each bead in the circular necklace.
+
+    Returns:
+      int: The maximum energy obtainable by breaking the necklace.
+
+    Examples:
+      >>> max_energy([1, 2, 3])
+      6
+    """
+
+=== task 44 (Dart/51) ===
+from typing import List
+
+def find_original_stick_length(n: int, lengths: List[int]) -> int:
+    """
+    BB had some sticks of the same length, which he cut into smaller pieces such that no piece was longer than 50 units.
+    Now he wants to reassemble the sticks to their original lengths but has forgotten the number of original sticks and their lengths.
+    Given the lengths of the smaller pieces, determine the smallest possible original length of the sticks.
+
+    Args:
+        n (int): The number of small stick pieces.
+        lengths (List[int]): The lengths of the small stick pieces.
+
+    Returns:
+        int: The smallest possible original length of the sticks.
+
+    Example:
+        >>> find_original_stick_length(9, [5, 2, 1, 5, 2, 1, 5, 2, 1])
+        6
+    """
+
+=== task 48 (Elixir/28) ===
+from typing import List, Tuple
+
+def count_monster_spawns(n: int, torch_positions: List[Tuple[int, int]], glowstone_positions: List[Tuple[int, int]]) -> int:
+    """
+    Counts the number of points in an n x n grid that will spawn monsters
+    given the positions of torches and glowstones. Torches illuminate a specific pattern
+    around them, while glowstones illuminate all surrounding cells.
+    The function takes the size of the grid (n), a list of torch positions, and a list of glowstone positions.
+    Each position is a tuple (x, y).
+    It returns the count of points where monsters will spawn.
+
+    Examples:
+    >>> count_monster_spawns(5, [(3, 3)], [])
+    12
+    """
+
+=== task 53 (Emacs Lisp/4) ===
+from typing import List
+
+def find_common_favorites(andy_list: List[str], doris_list: List[str]) -> List[str]:
+    """
+    Function to find common favorite restaurants with the minimum index sum.
+
+    Args:
+        andy_list: List of strings representing Andy's favorite restaurants.
+        doris_list: List of strings representing Doris's favorite restaurants.
+
+    Returns:
+        List of restaurant names that are common favorites with the least index sum.
+
+    Example:
+        >>> find_common_favorites(
+        ...     ["Shogun", "Tapioca Express", "Burger King", "KFC"],
+        ...     ["Piatti", "The Grill at Torrey Pines", "Hungry Hunter Steakhouse", "Shogun"]
+        ... )
+        ['Shogun']
+    """
+
+=== task 54 (Emacs Lisp/9) ===
+from typing import List
+
+def find_shortest_subarray_with_same_degree(nums: List[int]) -> int:
+    """
+    Function to find the length of the shortest subarray with the same degree as the original array.
+
+    Args:
+        nums: List of non-negative integers.
+
+    Returns:
+        The length of the shortest subarray with the same degree.
+
+    Example:
+        >>> find_shortest_subarray_with_same_degree([1, 2, 2, 3, 1])
+        2
+        (The degree is 2, and the shortest subarray with degree 2 is [2, 2])
+    """
+
+=== task 69 (F#/35) ===
+from typing import List, Tuple
+
+def max_grouped_knapsack_value(total_weight: int, items: List[Tuple[int, int, int]]) -> int:
+    """
+    Calculates the maximum total value of items that can be put into a knapsack of a given total weight,
+    considering that items are grouped and within each group, items are mutually exclusive.
+
+    Args:
+        total_weight: An integer representing the total weight capacity of the knapsack.
+        items: A list of tuples, each representing an item. Each tuple contains three integers:
+               - The weight of the item.
+               - The value of the item.
+               - The group number to which the item belongs.
+
+    Returns:
+        An integer representing the maximum total value that can be achieved within the given constraints.
+
+    Example:
+    >>> max_grouped_knapsack_value(50, [(10, 60, 1), (20, 100, 1), (30, 120, 2)])
+    220
+    """
+
+=== task 76 (Fortran/32) ===
+def word_score(word: str) -> int:
+    """
+    Calculates the score of a given word based on the position of each letter in the alphabet.
+    Each letter's score is its position in the alphabet (A/a = 1, B/b = 2, ..., Z/z = 26).
+    The function sums these values to compute the total score of the word.
+
+    Arguments:
+    - word: A string containing only uppercase and lowercase English letters.
+
+    Returns:
+    - The total score of the word as an integer.
+
+    Examples:
+    >>> word_score("Knowledge")
+    96
+    >>> word_score("Workhard")
+    98
+    >>> word_score("AttiTude")
+    100
+    """
+
+=== task 77 (Fortran/40) ===
+def calculate(expression: str) -> str:
+    """
+    This function performs basic arithmetic operations - addition, subtraction, multiplication, division, and modulo - on two integers.
+    It takes a single string argument representing the arithmetic expression, which must be in the format: "operand1 operator operand2".
+    Valid operators are '+', '-', '*', '/', and '%'. The operands should be integers.
+
+    Arguments:
+    - expression: A string containing the arithmetic expression.
+
+    Returns:
+    - The result of the arithmetic operation as a string. If the operator is invalid or division by zero occurs, it returns "Error".
+
+    Examples:
+    >>> calculate("3+5")
+    '8'
+    >>> calculate("10%3")
+    '1'
+    >>> calculate("10/0")
+    'Error'
+    >>> calculate("10a3")
+    'Error'
+    """
+
+=== task 78 (Fortran/43) ===
+from typing import List
+
+def longest_consecutive_sequence(numbers: List[int]) -> int:
+    """
+    Calculates the length of the longest sequence of consecutive numbers in a list.
+    The sequence does not need to start at the beginning of the list but must consist of consecutive integers.
+
+    Arguments:
+    - numbers: A list of integers.
+
+    Returns:
+    - The length of the longest sequence of consecutive numbers.
+
+    Example:
+    >>> longest_consecutive_sequence([1, 5, 6, 2, 3, 4, 5, 6, 8, 9])
+    5
+    """
+
+=== task 80 (Go/37) ===
+from typing import List
+
+def count_handshakes(n: int, order: List[int]) -> int:
+    """
+    Given a sequence of student IDs entering a classroom, where the IDs range from 0 to N-1, calculate the total number of handshakes that occur. Each student will shake hands with every student already in the classroom with a smaller ID number. The sequence represents the order in which students enter the classroom.
+
+    Examples:
+        >>> count_handshakes(3, [2, 1, 0])
+        0
+    """
+
+=== task 83 (Groovy/22) ===
+from typing import List
+
+def spiral_order(matrix: List[List[int]]) -> List[int]:
+    """
+    Given an m x n matrix, return all elements of the matrix in spiral order.
+    >>> spiral_order([[1,2,3],[4,5,6],[7,8,9]])
+    [1, 2, 3, 6, 9, 8, 7, 4, 5]
+    >>> spiral_order([[1,2,3,4],[5,6,7,8],[9,10,11,12]])
+    [1, 2, 3, 4, 8, 12, 11, 10, 9, 5, 6, 7]
+    """
+
+=== task 91 (Haskell/30) ===
+from typing import List, Tuple
+
+def find_number_triplets(ratio: Tuple[int, int, int]) -> List[Tuple[int, int, int]]:
+    """
+    Finds all possible sets of three 3-digit numbers which are permutations of 1 to 9 and are in the ratio A:B:C.
+    If no such sets exist, returns an empty list.
+
+    For example:
+    >>> find_number_triplets((1, 2, 3))
+    [(192, 384, 576), (219, 438, 657), (273, 546, 819), (327, 654, 981)]
+    >>> find_number_triplets((2, 5, 7))
+    []
+    """
+
+=== task 95 (Java/5) ===
+from typing import List
+
+def find_largest_substring(strings: List[str]) -> int:
+    """
+    Given a number of case-sensitive strings, finds the largest string X, such that either X, or its inverse can be found as a substring of any of the given strings.
+
+    Example:
+    >>> find_largest_substring(["ABCD", "BCDFF", "BRCD"])
+    2
+    >>> find_largest_substring(["rose", "orchid"])
+    2
+    """
+
+=== task 96 (Java/10) ===
+from typing import List
+
+def can_travel_maze(n: int, start: List[int], end: List[int], paths: List[List[int]]) -> str:
+    """
+    Given the size of the n-teresting space, the starting and ending n-tersection coordinates, and the paths between adjacent n-tersections, determine if it is possible to travel from the starting n-tersection to the ending n-tersection.
+
+    Parameters:
+    - n: the size of the n-teresting space
+    - start: the starting n-tersection coordinates
+    - end: the ending n-tersection coordinates
+    - paths: paths between adjacent n-tersections in the n-teresting space
+
+    Output:
+    - If travel is possible, return "can be travelled"
+    - If travel is not possible, return "cannot be travelled"
+    """
+
+=== task 99 (Java/24) ===
+def min_insertions(s: str) -> int:
+    """
+    Given a string s composed of '(' and ')', the left and right brackets in s may be unbalanced. Each operation can insert a '(' or ')', and calculate the minimum number of insertion operations required. Make the left and right brackets in s balanced.
+
+    Example 1:
+    >>> min_insertions("(()))")
+    1
+    Explanation:  We need to add one '(' at the first of the string to make it balanced: "((()))".
+
+    Example 2:
+    >>> min_insertions("((()))")
+    0
+
+    - s consists of '(' and ')' only.
+    """
+
+=== task 101 (Java/42) ===
+import math
+from typing import List
+
+def square_permutations(A: List[int]) -> int:
+    """
+    Given a non-negative integer list A, if the sum of each pair of adjacent elements in the list is a perfect square, then the list is considered a square list.
+    Return the number of square permutations of A. Two permutations A1 and A2 are considered different if there exists an index i such that A1[i] != A2[i].
+
+    Args:
+        A: The input non-negative integer list.
+
+    Returns:
+        The number of square permutations of A.
+
+    Example:
+        >>> square_permutations([1, 17, 8])
+        2
+
+        >>> square_permutations([2, 2, 2])
+        1
+    """
+
+=== task 114 (Julia/33) ===
+from typing import List
+
+def fill_snake_matrix(n: int) -> List[List[int]]:
+    """
+    Generate a snake-filled array of size n x n.
+
+    Given a positive integer n, create an n x n matrix and fill it in a snake-like pattern.
+    Starting from the top-left corner, populate the array with integers from 1 to n^2 in a zigzag manner.
+    - Fill the odd-numbered diagonals (left-bottom to right-top) from left to right.
+    - Fill the even-numbered diagonals (right-top to left-bottom) from top to bottom.
+
+    Example:
+    >>> fill_snake_matrix(4)
+    [[ 1,  2,  6,  7],
+     [ 3,  5,  8, 13],
+     [ 4,  9, 12, 14],
+     [10, 11, 15, 16]]
+    """
+
+=== task 116 (Kotlin/6) ===
+def count_words(input_string: str) -> int:
+    """
+    Write a Python function that takes a string as input (length not exceeding 80 characters)
+    and counts the number of unique words in it. Words in the input string are separated by spaces.
+
+    Example:
+    >>> count_words("This is a book")
+    4
+    >>> count_words("   Hello   World!   ")
+    2
+    >>> count_words("A  string  with  multiple  spaces")
+    5
+    """
+
+=== task 117 (Kotlin/19) ===
+def calculate_max_vaccinations(initial_amount: int, monthly_savings: int) -> int:
+    """
+    Time passed quickly, and Wang Wang had reached the age of months for vaccination. Wang Wang came to the hospital and wanted to give himself a shot of rabies vaccine, but he couldn't resist the doctor's temptation. He needs a total of 4 injections. He first received three shots of Miao Sanduo, and then the rabies vaccine. A shot of Miao Sanduo costs 120 yuan, and a shot of rabies vaccine costs 100 yuan. However, Wang Wang only has a yuan of money and cannot take all the shots at once. At this time, the doctor said: "How can we complete the injection at one time? There needs to be a month's interval between every two injections..." So Wang Wang decided to save money while giving himself injections (because Wang Wang is a meow who loves injections), Wang Wang If I can save B yuan every month, how many vaccinations can Wangwang get on time?
+    
+    Example:
+    >>> calculate_max_vaccinations(10, 200)
+    0
+    >>> calculate_max_vaccinations(150, 100)
+    2
+    >>> calculate_max_vaccinations(500, 100)
+    4
+    """
+
+=== task 120 (Kotlin/30) ===
+import math
+from typing import List
+
+def sum_and_simplify_fractions(fractions: List[str]) -> str:
+    """
+    Sum the given list of fractions and simplify the resulting fraction.
+    The simplification process involves finding the greatest common divisor (GCD)
+    of the numerator and the denominator and dividing both by this GCD. 
+    If the denominator after simplification is 1, only the numerator is returned.
+
+    Example:
+    >>> sum_and_simplify_fractions(["1/2", "1/3"])
+    '5/6'
+    >>> sum_and_simplify_fractions(["1/6", "1/4", "1/3"])
+    '3/4'
+    """
+
+=== task 121 (Kotlin/34) ===
+from datetime import datetime, timedelta
+
+def get_next_day_date(current_date: str) -> str:
+    """
+    Calculates the date of the next day based on a given date in the format yyyy-mm-dd.
+    Assumes valid input dates ranging from 1600-01-01 to 2999-12-30.
+
+    Example:
+    >>> get_next_day_date("2010-07-05")
+    '2010-07-06'
+    >>> get_next_day_date("2020-02-28")
+    '2020-02-29' # For a leap year
+    >>> get_next_day_date("2020-12-31")
+    '2021-01-01' # For end of the year
+    """
+
+=== task 125 (Lua/34) ===
+from typing import List
+
+def make_equal_again(n: int, a: List[int]) -> int:
+    """
+    You are given a list a of n integers. You can perform at most one operation where you select three integers i, j, x (1 <= i <= j <= n) and replace all elements from a[i] to a[j] with x, at a cost of (j - i + 1).
+    Find the minimum cost to make all elements in the list equal.
+
+    >>> make_equal_again(3, [1, 2, 1])
+    1
+    >>> make_equal_again(5, [5, 5, 1, 5, 5])
+    1
+    """
+
+=== task 126 (PHP/8) ===
+def compare_cards(trump_suit: str, card1: str, card2: str) -> int:
+    """
+    Compares two playing cards to determine which one is higher based on a given trump suit.
+    In this game, each card is represented by its suit and rank (e.g., '8D', 'QS').
+    The trump suit is one of the four suits: Spades (S), Hearts (H), Diamonds (D), or Clubs (C).
+    The rules for comparison are as follows:
+    - If neither card is of the trump suit, the card with the higher rank wins.
+    - If both cards are of the trump suit, the card with the higher rank wins.
+    - If one card is of the trump suit and the other is not, the trump suit card wins regardless of rank.
+    - If both cards have the same rank, the result is a draw.
+    
+    Args:
+        trump_suit: The trump suit
+        card1: Card string
+        card2: Card string
+        
+    Returns:
+        1 if the first card wins, -1 if the second card wins, and 0 for a draw.
+    """
+
+=== task 137 (Perl/3) ===
+from typing import List
+
+def projection_area(grid: List[List[int]]) -> int:
+    """
+    Calculate the total area of projections on the xy, yz, and zx planes of a stack of cubes.
+    Each value v = grid[i][j] represents a stack of v cubes at cell (i, j).
+    The function returns the total area of all three projections.
+    >>> projection_area([[1,2],[3,4]])
+    17
+    >>> projection_area([[2]])
+    5
+    """
+
+=== task 138 (Perl/5) ===
+from typing import List
+
+def total_surface_area(grid: List[List[int]]) -> int:
+    """
+    Calculate the total surface area of irregular three-dimensional shapes formed by 1 x 1 x 1 cubes.
+    The value v = grid[i][j] represents v cubes stacked at cell (i, j).
+    The function returns the total surface area of these shapes, including the bottom area.
+    >>> total_surface_area([[2]])
+    10
+    >>> total_surface_area([[1,2],[3,4]])
+    34
+    """
+
+=== task 146 (PowerShell/23) ===
+def get_most_frequent_dice_sum(s1: int, s2: int, s3: int) -> int:
+    """
+    Determines the most frequently occurring sum when rolling three dice with specified numbers of sides.
+    The dice have s1, s2, and s3 sides, respectively. The function calculates all possible sums and 
+    returns the smallest sum that appears most frequently.
+
+    Example:
+    >>> get_most_frequent_dice_sum(3, 2, 3)
+    5
+    >>> get_most_frequent_dice_sum(4, 3, 6)
+    8
+    """
+
+=== task 149 (PowerShell/37) ===
+from typing import List
+
+def get_special_primes(length: int) -> List[int]:
+    """
+    This function finds all special prime numbers of a given length. A special prime is defined as a number where each right-truncated version is also a prime. For example, 2339 is a special prime of length 4 because 2339, 233, 23, and 2 are all primes.
+
+    Parameters:
+    - length (int): The length of the special prime numbers to find.
+
+    Returns:
+    List[int]: A list of special prime numbers of the specified length.
+
+    Example:
+    >>> get_special_primes(2)
+    [23, 29, 31, 37, 53, 59, 71, 73, 79]
+    # Returns all 2-digit special prime numbers.
+    """
+
+=== task 165 (R/32) ===
+from typing import List
+
+def maximum_profit(price_sequence: List[int]) -> int:
+    """
+    This function, maximum_profit, calculates the maximum profit that can be obtained by buying and selling a stock at most twice. The input is a list representing the stock prices over a number of days.
+    The function returns the maximum profit that can be achieved under the constraint that the second buy can only happen after the first sell.
+    The stock can be bought and sold on the same day.
+
+    Examples:
+    >>> maximum_profit([5, 14, -2, 4, 9, 3, 17])
+    28
+    >>> maximum_profit([6, 8, 7, 4, 1, -2])
+    2
+    >>> maximum_profit([18, 9, 5, 2])
+    0
+    """
+
+=== task 177 (Ruby/17) ===
+def minimum_swaps_to_group_companies(s: str) -> int:
+    """
+    Calculates the minimum number of seat swaps required to group representatives of the same company together.
+    Given a string representing a sequence of seats occupied by representatives of three companies, A, B, and T,
+    the function returns the minimum number of swaps needed so that all representatives of each company are seated together.
+    The input string contains only the characters 'A', 'B', and 'T', and each character represents a seat taken by a representative from the respective companies.
+
+    Examples:
+    >>> minimum_swaps_to_group_companies("TABTABBTTTT")
+    3
+    >>> minimum_swaps_to_group_companies("BBTAAT")
+    1
+    """
+
+=== task 183 (Rust/14) ===
+from typing import List
+
+def max_triangle_path_sum(triangle: List[List[int]]) -> int:
+    """
+    Calculates the maximum sum of numbers along a path from the top to the bottom of a given numerical triangle.
+
+    The path moves down to either the nearest left or right number on the next row. The difference between the number of moves to the left and to the right must not exceed one.
+
+    Arguments:
+    - triangle: A list of lists of int, representing the rows of the numerical triangle. Each inner list represents a row in the triangle.
+
+    Returns:
+    - The maximum sum achievable on any valid path from the top to the bottom of the triangle.
+
+    Examples:
+    >>> max_triangle_path_sum([[7], [3, 8], [8, 1, 0], [2, 7, 4, 4], [4, 5, 2, 6, 5]])
+    27
+    >>> max_triangle_path_sum([[3], [3, 1], [5, 2, 3]])
+    11
+    """
+
+=== task 193 (Scheme/3) ===
+def roman_to_int(roman: str) -> int:
+    """
+    Converts a Roman numeral to an integer.
+
+    Examples:
+    >>> roman_to_int("III")
+    3
+    >>> roman_to_int("IV")
+    4
+    >>> roman_to_int("IX")
+    9
+    >>> roman_to_int("LVIII")
+    58
+    >>> roman_to_int("MCMXCIV")
+    1994
+    """
+
+=== task 195 (Scheme/21) ===
+from typing import List, Tuple
+
+def minimum_nuts_to_defeat_zombies(zombie_info: List[Tuple[int, int]]) -> int:
+    """
+    This function calculates the minimum number of nuts required to defeat all zombies in a game scenario.
+    The game field is a 6x60 grid, with zombies appearing at the rightmost column (column 60) and moving left each second.
+    A nut can be placed at the leftmost column (column 1) of any row, instantly defeating all zombies in that row.
+
+    'zombie_info' is a list of tuples, each tuple containing a row number and the time of appearance for a zombie.
+    The function returns the minimum number of nuts needed to defeat all zombies.
+
+    Examples:
+    >>> minimum_nuts_to_defeat_zombies([(1, 1), (2, 2), (3, 3)])
+    3
+    >>> minimum_nuts_to_defeat_zombies([(1, 1), (1, 2), (1, 3)])
+    1
+    >>> minimum_nuts_to_defeat_zombies([(1, 1), (2, 2), (1, 61)])
+    2
+    """
+
+=== task 198 (Scheme/28) ===
+from typing import List
+
+def max_calorie_value(max_volume: int, max_weight: int, food_items: List[List[int]]) -> int:
+    """
+    Calculates the maximum total calories that can be carried within the given volume and weight constraints.
+    Each food item is represented as a list of three values: volume, weight, and calorie content.
+    The function selects a combination of these items to maximize the total calorie content without exceeding the volume and weight limits.
+    Each food item can only be used once.
+
+    Examples:
+    >>> max_calorie_value(300, 300, [[100, 50, 200], [200, 100, 300], [150, 150, 400]])
+    600
+    """
+
+=== task 204 (Shell/14) ===
+from typing import List
+
+def find_target_positions(nums: str, target: int) -> List[int]:
+    """Find the start and end positions of the target value in a non-decreasing list.
+    The function takes a string representing the list and an integer target.
+    Returns the start and end positions of the target, or [-1, -1] if not found.
+    >>> find_target_positions("5 7 7 8 8 10", 8)
+    [3, 4]
+    >>> find_target_positions("5 7 7 8 8 10", 6)
+    [-1, -1]
+    """
+
+=== task 205 (Shell/21) ===
+def find_substring_index(haystack: str, needle: str) -> int:
+    """
+    This function finds the first occurrence of the substring 'needle' in the string 'haystack'.
+    It returns the index of the first character of the first occurrence of 'needle'.
+    If 'needle' is not a part of 'haystack', it returns -1.
+    Example Usage:
+    >>> find_substring_index("hello", "ll")
+    2
+    >>> find_substring_index("abcd", "e")
+    -1
+    >>> find_substring_index("openai", "ai")
+    4
+    """
+
+=== task 209 (Swift/12) ===
+from typing import List
+
+def most_frequent_target_after_key(nums: List[int], key: int) -> int:
+    """
+    Finds the integer 'target' that most frequently appears immediately after the specified 'key' in the list 'nums'.
+
+    >>> most_frequent_target_after_key([1, 2, 1, 2, 3, 1, 2, 3], 1)
+    2 # The number 2 appears twice after 1, more frequently than any other number.
+    >>> most_frequent_target_after_key([1, 1, 1, 2, 2, 2, 1, 3, 3], 1)
+    1 # The number 1 appears once after 1, which is the most frequent.
+    """
+
+=== task 210 (Swift/24) ===
+from typing import List
+
+def find_smallest_word_in_matrix(matrix: List[List[str]]) -> str:
+    """
+    Finds the lexicographically smallest word in a given matrix of characters.
+    The matrix consists of lowercase letters and '#'. A word is defined as a sequence
+    of letters either horizontally from left to right or vertically from top to bottom,
+    without crossing '#'. The word must be at least 2 characters long and be bounded by '#'
+    or the edge of the matrix on both ends.
+
+    Example:
+    >>> find_smallest_word_in_matrix([["a", "b", "c"], ["#", "d", "#"], ["e", "f", "g"]])
+    'abc'
+    """
+
+=== task 215 (Tcl/13) ===
+from typing import List
+
+def construct_common_elements_array(nums1: List[int], nums2: List[int], nums3: List[int]) -> List[int]:
+    """
+    Construct a list of unique elements that appear in at least two out of three lists.
+    The elements are in ascending order.
+    >>> construct_common_elements_array([1, 2, 3], [4, 3, 2], [5, 6, 2])
+    [2, 3]
+    >>> construct_common_elements_array([3, 1], [2, 3], [1])
+    [1, 3]
+    """
+
+=== task 216 (Tcl/21) ===
+from typing import List
+
+def find_max_population_year(logs: List[List[int]]) -> int:
+    """
+    This function finds the earliest year with the highest population.
+    Each element in 'logs' is a two-element list [birth, death] representing
+    the birth and death years of a person.
+    A person is counted in the population for each year from their birth year
+    up to the year before their death.
+    >>> find_max_population_year([[1900, 1950], [1940, 2000], [1950, 2000]])
+    1940
+    >>> find_max_population_year([[2000, 2010], [1975, 2005], [1975, 2003]])
+    2000
+    """
+
+=== task 222 (VimScript/39) ===
+def sum_of_xor_subarrays(A: list[int], n: int) -> int:
+    """
+    Given a list A of integers, the task is to calculate the sum of the XOR
+    of all subarrays. A subarray is defined by a pair of indices (L, R) such
+    that 1 <= L <= R <= n, where n is the size of the list. The XOR sum of
+    a subarray is the result of XORing all elements from L to R. The final
+    result is the sum of the XOR sums for all possible subarrays.
+
+    Example cases:
+        >>> sum_of_xor_subarrays([1, 2, 3, 4, 5], 5)
+        39
+    """

@@ -1,0 +1,6 @@
+{
+  "task_id": 192,
+  "original_mceval_id": "Scala/18",
+  "prompt": "def number_to_words(num: int) -> str:\n    \"\"\"\n    Convert a non-negative integer to its English representation.\n\n    Args:\n        num: The number to be converted.\n\n    Returns:\n        The English representation of the number.\n\n    Examples:\n        >>> number_to_words(123)\n        'One Hundred Twenty Three'\n\n        >>> number_to_words(12345)\n        'Twelve Thousand Three Hundred Forty Five'\n\n        >>> number_to_words(1234567)\n        'One Million Two Hundred Thirty Four Thousand Five Hundred Sixty Seven'\n    \"\"\"\n",
+  "tests": "def check(candidate):\n    assert candidate(567) == \"Five Hundred Sixty Seven\"\n    assert candidate(123456) == \"One Hundred Twenty Three Thousand Four Hundred Fifty Six\"\n    assert candidate(987654321) == \"Nine Hundred Eighty Seven Million Six Hundred Fifty Four Thousand Three Hundred Twenty One\"\n\ndef test_check():\n    check(number_to_words)\n\ntest_check()\n"
+}

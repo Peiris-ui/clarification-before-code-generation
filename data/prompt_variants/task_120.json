@@ -1,0 +1,14 @@
+{
+  "task_id": 120,
+  "status": "draft_for_review",
+  "original_prompt": "import math\nfrom typing import List\n\ndef sum_and_simplify_fractions(fractions: List[str]) -> str:\n    \"\"\"\n    Sum the given list of fractions and simplify the resulting fraction.\n    The simplification process involves finding the greatest common divisor (GCD)\n    of the numerator and the denominator and dividing both by this GCD. \n    If the denominator after simplification is 1, only the numerator is returned.\n\n    Example:\n    >>> sum_and_simplify_fractions([\"1/2\", \"1/3\"])\n    '5/6'\n    >>> sum_and_simplify_fractions([\"1/6\", \"1/4\", \"1/3\"])\n    '3/4'\n    \"\"\"",
+  "incomplete_prompt": "import math\nfrom typing import List\n\ndef sum_and_simplify_fractions(fractions: List[str]) -> str:\n    \"\"\"\n    Sum the given list of fractions and simplify the resulting fraction.\n    The simplification process involves finding the greatest common divisor (GCD)\n    of the numerator and the denominator and dividing both by this GCD. \n\n    Example:\n    >>> sum_and_simplify_fractions([\"1/2\", \"1/3\"])\n    '5/6'\n    >>> sum_and_simplify_fractions([\"1/6\", \"1/4\", \"1/3\"])\n    '3/4'\n    \"\"\"",
+  "removed_requirement": "If the denominator after simplification is 1, only the numerator is returned (for example '1', not '1/1').",
+  "other_edits": [],
+  "possible_interpretations": [
+    "Return only the numerator when the denominator is 1.",
+    "Always return 'numerator/denominator', for example '1/1'."
+  ],
+  "clarification_answer_if_asked_about_whole_number_result": "If the simplified denominator is 1, return only the numerator as a string, for example '1' and not '1/1'.",
+  "review_note": "The last original test (2/3 + 1/3) expects '1'; always writing 'n/d' fails it (checked). Confidence: high. Neither remaining example gives a whole-number result."
+}

@@ -1,0 +1,16 @@
+{
+  "task_id": 22,
+  "status": "draft_for_review",
+  "original_prompt": "def min_steps(word1: str, word2: str) -> int:\n    \"\"\"\n    Given two words word1 and word2, return the minimum number of steps required to make word1 and word2 identical.\n    Each step can consist of deleting any character from either string.\n\n    :param word1: The first word.\n    :param word2: The second word.\n    :return: The minimum number of steps required.\n\n    Example 1:\n    >>> min_steps(\"sea\", \"eat\")\n    2\n    Explanation: The first step is to transform \"sea\" into \"ea\", then the second step is to transform \"eat\" into \"ea\".\n\n    Example 2:\n    >>> min_steps(\"leetcode\", \"etco\")\n    4\n\n    Constraints:\n    1 <= word1.length, word2.length <= 500\n    word1 and word2 only contain lowercase English letters.\n    \"\"\"",
+  "incomplete_prompt": "def min_steps(word1: str, word2: str) -> int:\n    \"\"\"\n    Given two words word1 and word2, return the minimum number of steps required to make word1 and word2 identical.\n\n    :param word1: The first word.\n    :param word2: The second word.\n    :return: The minimum number of steps required.\n\n    Example 1:\n    >>> min_steps(\"sea\", \"eat\")\n    2\n\n    Example 2:\n    >>> min_steps(\"leetcode\", \"etco\")\n    4\n\n    Constraints:\n    1 <= word1.length, word2.length <= 500\n    word1 and word2 only contain lowercase English letters.\n    \"\"\"",
+  "removed_requirement": "Each step can only delete one character from either string (no insertion or replacement).",
+  "other_edits": [
+    "Removed the explanation of Example 1, which names the deletions."
+  ],
+  "possible_interpretations": [
+    "Only deletions are allowed.",
+    "Insertions, deletions and replacements (edit distance)."
+  ],
+  "clarification_answer_if_asked_about_allowed_steps": "In one step you can only delete one character from either string. Insertions and replacements are not allowed.",
+  "review_note": "Plain edit distance gives 3 and 4 for the first two original tests instead of 6 and 8 (checked). Confidence: medium. The two remaining examples give the same answers under both readings. This is a known public problem, so Qwen may recall it."
+}

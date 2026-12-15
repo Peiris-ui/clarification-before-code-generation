@@ -1,0 +1,37 @@
+{
+  "purpose": "final experiment clarification gate, thinking off",
+  "model": "qwen3.5:9b",
+  "model_digest": "d63f830f28d515fefea546f213fca7a75e9dd5176ef51a6deabc952d1c99a911",
+  "conditions": {
+    "G1_open_check": {
+      "system": "You review a Python function specification before any code is written. Two competent developers will implement it independently, using only the text they are given. Decide whether the specification leaves some behaviour open, so that for some input the two developers could reasonably return different outputs and neither the description nor the examples settle which one is right. If yes, set needs_clarification to true and write ONE short question about the most important open behaviour. If the text already settles every such point, set needs_clarification to false and leave question empty. Do not ask about style, performance or anything the text already settles. Answer with JSON only.",
+      "schema": {
+        "type": "object",
+        "properties": {
+          "open_behaviour": {
+            "type": "string"
+          },
+          "needs_clarification": {
+            "type": "boolean"
+          },
+          "question": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "open_behaviour",
+          "needs_clarification",
+          "question"
+        ]
+      },
+      "think": false,
+      "options": {
+        "temperature": 0,
+        "seed": 42,
+        "num_ctx": 32768,
+        "num_predict": 600
+      },
+      "wrap_user": true
+    }
+  }
+}

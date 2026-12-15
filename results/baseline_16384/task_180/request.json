@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "def find_longest_palindrome(s: str) -> int:\n    \"\"\"Finds the longest palindrome within a given string.\n\n    The function takes a single argument, s, which is a string that may include letters, numbers, and symbols.\n    It returns the length of the longest palindrome that can be found within the string.\n    Palindromes are sequences that read the same backward as forward.\n    Note: The function is case-sensitive and considers each character.\n\n    Example:\n    >>> find_longest_palindrome(\"ABBA\")\n    4\n    >>> find_longest_palindrome(\"12ABBA\")\n    4\n    >>> find_longest_palindrome(\"A\")\n    1\n    >>> find_longest_palindrome(\"ABAKK\")\n    3\n    >>> find_longest_palindrome(\"51233214\")\n    6\n    >>> find_longest_palindrome(\"abaaab\")\n    5\n    \"\"\""
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 32768,
+    "num_predict": 16384
+  },
+  "think": true
+}

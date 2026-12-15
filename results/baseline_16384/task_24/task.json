@@ -1,0 +1,6 @@
+{
+  "task_id": 24,
+  "original_mceval_id": "CoffeeScript/19",
+  "prompt": "def num_tile_possibilities(tiles: str) -> int:\n    \"\"\"Given a set of letter tiles, each represented by a letter in `tiles`, return the number of possible non-empty letter sequences that can be printed.\n\n    Args:\n        tiles: A string representing the set of letter tiles.\n\n    Returns:\n        The number of possible letter sequences.\n\n    Examples:\n        >>> num_tile_possibilities(\"AAB\")\n        8\n        >>> num_tile_possibilities(\"AAABBC\")\n        188\n        >>> num_tile_possibilities(\"V\")\n        1\n    \"\"\"",
+  "tests": "def check(candidate):\n    assert candidate(\"ABC\") == 15, 'Test Case 1 Failed'\n    assert candidate(\"ABCD\") == 64, 'Test Case 2 Failed'\n    assert candidate(\"XYZ\") == 15, 'Test Case 3 Failed'\n\ndef test_check():\n    check(num_tile_possibilities)\n\ntest_check()\n"
+}

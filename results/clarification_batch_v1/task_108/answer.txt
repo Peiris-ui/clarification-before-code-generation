@@ -1,0 +1,4 @@
+{
+"type": "code",
+"content": "from typing import List, Tuple, Union\n\ndef check_matrix_parity(matrix: List[List[int]]) -> Union[str, Tuple[int, int]]:\n    n = len(matrix)\n    if n == 0:\n        return \"OK\"\n    \n    row_sums = [sum(row) for row in matrix]\n    col_sums = [sum(matrix[i][j] for i in range(n)) for j in range(n)]\n\n    odd_rows = [i for i, s in enumerate(row_sums) if s % 2 != 0]\n    odd_cols = [j for j, s in enumerate(col_sums) if s % 2 != 0]\n\n    if not odd_rows and not odd_cols:\n        return \"OK\"\n    \n    if len(odd_rows) == 1 and len(odd_cols) == 1:\n        return (odd_rows[0], odd_cols[0])\n    \n    return \"Corrupt\""
+}

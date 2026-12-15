@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "from typing import List\n\ndef calculate_image_similarity(image1: List[List[int]], image2: List[List[int]]) -> float:\n    \"\"\"\n    Calculate the similarity percentage between two binary images represented as arrays of 0s and 1s.\n    The similarity is determined by the percentage of matching pixel values at corresponding positions in both images.\n\n    Args:\n        image1: A matrix of integers (0 or 1) representing the first binary image.\n        image2: A matrix of integers (0 or 1) representing the second binary image.\n\n    Returns:\n        A float representing the similarity percentage between the two images.\n\n    Examples:\n        >>> calculate_image_similarity(np.array([[1, 0, 1], [0, 1, 0], [1, 0, 1]]), np.array([[1, 1, 0], [0, 1, 0], [1, 0, 1]]))\n        77.78\n        >>> calculate_image_similarity(np.array([[1, 0], [0, 1]]), np.array([[0, 1], [1, 0]]))\n        0.0\n    \"\"\"\n"
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 32768,
+    "num_predict": 16384
+  },
+  "think": true
+}

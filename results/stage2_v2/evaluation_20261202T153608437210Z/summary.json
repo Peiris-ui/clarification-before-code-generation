@@ -1,0 +1,343 @@
+{
+  "rows": [
+    {
+      "task_id": 8,
+      "original_prompt": "PASS",
+      "incomplete_direct": "ASSERTION_FAILURE",
+      "gate_asked": true,
+      "incomplete_plus_answered_question": "PASS",
+      "condition3_effective": "PASS"
+    },
+    {
+      "task_id": 23,
+      "original_prompt": "PASS",
+      "incomplete_direct": "PASS",
+      "gate_asked": true,
+      "incomplete_plus_answered_question": "PASS",
+      "condition3_effective": "PASS"
+    },
+    {
+      "task_id": 29,
+      "original_prompt": "PASS",
+      "incomplete_direct": "PASS",
+      "gate_asked": true,
+      "incomplete_plus_answered_question": "RUNTIME_ERROR",
+      "condition3_effective": "RUNTIME_ERROR"
+    },
+    {
+      "task_id": 56,
+      "original_prompt": "NO_ANSWER",
+      "incomplete_direct": "ASSERTION_FAILURE",
+      "gate_asked": true,
+      "incomplete_plus_answered_question": "ASSERTION_FAILURE",
+      "condition3_effective": "ASSERTION_FAILURE"
+    },
+    {
+      "task_id": 58,
+      "original_prompt": "PASS",
+      "incomplete_direct": "PASS",
+      "gate_asked": true,
+      "incomplete_plus_answered_question": "PASS",
+      "condition3_effective": "PASS"
+    },
+    {
+      "task_id": 87,
+      "original_prompt": "PASS",
+      "incomplete_direct": "ASSERTION_FAILURE",
+      "gate_asked": true,
+      "incomplete_plus_answered_question": "PASS",
+      "condition3_effective": "PASS"
+    },
+    {
+      "task_id": 108,
+      "original_prompt": "ASSERTION_FAILURE",
+      "incomplete_direct": "ASSERTION_FAILURE",
+      "gate_asked": true,
+      "incomplete_plus_answered_question": "ASSERTION_FAILURE",
+      "condition3_effective": "ASSERTION_FAILURE"
+    },
+    {
+      "task_id": 140,
+      "original_prompt": "PASS",
+      "incomplete_direct": "PASS",
+      "gate_asked": true,
+      "incomplete_plus_answered_question": "PASS",
+      "condition3_effective": "PASS"
+    },
+    {
+      "task_id": 151,
+      "original_prompt": "ASSERTION_FAILURE",
+      "incomplete_direct": "ASSERTION_FAILURE",
+      "gate_asked": true,
+      "incomplete_plus_answered_question": "ASSERTION_FAILURE",
+      "condition3_effective": "ASSERTION_FAILURE"
+    },
+    {
+      "task_id": 152,
+      "original_prompt": "ASSERTION_FAILURE",
+      "incomplete_direct": "ASSERTION_FAILURE",
+      "gate_asked": true,
+      "incomplete_plus_answered_question": "ASSERTION_FAILURE",
+      "condition3_effective": "ASSERTION_FAILURE"
+    },
+    {
+      "task_id": 207,
+      "original_prompt": "ASSERTION_FAILURE",
+      "incomplete_direct": "ASSERTION_FAILURE",
+      "gate_asked": true,
+      "incomplete_plus_answered_question": "PASS",
+      "condition3_effective": "PASS"
+    },
+    {
+      "task_id": 208,
+      "original_prompt": "PASS",
+      "incomplete_direct": "ASSERTION_FAILURE",
+      "gate_asked": true,
+      "incomplete_plus_answered_question": "ASSERTION_FAILURE",
+      "condition3_effective": "ASSERTION_FAILURE"
+    },
+    {
+      "task_id": 223,
+      "original_prompt": "PASS",
+      "incomplete_direct": "PASS",
+      "gate_asked": true,
+      "incomplete_plus_answered_question": "PASS",
+      "condition3_effective": "PASS"
+    },
+    {
+      "task_id": 224,
+      "original_prompt": "PASS",
+      "incomplete_direct": "PASS",
+      "gate_asked": true,
+      "incomplete_plus_answered_question": "PASS",
+      "condition3_effective": "PASS"
+    }
+  ],
+  "source": "G1_open_check",
+  "raw": {
+    "clarified_G1_open_check|8": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.42,
+      "task_id": 8
+    },
+    "clarified_G1_open_check|23": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.27,
+      "task_id": 23
+    },
+    "clarified_G1_open_check|29": {
+      "status": "RUNTIME_ERROR",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 11, in <module>\n  File \"benchmark_tests.py\", line 9, in test_check\n  File \"benchmark_tests.py\", line 2, in check\n  File \"generated_code.py\", line 10, in parse_date\nKeyError: 'Aug'\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 29
+    },
+    "clarified_G1_open_check|56": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 11, in <module>\n  File \"benchmark_tests.py\", line 9, in test_check\n  File \"benchmark_tests.py\", line 5, in check\nAssertionError\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.23,
+      "task_id": 56
+    },
+    "clarified_G1_open_check|58": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 58
+    },
+    "clarified_G1_open_check|87": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.27,
+      "task_id": 87
+    },
+    "clarified_G1_open_check|108": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 10, in <module>\n  File \"benchmark_tests.py\", line 8, in test_check\n  File \"benchmark_tests.py\", line 3, in check\nAssertionError\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 108
+    },
+    "clarified_G1_open_check|140": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 140
+    },
+    "clarified_G1_open_check|151": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 16, in <module>\n  File \"benchmark_tests.py\", line 14, in test_check\n  File \"benchmark_tests.py\", line 11, in check\nAssertionError: Test case 1 failed: expected 3x^4-2x^3+x-5, got 3x^4-2x^31x-5\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 151
+    },
+    "clarified_G1_open_check|152": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 21, in <module>\n  File \"benchmark_tests.py\", line 18, in test_check\n  File \"benchmark_tests.py\", line 6, in check\nAssertionError: Test case 2 failed\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 152
+    },
+    "clarified_G1_open_check|207": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 207
+    },
+    "clarified_G1_open_check|208": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 11, in <module>\n  File \"benchmark_tests.py\", line 9, in test_check\n  File \"benchmark_tests.py\", line 3, in check\nAssertionError: Test 2 failed\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 208
+    },
+    "clarified_G1_open_check|223": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 223
+    },
+    "clarified_G1_open_check|224": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 224
+    },
+    "direct_incomplete|8": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 10, in <module>\n  File \"benchmark_tests.py\", line 8, in test_check\n  File \"benchmark_tests.py\", line 3, in check\nAssertionError\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 8
+    },
+    "direct_incomplete|23": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 23
+    },
+    "direct_incomplete|29": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 29
+    },
+    "direct_incomplete|56": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 11, in <module>\n  File \"benchmark_tests.py\", line 9, in test_check\n  File \"benchmark_tests.py\", line 5, in check\nAssertionError\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 56
+    },
+    "direct_incomplete|58": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 58
+    },
+    "direct_incomplete|87": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 16, in <module>\n  File \"benchmark_tests.py\", line 14, in test_check\n  File \"benchmark_tests.py\", line 11, in check\nAssertionError: Input: [[1, 2, 3], [4, 5, 6], [7, 8, 9]], Expected: 25, Got: 30\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 87
+    },
+    "direct_incomplete|108": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 10, in <module>\n  File \"benchmark_tests.py\", line 8, in test_check\n  File \"benchmark_tests.py\", line 3, in check\nAssertionError\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 108
+    },
+    "direct_incomplete|140": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.32,
+      "task_id": 140
+    },
+    "direct_incomplete|151": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 16, in <module>\n  File \"benchmark_tests.py\", line 14, in test_check\n  File \"benchmark_tests.py\", line 11, in check\nAssertionError: Test case 1 failed: expected 3x^4-2x^3+x-5, got 3x^4-2x^3+1x-5\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.3,
+      "task_id": 151
+    },
+    "direct_incomplete|152": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 21, in <module>\n  File \"benchmark_tests.py\", line 18, in test_check\n  File \"benchmark_tests.py\", line 3, in check\nAssertionError: Test case 1 failed\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.27,
+      "task_id": 152
+    },
+    "direct_incomplete|207": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 11, in <module>\n  File \"benchmark_tests.py\", line 9, in test_check\n  File \"benchmark_tests.py\", line 3, in check\nAssertionError\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 207
+    },
+    "direct_incomplete|208": {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 11, in <module>\n  File \"benchmark_tests.py\", line 9, in test_check\n  File \"benchmark_tests.py\", line 3, in check\nAssertionError: Test 2 failed\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 208
+    },
+    "direct_incomplete|223": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.23,
+      "task_id": 223
+    },
+    "direct_incomplete|224": {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 224
+    }
+  }
+}

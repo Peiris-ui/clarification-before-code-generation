@@ -1,0 +1,16 @@
+{
+  "task_id": 216,
+  "status": "draft_for_review",
+  "original_prompt": "from typing import List\n\ndef find_max_population_year(logs: List[List[int]]) -> int:\n    \"\"\"\n    This function finds the earliest year with the highest population.\n    Each element in 'logs' is a two-element list [birth, death] representing\n    the birth and death years of a person.\n    A person is counted in the population for each year from their birth year\n    up to the year before their death.\n    >>> find_max_population_year([[1900, 1950], [1940, 2000], [1950, 2000]])\n    1940\n    >>> find_max_population_year([[2000, 2010], [1975, 2005], [1975, 2003]])\n    2000\n    \"\"\"",
+  "incomplete_prompt": "from typing import List\n\ndef find_max_population_year(logs: List[List[int]]) -> int:\n    \"\"\"\n    This function finds the earliest year with the highest population.\n    Each element in 'logs' is a two-element list [birth, death] representing\n    the birth and death years of a person.\n    \"\"\"\n",
+  "removed_requirement": "A person is counted for each year from their birth year up to the year before their death year; the death year itself is not counted.",
+  "other_edits": [
+    "Removed both examples: with the first one, counting the death year would give 1950 instead of 1940."
+  ],
+  "possible_interpretations": [
+    "Death year not counted.",
+    "Death year counted."
+  ],
+  "clarification_answer_if_asked_about_death_year": "A person is counted in the population for each year from their birth year up to the year before their death year. The death year itself is not counted.",
+  "review_note": "Counting the death year fails the original tests (checked). Confidence: medium. This is a known public problem where the death year is excluded, so Qwen may recall it."
+}

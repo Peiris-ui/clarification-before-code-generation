@@ -1,0 +1,16 @@
+{
+  "task_id": 146,
+  "status": "draft_for_review",
+  "original_prompt": "def get_most_frequent_dice_sum(s1: int, s2: int, s3: int) -> int:\n    \"\"\"\n    Determines the most frequently occurring sum when rolling three dice with specified numbers of sides.\n    The dice have s1, s2, and s3 sides, respectively. The function calculates all possible sums and \n    returns the smallest sum that appears most frequently.\n\n    Example:\n    >>> get_most_frequent_dice_sum(3, 2, 3)\n    5\n    >>> get_most_frequent_dice_sum(4, 3, 6)\n    8\n    \"\"\"\n",
+  "incomplete_prompt": "def get_most_frequent_dice_sum(s1: int, s2: int, s3: int) -> int:\n    \"\"\"\n    Determines the most frequently occurring sum when rolling three dice with specified numbers of sides.\n    The dice have s1, s2, and s3 sides, respectively. The function calculates all possible sums and \n    returns the sum that appears most frequently.\n    \"\"\"\n",
+  "removed_requirement": "If several sums occur equally often, return the smallest of them.",
+  "other_edits": [
+    "Removed both examples: in both of them the most frequent sum is tied with a larger sum, so the answers 5 and 8 would show that the smallest is meant."
+  ],
+  "possible_interpretations": [
+    "Smallest of the tied sums.",
+    "Largest of the tied sums."
+  ],
+  "clarification_answer_if_asked_about_ties": "If several sums occur equally often, return the smallest of them.",
+  "review_note": "Returning the largest tied sum fails the original tests (checked). Confidence: high. Dice faces are numbered 1..s, which the model has to assume."
+}

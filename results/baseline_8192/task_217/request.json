@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "from typing import List\n\ndef can_be_equal_by_rotation(mat: List[List[int]], target: List[List[int]]) -> bool:\n    \"\"\"\n    Check if rotating 'mat' 90 degrees clockwise any number of times\n    can make it identical to 'target'.\n\n    >>> can_be_equal_by_rotation([[0, 1], [1, 0]], [[1, 0], [0, 1]])\n    True\n    >>> can_be_equal_by_rotation([[0, 1], [1, 1]], [[1, 0], [0, 1]])\n    False\n    \"\"\""
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 16384,
+    "num_predict": 8192
+  },
+  "think": true
+}

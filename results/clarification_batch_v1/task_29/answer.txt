@@ -1,0 +1,4 @@
+{
+  "type": "code",
+  "content": "from typing import List\nfrom datetime import datetime\n\ndef parse_date(date_str: str) -> List[int]:\n    dt = datetime.strptime(date_str, \"%d %b %Y\")\n    return [dt.day, dt.month, dt.year]"
+}

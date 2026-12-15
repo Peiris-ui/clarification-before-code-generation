@@ -1,0 +1,6 @@
+{
+  "task_id": 130,
+  "original_mceval_id": "PHP/36",
+  "prompt": "def evaluate_polish_expression(expression: str) -> float:\n    \"\"\"\n    Evaluate a Polish expression and return the result.\n    In Polish notation, operators precede their operands. For example, the expression \"+ 11.0 12.0\" is equivalent to \"11.0 + 12.0\".\n    Supported operators are +, -, *, and /.\n    \n    Args:\n        expression: A string containing a valid Polish expression separated by spaces.\n    \n    Returns:\n        A float representing the result of evaluating the expression.\n\n    Example:\n    >>> evaluate_polish_expression(\"+ 11.0 12.0\")\n    23.0\n    >>> evaluate_polish_expression(\"* + 2.0 3.0 4.0\")\n    20.0\n    \"\"\"",
+  "tests": "def check(candidate):\n    assert candidate(\"* + 11.0 12.0 + 24.0 35.0\") == 1357.0\n    assert candidate(\"+ 2.0 2.0\") == 4.0\n    assert candidate(\"- 10.0 5.0\") == 5.0\n\n    # Testcase 1\n    expression1 = \"+ 11.0 12.0\"\n    result1 = candidate(expression1)\n    assert result1 == 23.0\n\n    # Testcase 2\n    expression2 = \"* + 2.0 3.0 4.0\"\n    result2 = candidate(expression2)\n    assert result2 == 20.0\n\ndef test_check():\n    check(evaluate_polish_expression)\n\ntest_check()\n"
+}

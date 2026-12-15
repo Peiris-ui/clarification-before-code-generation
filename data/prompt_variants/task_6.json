@@ -1,0 +1,16 @@
+{
+  "task_id": 6,
+  "status": "draft_for_review",
+  "original_prompt": "def count_queue_arrangements(total_kids: int, one_dollar_kids: int, two_dollar_kids: int) -> int:\n    \"\"\"Counts the number of ways a group of kids can queue up to buy tickets, ensuring the ticket seller can always give change.\n    - total_kids: Total number of kids.\n    - one_dollar_kids: Number of kids with exactly 1 dollar.\n    - two_dollar_kids: Number of kids with exactly 2 dollars.\n    The ticket seller has no change initially, and the ticket costs 1 dollar.\n    Different permutations of kids with the same amount are considered distinct arrangements.\n    Example:\n    >>> count_queue_arrangements(4, 2, 2)\n    8\n    \"\"\"",
+  "incomplete_prompt": "def count_queue_arrangements(total_kids: int, one_dollar_kids: int, two_dollar_kids: int) -> int:\n    \"\"\"Counts the number of ways a group of kids can queue up to buy tickets, ensuring the ticket seller can always give change.\n    - total_kids: Total number of kids.\n    - one_dollar_kids: Number of kids with exactly 1 dollar.\n    - two_dollar_kids: Number of kids with exactly 2 dollars.\n    The ticket seller has no change initially, and the ticket costs 1 dollar.\n    \"\"\"",
+  "removed_requirement": "Different permutations of kids with the same amount are considered distinct arrangements (the kids are different people).",
+  "other_edits": [
+    "Removed the example: its answer 8 equals 2 valid money orders times 2! times 2!, so it would show that kids are distinct."
+  ],
+  "possible_interpretations": [
+    "Kids are distinct people: swapping two kids with the same amount gives a different arrangement.",
+    "Only the order of 1-dollar and 2-dollar notes counts."
+  ],
+  "clarification_answer_if_asked_about_identical_kids": "The kids are different people. Two queues are different arrangements even if they only swap two kids who have the same amount of money.",
+  "review_note": "Counting only the order of amounts gives 2 instead of 8 for (4, 2, 2), so all three original tests fail (checked). Confidence: high."
+}

@@ -1,0 +1,54 @@
+{
+  "request": {
+    "model": "qwen3.5:9b",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You review a Python function specification before any code is written. Two competent developers will implement it independently, using only the text they are given. Check these areas: the order of returned items; tie-breaking when several answers are valid; empty, invalid or out-of-range input; the exact value or text returned on failure; whether indexing starts at 0 or 1; whether ranges are inclusive; duplicates or overlapping elements; formatting of the output. If, for some input, the two developers could reasonably return different outputs and neither the description nor the examples settle it, set needs_clarification to true and write ONE short question about the most important open behaviour. If the text already settles every such point, set needs_clarification to false and leave question empty. Do not ask about style, performance or anything the text already settles. Answer with JSON only."
+      },
+      {
+        "role": "user",
+        "content": "Function specification:\n\nfrom typing import List\n\ndef find_words_same_row(words: List[str]) -> List[str]:\n    \"\"\"\n    This function returns words that can be typed using letters from the same row of an American keyboard.\n    The keyboard has three rows of characters:\n    1st row: \"qwertyuiop\"\n    2nd row: \"asdfghjkl\"\n    3rd row: \"zxcvbnm\"\n\n    Examples:\n    >>> find_words_same_row([\"omk\"])\n    []\n    >>> find_words_same_row([\"adsdf\", \"sfd\"])\n    ['adsdf', 'sfd']\n    \"\"\""
+      }
+    ],
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 32768,
+      "num_predict": 600
+    },
+    "think": false,
+    "format": {
+      "type": "object",
+      "properties": {
+        "open_behaviour": {
+          "type": "string"
+        },
+        "needs_clarification": {
+          "type": "boolean"
+        },
+        "question": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "open_behaviour",
+        "needs_clarification",
+        "question"
+      ]
+    }
+  },
+  "started_utc": "2026-12-02T10:07:58.918431+00:00",
+  "elapsed_seconds": 4.09,
+  "content": "{\n  \"open_behaviour\": \"The specification does not define the order of words in the returned list when multiple valid words are found (e.g., should they be returned in input order, sorted alphabetically, or by row priority?).\",\n  \"needs_clarification\": true,\n  \"question\": \"When multiple words satisfy the condition, what is the required order of elements in the returned list?\"\n}",
+  "thinking": "",
+  "done_reason": "stop",
+  "generated_tokens": 89,
+  "prompt_tokens": 332,
+  "condition": "G2_checklist",
+  "variant": "incomplete",
+  "task_id": 224,
+  "status": "ASKED",
+  "question": "When multiple words satisfy the condition, what is the required order of elements in the returned list?",
+  "schema_used": true
+}

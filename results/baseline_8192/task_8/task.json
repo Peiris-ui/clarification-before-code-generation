@@ -1,0 +1,6 @@
+{
+  "task_id": 8,
+  "original_mceval_id": "C#/45",
+  "prompt": "from typing import List\n\ndef max_product_partition(n: int, m: int) -> List[int]:\n    \"\"\"Finds m positive integers that sum up to n and have the maximum possible product. If multiple solutions exist, \n    returns the one with the lexicographically smallest sequence.\n    >>> max_product_partition(6, 3)\n    [2, 2, 2]\n    \"\"\"",
+  "tests": "def check(candidate):\n    assert candidate(6, 3) == [2, 2, 2]\n    assert candidate(8, 3) == [2, 3, 3]\n    assert candidate(10, 2) == [5, 5]\n    assert candidate(7, 3) == [2, 2, 3]\n\ndef test_check():\n    check(max_product_partition)\n\ntest_check()\n"
+}

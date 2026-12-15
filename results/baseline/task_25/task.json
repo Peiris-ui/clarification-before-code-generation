@@ -1,0 +1,6 @@
+{
+  "task_id": 25,
+  "original_mceval_id": "CoffeeScript/24",
+  "prompt": "def longest_substring_length(s: str, k: int) -> int:\n    \"\"\"\n    Given a string s and an integer k, find the length of the longest substring that contains at most k distinct characters.\n\n    :param s: A string.\n    :param k: The maximum number of distinct characters allowed in the substring.\n    :return: The length of the longest substring.\n\n    Example 1:\n    >>> longest_substring_length(\"eceba\", 2)\n    3\n    # Explanation: The longest substring with at most 2 distinct characters is \"ece\" with a length of 3.\n\n    Example 2:\n    >>> longest_substring_length(\"aa\", 1)\n    2\n    # Explanation: The longest substring with at most 1 distinct character is \"aa\" with a length of 2.\n    \"\"\"",
+  "tests": "def check(candidate):\n    assert candidate(\"abcabcbb\", 2) == 4, \"Test Case 1 Failed\"\n    assert candidate(\"abaccc\", 2) == 4, \"Test Case 2 Failed\"\n    assert candidate(\"aabbcc\", 3) == 6, \"Test Case 3 Failed\"\n\ndef test_check():\n    check(longest_substring_length)\n\ntest_check()\nprint(\"All tests passed\")\n"
+}

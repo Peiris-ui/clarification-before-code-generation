@@ -1,0 +1,17 @@
+{
+  "task_id": 29,
+  "status": "reviewed_candidate",
+  "original_prompt": "from typing import List\n\ndef parse_date(date_str: str) -> List[int]:\n    \"\"\"Parse a date string in the format 'DD MMM YYYY' and return a list [day, month, year].\n\n    Example:\n    >>> parse_date(\"16 Aug 1980\")\n    [16, 8, 1980]\n    \"\"\"",
+  "incomplete_prompt": "from typing import List\n\ndef parse_date(date_str: str) -> List[int]:\n    \"\"\"Parse a date string in the format 'DD MMM YYYY'\n    and return its three date components as integers in a list,\n    using a numeric month.\n    \"\"\"\n",
+  "removed_requirement": "Return the components in the order [day, month, year].",
+  "other_edits": [
+    "Removed the example because it reveals output order.",
+    "Reworded the return description to preserve integer components and a numeric month without specifying order."
+  ],
+  "possible_interpretations": [
+    "Return [day, month, year].",
+    "Return [year, month, day]."
+  ],
+  "clarification_answer_if_asked_about_order": "Return the list in the order [day, month, year].",
+  "review_note": "Original tests compare lists directly, so component order affects whether the tests pass."
+}

@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "from typing import List\n\ndef find_concatenated_substrings(s: str, words: List[str]) -> List[int]:\n    \"\"\"\n    Finds starting indices of all substrings in a given string that are concatenations\n    of all strings in a list, where all strings in the list have the same length.\n\n    Given a string s and a list of strings words, where all strings in words have the same length,\n    this function returns all starting indices of substrings in s that are concatenations of all strings\n    in words in any order.\n\n    Examples\n    --------\n    >>> find_concatenated_substrings(\"barfoothefoobarman\", [\"foo\",\"bar\"])\n    [0, 9]\n\n    >>> find_concatenated_substrings(\"wordgoodgoodgoodbestword\", [\"word\",\"good\",\"best\",\"word\"])\n    []\n    \"\"\""
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 32768,
+    "num_predict": 16384
+  },
+  "think": true
+}

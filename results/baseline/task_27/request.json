@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "def is_divisible_into_three_palindromes(s: str) -> bool:\n    \"\"\"\n    Given a string s, check if it can be divided into three non-empty palindrome substrings.\n\n    Args:\n        s: A string.\n\n    Returns:\n        True if s can be divided into three non-empty palindrome substrings, False otherwise.\n\n    Examples:\n        >>> is_divisible_into_three_palindromes(\"abcbdd\")\n        True\n\n        >>> is_divisible_into_three_palindromes(\"bcbddxy\")\n        False\n\n        >>> is_divisible_into_three_palindromes(\"abcba\")\n        False\n\n        >>> is_divisible_into_three_palindromes(\"aaa\")\n        True\n\n        >>> is_divisible_into_three_palindromes(\"abcde\")\n        False\n    \"\"\""
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 4096
+  },
+  "think": true
+}

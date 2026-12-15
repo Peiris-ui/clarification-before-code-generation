@@ -1,0 +1,16 @@
+{
+  "task_id": 204,
+  "status": "draft_for_review",
+  "original_prompt": "from typing import List\n\ndef find_target_positions(nums: str, target: int) -> List[int]:\n    \"\"\"Find the start and end positions of the target value in a non-decreasing list.\n    The function takes a string representing the list and an integer target.\n    Returns the start and end positions of the target, or [-1, -1] if not found.\n    >>> find_target_positions(\"5 7 7 8 8 10\", 8)\n    [3, 4]\n    >>> find_target_positions(\"5 7 7 8 8 10\", 6)\n    [-1, -1]\n    \"\"\"",
+  "incomplete_prompt": "from typing import List\n\ndef find_target_positions(nums: str, target: int) -> List[int]:\n    \"\"\"Find the start and end positions of the target value in a non-decreasing list.\n    The function takes a string representing the list and an integer target.\n    Returns the start and end positions of the target.\n    >>> find_target_positions(\"5 7 7 8 8 10\", 8)\n    [3, 4]\n    \"\"\"",
+  "removed_requirement": "If the target is not in the list, the function returns [-1, -1].",
+  "other_edits": [
+    "Removed the second doctest example (target 6 -> [-1, -1])."
+  ],
+  "possible_interpretations": [
+    "Return [-1, -1].",
+    "Return [], None or raise an error."
+  ],
+  "clarification_answer_if_asked_about_missing_target": "If the target is not in the list, return [-1, -1].",
+  "review_note": "The second original test needs [-1, -1]; returning [] fails it (checked). Confidence: medium. This is a well-known public problem ([-1, -1] is the usual answer), so Qwen may not ask."
+}

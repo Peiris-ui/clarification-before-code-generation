@@ -1,0 +1,15 @@
+{
+  "task_id": 69,
+  "status": "draft_for_review",
+  "original_prompt": "from typing import List, Tuple\n\ndef max_grouped_knapsack_value(total_weight: int, items: List[Tuple[int, int, int]]) -> int:\n    \"\"\"\n    Calculates the maximum total value of items that can be put into a knapsack of a given total weight,\n    considering that items are grouped and within each group, items are mutually exclusive.\n\n    Args:\n        total_weight: An integer representing the total weight capacity of the knapsack.\n        items: A list of tuples, each representing an item. Each tuple contains three integers:\n               - The weight of the item.\n               - The value of the item.\n               - The group number to which the item belongs.\n\n    Returns:\n        An integer representing the maximum total value that can be achieved within the given constraints.\n\n    Example:\n    >>> max_grouped_knapsack_value(50, [(10, 60, 1), (20, 100, 1), (30, 120, 2)])\n    220\n    \"\"\"\n",
+  "incomplete_prompt": "from typing import List, Tuple\n\ndef max_grouped_knapsack_value(total_weight: int, items: List[Tuple[int, int, int]]) -> int:\n    \"\"\"\n    Calculates the maximum total value of items that can be put into a knapsack of a given total weight,\n    considering that items are grouped.\n\n    Args:\n        total_weight: An integer representing the total weight capacity of the knapsack.\n        items: A list of tuples, each representing an item. Each tuple contains three integers:\n               - The weight of the item.\n               - The value of the item.\n               - The group number to which the item belongs.\n\n    Returns:\n        An integer representing the maximum total value that can be achieved within the given constraints.\n\n    Example:\n    >>> max_grouped_knapsack_value(50, [(10, 60, 1), (20, 100, 1), (30, 120, 2)])\n    220\n    \"\"\"\n",
+  "removed_requirement": "Within each group the items are mutually exclusive: at most one item per group can be chosen.",
+  "other_edits": [],
+  "possible_interpretations": [
+    "At most one item from each group.",
+    "Groups are ignored (plain 0/1 knapsack).",
+    "All items of a group are taken together or not at all."
+  ],
+  "clarification_answer_if_asked_about_groups": "Within each group, items are mutually exclusive: at most one item of each group can be chosen. Items from different groups can be combined freely.",
+  "review_note": "The third original test needs the group rule; a plain 0/1 knapsack gives 220 instead of 180 (checked). Confidence: medium. The example (220) is the same under 'at most one per group' and under 'groups ignored', so it does not reveal the rule. 'Grouped knapsack' is a known problem name, so Qwen may assume it."
+}

@@ -1,0 +1,927 @@
+=== task 1 (C#/22) ===
+from typing import List
+
+def determine_winner(rounds: int, pattern_a: List[int], pattern_b: List[int]) -> str:
+    """Determines the winner in a game of Rock-Paper-Scissors played for a number of rounds.
+    Players A and B have their own repeating patterns of moves.
+    Rock (represented by 0) beats Scissors (2), Scissors beat Paper (5), and Paper beats Rock.
+    If both players choose the same move, the round is a draw.
+
+    Examples:
+    >>> determine_winner(10, [0, 2, 5], [0, 5, 0, 2])
+    "A"
+
+    >>> determine_winner(6, [2, 5, 0], [5, 0, 2])
+    "A"
+
+    >>> determine_winner(7, [5, 5, 2], [5, 5, 2])
+    "draw"
+    """
+
+=== task 6 (C#/37) ===
+def count_queue_arrangements(total_kids: int, one_dollar_kids: int, two_dollar_kids: int) -> int:
+    """Counts the number of ways a group of kids can queue up to buy tickets, ensuring the ticket seller can always give change.
+    - total_kids: Total number of kids.
+    - one_dollar_kids: Number of kids with exactly 1 dollar.
+    - two_dollar_kids: Number of kids with exactly 2 dollars.
+    The ticket seller has no change initially, and the ticket costs 1 dollar.
+    Different permutations of kids with the same amount are considered distinct arrangements.
+    Example:
+    >>> count_queue_arrangements(4, 2, 2)
+    8
+    """
+
+=== task 10 (C/18) ===
+def create_id(word1: str, word2: str) -> str:
+    """
+    Creates an ID by combining two words in a specific manner.
+
+    Parameters:
+    - word1 (str): The first word to be used in the ID.
+    - word2 (str): The second word to be used in the ID.
+
+    Returns:
+    str: A divine ID formed by reversing every other character of the second 
+         word and combining it with the first word.
+
+    e.g.:
+        >>> create_id('fish', 'cat')
+        'ftiasch'
+    """
+
+=== task 21 (CoffeeScript/7) ===
+def find_added_letter(s: str, t: str) -> str:
+    """Given two strings s and t, where t is formed by randomly shuffling the characters in s and adding one extra letter at a random position.
+    Find the letter that was added in t.
+
+    Args:
+        s: The original string.
+        t: The shuffled string with one extra letter.
+
+    Returns:
+        The letter that was added in t.
+
+    Examples:
+        >>> find_added_letter("abcd", "abcde")
+        'e'
+        >>> find_added_letter("", "y")
+        'y'
+
+    Constraints:
+        0 <= len(s) <= 1000
+        len(t) == len(s) + 1
+        s and t contain only lowercase letters.
+    """
+
+=== task 22 (CoffeeScript/11) ===
+def min_steps(word1: str, word2: str) -> int:
+    """
+    Given two words word1 and word2, return the minimum number of steps required to make word1 and word2 identical.
+    Each step can consist of deleting any character from either string.
+
+    :param word1: The first word.
+    :param word2: The second word.
+    :return: The minimum number of steps required.
+
+    Example 1:
+    >>> min_steps("sea", "eat")
+    2
+    Explanation: The first step is to transform "sea" into "ea", then the second step is to transform "eat" into "ea".
+
+    Example 2:
+    >>> min_steps("leetcode", "etco")
+    4
+
+    Constraints:
+    1 <= word1.length, word2.length <= 500
+    word1 and word2 only contain lowercase English letters.
+    """
+
+=== task 26 (CoffeeScript/26) ===
+from typing import List
+
+def count_longest_increasing_subsequences(nums: List[int]) -> int:
+    """Given a list of integers nums, return the number of longest increasing subsequences.
+    The subsequence must be strictly increasing.
+
+    Args:
+        nums: A list of integers.
+
+    Returns:
+        The number of longest increasing subsequences.
+
+    Example 1:
+    >>> count_longest_increasing_subsequences([1,3,5,4,7])
+    2
+    Explanation: There are two longest increasing subsequences: [1, 3, 4, 7] and [1, 3, 5, 7].
+
+    Example 2:
+    >>> count_longest_increasing_subsequences([2,2,2,2,2])
+    5
+    Explanation: The length of the longest increasing subsequence is 1, and there are 5 subsequences with length 1, so the output is 5.
+    """
+
+=== task 28 (CoffeeScript/46) ===
+from typing import List
+
+def single_number(nums: List[int]) -> int:
+    """
+    Given an integer list nums where every element appears three times except for one, which appears only once. Find and return the element that appears only once.
+
+    :param nums: An integer list where every element appears three times except for one.
+    :return: The element that appears only once.
+
+    Examples:
+    >>> single_number([2, 2, 3, 2])
+    3
+
+    >>> single_number([0, 1, 0, 1, 0, 1, 99])
+    99
+    """
+
+=== task 38 (Dart/3) ===
+from typing import List
+
+def max_sum_in_grid(grid: List[List[int]], N: int) -> int:
+    """Calculates the maximum sum of numbers that can be picked on a grid by two paths.
+
+    This function takes a square grid of integers and the size of the grid (N),
+    and computes the maximum sum of numbers that can be collected by two paths
+    starting from the top-left corner and ending at the bottom-right corner.
+    Each path can only move right or down, and no two paths can overlap.
+
+    Args:
+      grid (List[List[int]]): A 2D list of integers representing the grid.
+      N (int): The size of the dimensions of the square grid.
+
+    Returns:
+      int: The maximum sum of numbers picked by the two paths.
+
+    Example:
+      >>> max_sum_in_grid([
+      ...   [0, 0, 0, 0],
+      ...   [0, 4, 0, 0],
+      ...   [0, 0, 2, 0],
+      ...   [1, 0, 0, 0]
+      ... ], 4)
+      7
+    """
+
+=== task 43 (Dart/50) ===
+def count_excellent_splits(s: str) -> int:
+    """
+    Given a string, determine the number of substrings with excellent decomposition. A decomposition is considered excellent if it can be written in the form "AABB", where "A" and "B" are non-empty substrings.
+
+    >>> count_excellent_splits("abcdabc")
+    0
+    >>> count_excellent_splits("aaabaaa")
+    2
+    """
+
+=== task 45 (Elixir/11) ===
+from typing import List, Tuple
+
+def find_indices(nums: List[int], target: int) -> Tuple[int, int]:
+    """
+    Find two numbers in the list `nums` that add up to the target value `target`
+    and return their indices.
+    The function iterates through the list, keeping track of each number's complement
+    (target - nums[i]) and its index. If a number exists in the dictionary, it means its complement
+    was already seen, and we found a pair that adds up to the target.
+
+    Example:
+    >>> find_indices([2, 7, 11, 15], 9)
+    (0, 1)
+    >>> find_indices([3, 2, 4], 6)
+    (1, 2)
+    """
+
+=== task 52 (Elixir/37) ===
+from typing import List
+
+def binary_search(lst: List[int], target: int) -> int:
+    """
+    Performs a binary search to find the index of a target value in a sorted list.
+
+    Args:
+        lst: A sorted list of integers.
+        target: An integer value to find in the list.
+
+    Returns:
+        The index of the target in the list if found, otherwise returns -1.
+
+    Examples:
+    >>> binary_search([1, 2, 3, 4, 5], 3)
+    2
+    >>> binary_search([1, 3, 5, 7, 9], 8)
+    -1
+    >>> binary_search([10, 20, 30, 40, 50], 10)
+    0
+    >>> binary_search([], 1)
+    -1
+    """
+
+=== task 59 (Emacs Lisp/36) ===
+import itertools
+from typing import List
+
+def mars_finger_permutation(n: int, m: int, current_permutation: List[int]) -> List[int]:
+    """
+    This function calculates the new arrangement of a Martian's fingers, 
+    given the current permutation, the number of fingers, and a small integer to add. 
+    Martians use a unique counting method with their fingers, where each permutation 
+    of fingers represents a different number. The function finds the permutation that
+    represents the number obtained by adding the given small integer to the number 
+    represented by the current permutation.
+
+    Example:
+    >>> mars_finger_permutation(5, 3, [1, 2, 3, 4, 5])
+    [1, 2, 4, 5, 3]
+    >>> mars_finger_permutation(3, 2, [1, 2, 3])
+    [1, 3, 2]
+    """
+
+=== task 61 (Erlang/20) ===
+def get_prime(n: int) -> int:
+    """
+    This function calculates the number of prime numbers from 1 up to a given number n (excluding n).
+    A prime number is a natural number greater than 1 that has no positive divisors other than 1 and itself.
+    The function takes an integer n and returns the number of prime numbers from 1 to n.
+
+    Examples:
+    >>> get_prime(10)
+    4
+    >>> get_prime(20)
+    8
+    """
+
+=== task 62 (Erlang/21) ===
+def quick_sort(arr: list[int]) -> list[int]:
+    """
+    This function implements the Quick Sort algorithm to sort a list of integers.
+    Quick Sort is a divide-and-conquer algorithm that selects a 'pivot' element from the list
+    and partitions the other elements into two sub-lists, according to whether they are less than
+    or greater than the pivot. The sub-lists are then sorted recursively.
+    This function takes a list of integers and returns a sorted list.
+
+    Example:
+    >>> quick_sort([3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5])
+    [1, 1, 2, 3, 3, 4, 5, 5, 5, 6, 9]
+    >>> quick_sort([5, 4, 3, 2, 1])
+    [1, 2, 3, 4, 5]
+    """
+
+=== task 65 (F#/8) ===
+from typing import List
+
+def create_target_array(nums: List[int], index: List[int]) -> List[int]:
+    """
+    Creates a target list based on lists `nums` and `index`. Elements from `nums` are inserted into the target list at positions specified by `index`.
+    >>> create_target_array([0, 1, 2, 3, 4], [0, 1, 2, 2, 1])
+    [0, 4, 1, 3, 2]
+    >>> create_target_array([1, 2, 3, 4, 0], [0, 1, 2, 3, 0])
+    [0, 1, 2, 3, 4]
+    """
+
+=== task 67 (F#/32) ===
+def validate_isbn(isbn_input: str) -> str:
+    """
+    Validates the given ISBN number. An ISBN is composed of 9 digits, a check digit, and 3 separators in the format x-xxx-xxxxx-x.
+    The check digit is calculated as the sum of the first 9 digits each multiplied by its position index (1 to 9), modulo 11.
+    If the check digit is 10, it is replaced by 'X'. This function checks the provided ISBN and returns 'Right' if valid,
+    or the correct ISBN if the check digit is wrong.
+
+    Example usage:
+    >>> validate_isbn("0-123-45678-9")
+    'Right'
+
+    >>> validate_isbn("0-670-82162-0")
+    '0-670-82162-4'
+    """
+
+=== task 70 (F#/37) ===
+from typing import List, Tuple
+
+def max_contests(contests: List[Tuple[int, int]]) -> int:
+    """
+    This function calculates the maximum number of contests one can participate in, given each contest's start and end times.
+    The contests are represented as a list of tuples, where each tuple contains two integers representing the start and end times of a contest.
+    The function returns the maximum number of contests that can be attended without overlapping.
+
+    Example:
+    >>> max_contests([(1, 4), (2, 5), (6, 8)])
+    2
+
+    In this example, the participant can attend the contests (1, 4) and (6, 8), but not (2, 5) as it overlaps with (1, 4).
+    """
+
+=== task 85 (Groovy/31) ===
+from typing import List
+
+def traverse_diagonally(matrix: List[List[int]]) -> List[int]:
+    """
+    Traverse a given matrix in a diagonal order and return the elements in a list.
+    >>> traverse_diagonally([[1, 2, 3], [4, 5, 6], [7, 8, 9]])
+    [1, 2, 4, 7, 5, 3, 6, 8, 9]
+    >>> traverse_diagonally([[1, 2], [3, 4]])
+    [1, 2, 3, 4]
+    """
+
+=== task 86 (Groovy/43) ===
+from typing import List
+
+def longest_increasing_path(matrix: List[List[int]]) -> int:
+    """
+    Find the length of the longest increasing path in the given matrix.
+    You can move in four directions: up, down, left, right.
+    You are not allowed to move diagonally or outside the boundary.
+    >>> longest_increasing_path([[9,9,4],[6,6,8],[2,1,1]])
+    4
+    >>> longest_increasing_path([[3,4,5],[3,2,6],[2,2,1]])
+    4
+    >>> longest_increasing_path([[1]])
+    1
+    """
+
+=== task 90 (Haskell/28) ===
+from typing import List
+
+def max_removable_lamps(dist: int, n: int, lamps: List[int]) -> int:
+    """
+    Calculates the maximum number of lamps that can be turned off while ensuring adequate lighting.
+    A lamp can be turned off if it's within 'dist' distance from both neighboring lamps.
+    The lamps at the start and end of the range must always be on.
+
+    >>> max_removable_lamps(3, 3, [1, 2, 3])
+    1
+    """
+
+=== task 97 (Java/12) ===
+from datetime import datetime
+
+def convert_dates_to_weekdays(date: str) -> str:
+    """
+    Given a date in the format "MM dd yyyy", return the weekday of the date.
+
+    Example:
+    >>> convert_dates_to_weekdays("11 15 1997")
+    'November 15, 1997 is a Saturday'
+    >>> convert_dates_to_weekdays("01 01 2000")
+    'January 1, 2000 is a Saturday'
+    >>> convert_dates_to_weekdays("07 04 1998")
+    'July 4, 1998 is a Saturday'
+    """
+
+=== task 105 (Java/49) ===
+def calculate_energy(s: str) -> int:
+    """
+    Calculate the energy of the string, which is defined as the length of the longest non-empty substring containing only one character.
+
+    Args:
+        s: The input string.
+
+    Returns:
+        The energy of the string.
+
+    Example:
+        >>> calculate_energy("aabbccdd")
+        2
+    """
+
+=== task 106 (JavaScript/27) ===
+def transform_letter_case(letter: str) -> str:
+    """
+    Transforms the case of a given letter.
+
+    Args:
+        letter (str): The input letter to be transformed.
+
+    Returns:
+        str: The letter with its case reversed. If the input is lowercase,
+        returns uppercase, and if the input is uppercase, returns lowercase.
+
+    Examples:
+        >>> transform_letter_case('b')
+        'B'
+        >>> transform_letter_case('Z')
+        'z'
+    """
+
+=== task 111 (Julia/30) ===
+from typing import List
+
+def calculate_mine_proximity(grid: List[List[str]]) -> List[List[str]]:
+    """
+    This function takes a grid representing a Minesweeper field and calculates the number
+    of adjacent mines for each non-mine cell. The grid is a 2D list of characters, where
+    '*' represents a mine and '?' represents an unknown cell. The function returns a new
+    grid where each '?' is replaced with the count of adjacent mines (including diagonals).
+
+    Example:
+    >>> calculate_mine_proximity([['*', '?', '?'], ['?', '?', '?'], ['?', '*', '?']])
+    [['*', '1', '0'], ['2', '2', '1'], ['1', '*', '1']]
+
+    >>> calculate_mine_proximity([['*', '*', '?'], ['?', '?', '?'], ['?', '?', '*']])
+    [['*', '*', '1'], ['2', '3', '2'], ['0', '1', '*']]
+    """
+
+=== task 124 (Kotlin/48) ===
+def remaining_apples(apple_count: int, time_per_apple: int, time_passed: int) -> int:
+    """
+    Calculates the number of whole apples left after a given time has passed,
+    assuming each apple is eaten one after another and each takes a certain amount of time to eat.
+
+    Args:
+        apple_count: The total number of apples initially available.
+        time_per_apple: The time in minutes it takes to eat a single apple.
+        time_passed: The time in minutes that has elapsed.
+
+    Returns:
+        The number of whole apples remaining.
+
+    Examples:
+        >>> remaining_apples(50, 10, 200)
+        30
+        >>> remaining_apples(5, 5, 3)
+        4
+    """
+
+=== task 132 (PHP/38) ===
+def count_distribution_methods(M: int, N: int) -> int:
+    """
+    Question:
+    You have M identical apples that need to be placed into N identical plates. You are allowed
+    to have some plates empty. How many different ways are there to distribute the apples into the plates?
+    5,1,1 and 1,5,1 are the same division method.
+
+    Example:
+    >>> count_distribution_methods(7, 3)
+    8
+    """
+
+=== task 134 (PHP/40) ===
+from typing import List
+
+def max_distinct_letters(rows: int, cols: int, matrix: List[List[str]]) -> int:
+    """
+    Calculates the maximum number of distinct letters one can pass through in a letter matrix.
+    Starting from the top-left corner, you can move up, down, left, or right, but cannot visit a cell more than once.
+    This function finds the maximum number of distinct letters that can be traversed in the matrix.
+
+    Args:
+        rows (int): The number of rows in the matrix.
+        cols (int): The number of columns in the matrix.
+        matrix (List[List[str]]): A 2D list representing the letter matrix.
+
+    Returns:
+        int: The maximum number of distinct letters that can be traversed.
+
+    Example:
+        >>> max_distinct_letters(3, 3, [['A', 'B', 'C'], ['D', 'E', 'F'], ['G', 'H', 'I']])
+        9
+    """
+
+=== task 141 (Perl/30) ===
+def base_addition(base: int, num1: str, num2: str) -> str:
+    """
+    Adds two numbers in a specified base (ranging from 2 to 36). 
+    The numbers are provided as strings and the function returns their sum as a string in the same base.
+
+    Args:
+        base: An integer specifying the base (between 2 and 36).
+        num1: A string representing the first number in the specified base.
+        num2: A string representing the second number in the specified base.
+
+    Returns:
+        A string representing the sum of num1 and num2 in the specified base.
+
+    Examples:
+        >>> base_addition(2, '1010', '1101')
+        '10111'
+        >>> base_addition(16, '1A3', 'F2')
+        '295'
+        >>> base_addition(10, '123', '456')
+        '579'
+    """
+
+=== task 143 (PowerShell/5) ===
+def my_atoi(s: str) -> int:
+    """
+    Converts a string to a 32-bit signed integer.
+
+    The function first discards as many whitespace characters as necessary until the first non-whitespace character is found.
+    Then, starting from this character, takes an optional initial plus or minus sign followed by as many numerical digits as possible,
+    and interprets them as a numerical value.
+
+    Examples
+    --------
+    >>> my_atoi("42")
+    42
+
+    >>> my_atoi(" -42")
+    -42
+
+    >>> my_atoi("4193 with words")
+    4193
+    """
+
+=== task 150 (Python/15) ===
+def optimize_seating(M: int, N: int, K: int, L: int, D: int, chatting_pairs: list) -> tuple[str, str]:
+    """
+    Optimize the placement of aisles in a classroom to minimize the amount of chatting between students.
+
+    Args:
+        M (int): The number of rows in the classroom.
+        N (int): The number of columns in the classroom.
+        K (int): The number of horizontal aisles to add.
+        L (int): The number of vertical aisles to add.
+        D (int): The number of chatting pairs in the classroom.
+        chatting_pairs (list of tuples): A list of tuples, each containing the positions (Xi, Yi) and (Pi, Qi) of a chatting pair.
+
+    Returns:
+        tuple[str, str]: Two space-separated strings representing the optimal row and column indices for the aisles.
+
+    The function works by counting the number of chatting pairs that can be separated by adding an aisle in each possible position.
+    It then selects the most effective positions for aisles, aiming to separate as many chatting pairs as possible.
+
+    Examples:
+        >>> optimize_seating(4, 5, 1, 2, 3, [(4, 2, 4, 3), (2, 3, 3, 3), (2, 5, 2, 4)])
+        ('2', '2 4')
+        >>> optimize_seating(3, 3, 1, 1, 2, [(1, 2, 1, 3), (2, 1, 3, 1)])
+        ('2', '2')
+    """
+
+=== task 154 (Python/31) ===
+from collections import deque
+from typing import List, Tuple
+
+def generate_numbers(n: int, rules: List[Tuple[int, int]]) -> int:
+    """
+    Generate all unique numbers from the given number by applying transformation rules.
+
+    Each rule allows a single digit to be transformed into another. A breadth-first search
+    (BFS) is used to explore all possible transformations. The function returns the count
+    of unique numbers that can be generated from the original number, including the number itself.
+
+    Args:
+    - n (int): The original integer number to transform.
+    - rules (list of tuples): A list of transformation rules, where each rule is represented
+                              as a tuple (x, y) indicating that digit x can be transformed into y.
+
+    Returns:
+    - int: The total count of unique numbers that can be generated.
+
+    Examples:
+    >>> generate_numbers(234, [(2, 5), (3, 6)])
+    4
+    >>> generate_numbers(100, [(1, 9)])
+    2
+    """
+
+=== task 158 (R/5) ===
+from typing import List
+
+def teach_cooking_skills(member_teaching_preferences: List[List[int]]) -> int:
+    """
+    This function 'teach_cooking_skills' is designed to calculate the minimum number of members who need to be taught a specific skill (e.g., cooking a dish) directly by an expert, so that the skill can be disseminated to all members of a group through peer teaching.
+    
+    The input is a list where each element represents a member and contains the members they can teach.
+    The function returns the minimum number of direct teachings required for all members to learn the skill.
+
+    Examples:
+    >>> teach_cooking_skills([[2, 4, 3], [4, 5], [], [], [1]])
+    1
+    """
+
+=== task 159 (R/16) ===
+from typing import List
+
+def maximize_shortest_hop(L: int, N: int, M: int, distances: List[int]) -> int:
+    """
+    This function `maximize_shortest_hop` is designed to determine the maximum possible minimum distance for a series of hops across a river, given a set of stones and the option to remove some of them. The river has stones placed at various distances from the start, and the goal is to ensure that the smallest hop distance between any two stones (including start and end) is as large as possible after removing up to M stones.
+
+    Args:
+        L: The total length of the river (an integer).
+        N: The number of stones in the river (an integer).
+        M: The maximum number of stones that can be removed (an integer).
+        distances: A list of integers representing the distances of each stone from the start.
+
+    Returns:
+        An integer representing the longest possible minimum distance between any two stones after removing up to M stones.
+
+    Examples:
+        >>> maximize_shortest_hop(25, 5, 2, [2, 11, 14, 17, 21])
+        4
+    """
+
+=== task 161 (R/22) ===
+def knight_tour_paths(n: int, m: int, sta_x: int, sta_y: int) -> int:
+    """
+    This function calculates the number of ways a knight (马) in Chinese chess can traverse a given n x m chessboard, starting from position (x, y), without revisiting any point. The knight moves in an "L" shape, similar to the knight in international chess.
+
+    The function takes four arguments: n (number of rows), m (number of columns), and the starting coordinates x and y (1-indexed). The function returns the total number of unique paths the knight can take to cover every point on the board exactly once.
+
+    Examples:
+    >>> knight_tour_paths(5, 4, 1, 1)
+    32
+    >>> knight_tour_paths(3, 3, 1, 1)
+    0
+    """
+
+=== task 163 (R/27) ===
+from typing import List
+
+def minimum_cost_path(grid: List[List[int]]) -> int:
+    """
+    Calculates the minimum cost needed for a merchant to traverse from the top-left corner to the bottom-right corner of an N×N square grid within (2N-1) time units, where each cell of the grid has a specific cost associated with passing through it. The merchant can only move left, right, up, or down, but cannot move diagonally or leave the grid.
+
+    The function accepts a 2D list 'grid' where each element represents the cost of traversing that cell.
+
+    Examples:
+    >>> minimum_cost_path([[1, 2, 6, 10, 20], [4, 5, 8, 11, 23], [6, 7, 9, 12, 25], [8, 15, 18, 19, 29], [10, 17, 20, 21, 33]])
+    109
+    """
+
+=== task 169 (Racket/12) ===
+import re
+from typing import List
+
+def extract_numbers_from_string(s: str) -> List[int]:
+    """Given a string, this function extracts all the numbers from the string and returns them as a list.
+    It considers consecutive digits as a single number.
+
+    Examples:
+    >>> extract_numbers_from_string("abc123def456")
+    [123, 456]
+    >>> extract_numbers_from_string("123abc45def")
+    [123, 45]
+    """
+
+=== task 175 (Ruby/4) ===
+def binary_power_representation(n: int) -> str:
+    """
+    Converts a positive integer into a unique binary power representation.
+    The function takes a single argument, n, which is a positive integer, and
+    returns a string representing n as a sum of powers of 2, with the powers 
+    themselves also represented as sums of powers of 2 when applicable.
+
+    The representation is formatted as '2(b)' where 'b' is the power. If 'b' itself 
+    is a power of 2, it's represented in a similar nested format. Spaces are not 
+    used in the representation.
+
+    Example:
+    >>> binary_power_representation(137)
+    '2(2(2)+2+2(0))+2(2+2(0))+2(0)'
+    >>> binary_power_representation(1315)
+    '2(2(2+2(0))+2)+2(2(2+2(0)))+2(2(2)+2(0))+2+2(0)'
+    """
+
+=== task 187 (Rust/25) ===
+def transform_password(input: str) -> str:
+    """
+    Transforms a given password according to a specific algorithm.
+
+    The algorithm works as follows:
+    - Lowercase letters are transformed to numbers based on the telephone keypad mapping (e.g., abc -> 2, def -> 3, ...).
+    - Uppercase letters are first converted to lowercase and then shifted to the next letter in the alphabet (e.g., A -> b, Z -> a).
+    - Numbers and other symbols remain unchanged.
+
+    Arguments:
+    - input: A string representing the password to be transformed. The password length does not exceed 100 characters.
+
+    Returns:
+    - A new string representing the transformed password.
+
+    Examples:
+    >>> transform_password("YUANzi1987")
+    'zvbo941987'
+    """
+
+=== task 188 (Rust/36) ===
+def count_paths(n: int, m: int, horse_x: int, horse_y: int) -> int:
+    """
+    Calculates the number of paths a pawn can take to move from the origin (0, 0) to a given point (n, m) on a chessboard,
+    avoiding the control points of a stationary horse located at (horse_x, horse_y).
+
+    The pawn can only move either one step to the right or one step down at a time. The horse's control points include its 
+    current position and all the points it can reach in one move. The pawn must avoid these control points.
+
+    Arguments:
+    - n: x-coordinate of the destination point, an integer not exceeding 15.
+    - m: y-coordinate of the destination point, an integer not exceeding 15.
+    - horse_x: x-coordinate of the horse's position, an integer.
+    - horse_y: y-coordinate of the horse's position, an integer.
+
+    Returns:
+    - The total number of valid paths from (0, 0) to (n, m) avoiding the horse's control points.
+
+    Examples:
+    >>> count_paths(6, 6, 3, 3)
+    6
+    >>> count_paths(5, 5, 1, 1)
+    10
+    >>> count_paths(7, 7, 2, 2)
+    0
+    """
+
+=== task 191 (Scala/15) ===
+def is_k_palindrome(s: str, k: int) -> bool:
+    """
+    Check if a string is a k-palindrome.
+
+    A k-palindrome is a string that can be converted into a palindrome by removing at most k characters.
+
+    Args:
+        s: The input string.
+        k: The maximum number of characters that can be removed.
+
+    Returns:
+        True if the string is a k-palindrome, otherwise False.
+
+    Examples:
+        >>> is_k_palindrome("abcdeca", 2)
+        True
+
+        >>> is_k_palindrome("abbababa", 1)
+        True
+    """
+
+=== task 196 (Scheme/23) ===
+from typing import Dict, Tuple
+
+memo: Dict[Tuple[int, int, int], int] = {}
+
+def w(a: int, b: int, c: int) -> int:
+    """
+    Computes the value of the function w(a, b, c) based on the following rules:
+    - If any of a, b, or c are <= 0, return 1.
+    - If any of a, b, or c are > 20, return w(20, 20, 20).
+    - If a < b and b < c, return w(a, b, c-1) + w(a, b-1, c-1) - w(a, b-1, c).
+    - Otherwise, return w(a-1, b, c) + w(a-1, b-1, c) + w(a-1, b, c-1) - w(a-1, b-1, c-1).
+    This function uses memoization to optimize recursive calls.
+
+    Examples:
+    >>> w(0, 0, 0)
+    1
+    >>> w(21, 21, 21)
+    1048576
+    >>> w(10, 10, 10)
+    1024
+    """
+
+=== task 197 (Scheme/25) ===
+from typing import List, Tuple
+
+def max_apples_collected(apple_data: List[Tuple[int, int]], chair_height: int, tao_max_reach: int, init_energy: int) -> int:
+    """
+    Calculates the maximum number of apples Tao Tao can collect without his energy going below zero.
+
+    - apple_data: a list of tuples, each containing the apple's height and the energy required to pick it.
+    - chair_height: the height of the chair Tao Tao can stand on.
+    - tao_max_reach: the maximum height Tao Tao can reach with his arm extended.
+    - init_energy: Tao Tao's initial energy level.
+
+    Returns the maximum number of apples Tao Tao can pick.
+
+    Examples:
+    >>> max_apples_collected([(100, 4), (150, 3), (120, 5)], 20, 130, 10)
+    2
+    """
+
+=== task 199 (Scheme/32) ===
+from typing import List, Tuple
+
+def find_test_answers(exam_data: List[Tuple[str, str]], student_answers: List[List[str]]) -> List[str]:
+    """
+    This function helps a student, Xiao D, to find the correct answers in a mock exam.
+    The exam consists of multiple-choice questions with four options each.
+    'exam_data' is a list of tuples, each tuple containing a question and its correct answer.
+    'student_answers' is a list of lists, where each list represents a question in the mock exam,
+    consisting of the question followed by four options.
+    The function returns a list of characters ('A', 'B', 'C', or 'D'), representing the correct option for each question.
+
+    Examples:
+    >>> find_test_answers([("q1", "ans1"), ("q2", "ans2")], [["q1", "ans3", "ans1", "ans4", "ans5"], ["q2", "ans2", "ans6", "ans7", "ans8"]])
+    ['B', 'A']
+    >>> find_test_answers([("q1", "ans1")], [["q1", "ans2", "ans3", "ans1", "ans4"]])
+    ['C']
+    """
+
+=== task 200 (Scheme/37) ===
+def check_integer_preferences(x: int) -> list[int]:
+    """
+    Determines the preferences of four individuals (A, B, C, D) for a given integer 'x'.
+    Each individual has different criteria for liking an integer:
+    - A likes integers that are both even and in the range 5 to 12 (inclusive).
+    - B likes integers that are either even or in the range 5 to 12 (inclusive).
+    - C likes integers that satisfy exactly one of the above two properties.
+    - D likes integers that satisfy neither property.
+    The function returns a list of four elements, each either 0 or 1, representing whether each individual likes the integer 'x'.
+
+    Examples:
+    >>> check_integer_preferences(10)
+    [1, 1, 0, 0]
+    >>> check_integer_preferences(3)
+    [0, 0, 0, 1]
+    >>> check_integer_preferences(13)
+    [0, 0, 0, 1]
+    """
+
+=== task 203 (Shell/12) ===
+from typing import List
+
+def next_permutation(nums: List[int]) -> List[int]:
+    """Find the next permutation of the list in lexicographic order.
+    If the list is in descending order, rearrange it to the first permutation (ascending order).
+    The function takes a list of integers.
+    Returns the next permutation of the list.
+    >>> next_permutation([1, 2, 3])
+    [1, 3, 2]
+    >>> next_permutation([3, 2, 1])
+    [1, 2, 3]
+    """
+
+=== task 206 (Shell/24) ===
+def calculate_sine(a: int, b: int, c: int) -> str:
+    """
+    This function calculates the sine of the smaller acute angle in a Pythagorean triplet (a, b, c).
+    It outputs the sine value in reduced fraction format.
+    The Pythagorean triplet is provided as three positive integers, which represent the sides of a right-angled triangle.
+    The function assumes that the input numbers form a valid Pythagorean triplet.
+    
+    Example Usage:
+    >>> calculate_sine(3, 5, 4)
+    '3/5'
+    >>> calculate_sine(5, 12, 13)
+    '5/13'
+    >>> calculate_sine(8, 15, 17)
+    '8/17'
+    """
+
+=== task 213 (Swift/38) ===
+from datetime import datetime, timedelta
+
+def latest_departure_time(distance: int, speed: int) -> str:
+    """
+    Calculates the latest time yyy can leave for school without being late.
+    The school is 'distance' meters away, and yyy walks at a speed of 'speed' meters per minute.
+    Additionally, yyy spends an extra 10 minutes for garbage sorting on the way.
+
+    The school requires arrival by 08:00 AM. This function returns the latest departure time in HH:MM format.
+
+    Examples:
+    >>> latest_departure_time(100, 10)
+    '07:40'
+    """
+
+=== task 219 (Tcl/35) ===
+def max_submatrix_sum(matrix: list[list[int]]) -> int:
+    """
+    Calculates the maximum sum of a submatrix within a given matrix.
+    The matrix is represented as a list of lists, where each inner list is a row in the matrix.
+    The elements of the matrix are integers in the range [-127, 127].
+    The function returns the maximum sum of any submatrix within the input matrix.
+
+    Example usage:
+    >>> max_submatrix_sum([[0, -2, -7, 0], [9, 2, -6, 2], [-4, 1, -4, 1], [-1, 8, 0, -2]])
+    15
+    >>> max_submatrix_sum([[-1, -1, -1], [-1, 9, -1], [-1, -1, -1]])
+    9
+    """
+
+=== task 220 (Tcl/39) ===
+def maximize_value(n: int, m: int, item_list: list[list[int]]) -> int:
+    """
+    This function calculates the maximum value achievable within a given budget when purchasing a set of items,
+    each with its own price and importance. The value of an item is its price multiplied by its importance.
+    The function uses dynamic programming to solve this variation of the 0/1 knapsack problem.
+
+    Args:
+        n (int): The total money available.
+        m (int): The number of items available for purchase.
+        item_list (list of lists): A list where each element is a list of two integers [price, importance] of an item.
+
+    Returns:
+        int: The maximum total value of the items that can be purchased without exceeding the budget.
+
+    Example usage:
+    >>> maximize_value(1000, 5, [[800, 2], [400, 5], [300, 5], [400, 3], [200, 2]])
+    3900
+    """
+
+=== task 221 (TypeScript/25) ===
+def shift_characters(text: str) -> str:
+    """
+    Shifts all characters by 5 positions in alphabetical order. Only letters
+    are replaced, and all letters are in uppercase.
+
+    Args:
+        text: The input text to be processed.
+
+    Returns:
+        The transformed text with characters shifted by 5 positions.
+
+    Example:
+    >>> shift_characters("NS BFW, JAJSYX TK NRUTWYFSHJ FWJ YMJ WJXZQY TK YWNANFQ HFZXJX")
+    'IN WAR, EVENTS OF IMPORTANCE ARE THE RESULT OF TRIVIAL CAUSES'
+    """

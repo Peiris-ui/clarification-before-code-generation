@@ -1,0 +1,4 @@
+{
+"type": "code",
+"content": "import re\nfrom typing import Tuple\n\ndef find_longest_and_shortest_word(sentence: str) -> Tuple[str, str]:\n    words = re.findall(r'[A-Za-z]+', sentence)\n    if not words:\n        return (\"\", \"\")\n    longest = max(words, key=len)\n    shortest = min(words, key=len)\n    return (longest, shortest)"
+}

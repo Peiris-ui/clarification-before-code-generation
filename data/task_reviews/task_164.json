@@ -1,0 +1,7 @@
+{
+  "task_id": 164,
+  "status": "pending_review",
+  "review_note": "The term Levenshtein distance reveals the allowed edit operations even if the explicit operation list is removed.",
+  "decision": "No incomplete prompt approved in this review. Retain the task in the original baseline. Final experiment inclusion remains undecided.",
+  "review_basis": "Initial manual review of the supplied prompt and, where available, benchmark tests."
+}

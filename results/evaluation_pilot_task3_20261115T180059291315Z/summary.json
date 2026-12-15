@@ -1,0 +1,19 @@
+{
+  "evaluated_tasks": 1,
+  "counts": {
+    "PASS": 1
+  },
+  "results": [
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "stdout": "\nRESULT_b6d7eafcc9c64a3c8f290ba80a234598:{\"status\": \"PASS\", \"phase\": \"benchmark_tests\", \"detail\": \"\"}\n",
+      "stderr": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.34,
+      "task_id": 3,
+      "finish_reason": "stop"
+    }
+  ]
+}

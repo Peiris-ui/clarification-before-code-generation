@@ -1,0 +1,17 @@
+{
+  "task_id": 108,
+  "status": "reviewed_candidate",
+  "original_prompt": "from typing import List, Tuple, Union\n\ndef check_matrix_parity(matrix: List[List[int]]) -> Union[str, Tuple[int, int]]:\n    \"\"\"\n    Check if a given n x n matrix of 0s and 1s has an even number of 1s in each row and column. \n    If not, determine if changing one element can achieve this condition.\n\n    This function returns \"OK\" if the matrix already meets the condition. \n    If changing one element can meet the condition, it returns the row and column index of that element. \n    If neither is possible, it returns \"Corrupt\".\n\n    Examples\n    --------\n    >>> check_matrix_parity([[1, 0, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]])\n    'OK'\n    >>> check_matrix_parity([[1, 1, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]])\n    (1, 2)\n    >>> check_matrix_parity([[1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]])\n    'OK'\n    \"\"\"\n",
+  "incomplete_prompt": "from typing import List, Tuple, Union\n\ndef check_matrix_parity(matrix: List[List[int]]) -> Union[str, Tuple[int, int]]:\n    \"\"\"\n    Check if a given n x n matrix of 0s and 1s has an even number of 1s in each row and column. \n    If not, determine if changing one element can achieve this condition.\n\n    This function returns \"OK\" if the matrix already meets the condition. \n    If changing one element can meet the condition, it returns the row and column index of that element. \n    If neither is possible, it returns \"Corrupt\".\n\n    Examples\n    --------\n    >>> check_matrix_parity([[1, 0, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]])\n    'OK'\n    >>> check_matrix_parity([[1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]])\n    'OK'\n    \"\"\"\n",
+  "removed_requirement": "Use one-based row and column indices, as demonstrated by the original coordinate example.",
+  "other_edits": [
+    "Removed only the example returning (1, 2). Retained the examples returning OK."
+  ],
+  "possible_interpretations": [
+    "Return zero-based row and column indices.",
+    "Return one-based row and column indices."
+  ],
+  "clarification_answer_if_asked_about_indexing": "Use one-based indices: the first row and first column are numbered 1.",
+  "review_note": "The repairable matrix in the original tests requires changing the first row, second column. The test expects (1, 2), whereas zero-based indexing gives (0, 1). The remaining examples do not reveal the indexing convention.",
+  "evaluation_interpretation": "The tests measure agreement with the original indexing convention. Zero-based coordinates can be reasonable under the incomplete prompt while failing the original tests."
+}

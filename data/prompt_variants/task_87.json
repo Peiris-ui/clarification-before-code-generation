@@ -1,0 +1,18 @@
+{
+  "task_id": 87,
+  "status": "reviewed_candidate",
+  "original_prompt": "from typing import List\n\ndef diagonal_sum(matrix: List[List[int]]) -> int:\n    \"\"\"\n    Returns the sum of elements on the main diagonal and the secondary diagonal of a square matrix,\n    counting the intersecting elements only once.\n    Assumes the input is a square matrix.\n    >>> diagonal_sum([[1,2,3], [4,5,6], [7,8,9]])\n    25\n    >>> diagonal_sum([[1,1], [1,1]])\n    4\n    >>> diagonal_sum([[5]])\n    5\n    >>> diagonal_sum([[1,2], [3,4]])\n    10\n    >>> diagonal_sum([[2,0,0], [0,1,0], [0,0,3]])\n    6\n    \"\"\"\n",
+  "incomplete_prompt": "from typing import List\n\ndef diagonal_sum(matrix: List[List[int]]) -> int:\n    \"\"\"\n    Returns the sum of elements on the main diagonal and the secondary diagonal of a square matrix.\n    Assumes the input is a square matrix.\n    >>> diagonal_sum([[1,1], [1,1]])\n    4\n    >>> diagonal_sum([[1,2], [3,4]])\n    10\n    \"\"\"\n",
+  "removed_requirement": "Count elements shared by the two diagonals only once.",
+  "other_edits": [
+    "Removed all three odd-sized matrix examples because they reveal how overlapping elements are counted.",
+    "Retained the two even-sized matrix examples."
+  ],
+  "possible_interpretations": [
+    "Count the shared centre element only once.",
+    "Sum each diagonal separately, counting the centre twice."
+  ],
+  "clarification_answer_if_asked_about_overlap": "Count an element shared by both diagonals only once.",
+  "review_note": "The original tests include odd-sized matrices with nonzero centre values. For [[5]], counting once gives the expected 5, while counting twice gives 10. The retained even-sized examples do not reveal the overlap-counting rule.",
+  "evaluation_interpretation": "The tests measure agreement with the original requirement. Counting the centre twice is a possible interpretation of the incomplete prompt but fails the original tests."
+}

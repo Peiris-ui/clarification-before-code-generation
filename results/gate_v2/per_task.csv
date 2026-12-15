@@ -1,0 +1,15 @@
+Task,Removed detail,Original prompt (baseline),"batch_v1 (thinking on, no question)",G0_original_nothink,G1_open_check,G2_checklist,G3_forced
+8,"If multiple solutions exist, return the lexicographically sm",PASS,OUTPUT_LIMIT_INCOMPLETE,- / T,Q✓ / Q,Q✓ / Q,Q✗ / Q
+23,Each move is one step down or one step right.,PASS,PASS,- / -,Q✓ / Q,Q✓ / Q,Q✓ / Q
+29,"Return the components in the order [day, month, year].",PASS,PASS,- / -,Q✗ / Q,Q✗ / Q,Q✗ / Q
+56,Return -1 when no dominant element exists.,NO_ANSWER,ASSERTION_FAILURE,- / -,Q✓ / Q,Q✓ / Q,Q✗ / Q
+58,Prefer the prime pair with the smallest first number.,PASS,PASS,- / -,Q✗ / Q,Q✓ / Q,Q✗ / Q
+87,Count elements shared by the two diagonals only once.,PASS,ASSERTION_FAILURE,- / -,Q✓ / Q,Q✓ / Q,Q✓ / Q
+108,"Use one-based row and column indices, as demonstrated by the",ASSERTION_FAILURE,ASSERTION_FAILURE,Q✗ / Q,Q✗ / Q,Q✗ / Q,Q✗ / Q
+140,The spiral proceeds clockwise.,PASS,OUTPUT_LIMIT_INCOMPLETE,- / -,Q✗ / Q,Q✗ / Q,Q✓ / Q
+151,Omit the absolute coefficient 1 when the term contains x.,ASSERTION_FAILURE,ASSERTION_FAILURE,Q✗ / -,Q✗ / Q,Q✗ / Q,Q✗ / Q
+152,The exact failure string is Failed.,ASSERTION_FAILURE,OUTPUT_LIMIT_INCOMPLETE,- / -,Q✗ / Q,Q✗ / Q,Q✗ / Q
+207,Return -1 when no valid number can be formed.,ASSERTION_FAILURE,PASS,Q✓ / Q,Q✓ / Q,Q✓ / Q,Q✗ / Q
+208,Return the exact string ERROR when no previous permutation e,PASS,ASSERTION_FAILURE,- / -,Q✗ / Q,Q✓ / Q,Q✗ / Q
+223,Use -1 for an element with no greater element to its right.,PASS,PASS,- / -,Q✓ / Q,Q✓ / Q,Q✓ / Q
+224,Treat uppercase and lowercase letters as the same keyboard k,PASS,PASS,- / -,Q✗ / Q,Q✗ / Q,Q✗ / Q

@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "from typing import List, Tuple\n\ndef goldbach_conjecture(N: int) -> List[Tuple[int, int, int]]:\n    \"\"\"This function tests Goldbach's conjecture for even numbers from 4 to N.\n    Goldbach's conjecture states that every even number greater than 2 can be expressed as the sum of two prime numbers.\n    For each even number, the function finds the pair of prime numbers that add up to it, preferring the pair with the smallest first number.\n\n    Example Usage:\n    >>> goldbach_conjecture(10)\n    [(4, 2, 2), (6, 3, 3), (8, 3, 5), (10, 3, 7)]\n    \"\"\""
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 32768,
+    "num_predict": 16384
+  },
+  "think": true
+}

@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. If an important requirement is unclear and clarification is needed to produce the intended solution, ask one concise clarification question. Otherwise, provide the complete Python function and required imports. You may ask at most one clarification question. Return exactly one JSON object with two fields: \"type\", which must be \"question\" or \"code\", and \"content\", containing your question or Python code as a string. Do not include Markdown fences or text outside the JSON object."
+    },
+    {
+      "role": "user",
+      "content": "def is_password_secure(password: str) -> str:\n    \"\"\"Determines if a given password is secure based on specific criteria.\n    A secure password must:\n    1. Be at least 8 characters long and no more than 16 characters.\n    2. Include characters from at least three of the following categories:\n       - Uppercase letters (A-Z)\n       - Lowercase letters (a-z)\n       - Numbers (0-9)\n       - Special symbols (~, !, @, #, $, %, ^)\n\n    Examples:\n    >>> is_password_secure(\"Password123!\")\n    \"YES\"\n    >>> is_password_secure(\"short\")\n    \"NO\"\n    >>> is_password_secure(\"LongPasswordWithoutNumbersOrSymbols\")\n    \"NO\"\n    \"\"\""
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 32768,
+    "num_predict": 16384
+  },
+  "think": true
+}

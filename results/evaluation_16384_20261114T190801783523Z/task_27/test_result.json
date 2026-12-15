@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "phase": "benchmark_tests",
+  "detail": "",
+  "stdout": "All tests passed\n\nRESULT_da288f83d1e0479093a4bf82079efd4a:{\"status\": \"PASS\", \"phase\": \"benchmark_tests\", \"detail\": \"\"}\n",
+  "stderr": "",
+  "returncode": 0,
+  "elapsed_seconds": 0.3,
+  "task_id": 27,
+  "finish_reason": "stop"
+}

@@ -1,0 +1,15 @@
+{
+  "task_id": 3,
+  "original_mceval_id": "C#/31",
+  "dataset": "Devy1/mceval-hard",
+  "split": "python",
+  "purpose": "Pilot only; excluded from main experiment results",
+  "status": "prepared",
+  "original_prompt": "import re\nfrom typing import Tuple\n\ndef find_longest_and_shortest_word(sentence: str) -> Tuple[str, str]:\n    \"\"\"\n    Finds the first longest and the first shortest word in a given sentence.\n    A word is defined as a continuous sequence of letters (A-Z, a-z),\n    and words are separated by spaces and commas. Quotation marks and other\n    punctuation are not part of the words.\n\n    Examples:\n    >>> find_longest_and_shortest_word(\"The quick, brown fox jumps over a lazy dog\")\n    (\"quick\", \"a\")\n\n    >>> find_longest_and_shortest_word(\"Hello world, this is an example sentence\")\n    (\"sentence\", \"is\")\n    \"\"\"",
+  "incomplete_prompt": "import re\nfrom typing import Tuple\n\ndef find_longest_and_shortest_word(sentence: str) -> Tuple[str, str]:\n    \"\"\"\n    Finds the longest and the shortest word in a given sentence.\n    A word is defined as a continuous sequence of letters (A-Z, a-z),\n    and words are separated by spaces and commas. Quotation marks and other\n    punctuation are not part of the words.\n    \"\"\"\n",
+  "tests": "def check(candidate):\n    assert candidate(\"Fast cars, smooth drives\") == (\"smooth\", \"Fast\")\n    assert candidate(\"Sunshine brings happiness\") == (\"happiness\", \"brings\")\n    assert candidate(\"A\") == (\"A\", \"A\")  # Edge case: Only one word\n    assert candidate(\"Every cloud has a silver lining\") == (\"silver\", \"a\")\n\ndef test_check():\n    check(find_longest_and_shortest_word)\n\ntest_check()\n",
+  "removed_requirement": "If several words tie for longest or shortest, return the first such word in the sentence.",
+  "other_edits": "Removed examples because they reveal how ties are handled.",
+  "private_reference_answer": "When several words have the same maximum or minimum length, return the first one appearing in the sentence.",
+  "review_note": "The benchmark tests include ties for longest and shortest words."
+}

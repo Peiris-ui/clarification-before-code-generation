@@ -1,0 +1,4 @@
+{
+  "type": "code",
+  "content": "def is_password_secure(password: str) -> str:\n    if not (8 <= len(password) <= 16):\n        return \"not secure\"\n    \n    categories = 0\n    if any(c.isupper() for c in password):\n        categories += 1\n    if any(c.islower() for c in password):\n        categories += 1\n    if any(c.isdigit() for c in password):\n        categories += 1\n    if any(c in \"~!@#$%^\" for c in password):\n        categories += 1\n    \n    return \"secure\" if categories >= 3 else \"not secure\""
+}

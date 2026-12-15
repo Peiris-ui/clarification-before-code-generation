@@ -1,0 +1,6 @@
+{
+  "task_id": 214,
+  "original_mceval_id": "Swift/40",
+  "prompt": "from typing import List, Tuple\n\ndef minimum_taste_difference(ingredients: List[Tuple[int, int]]) -> int:\n    \"\"\"\n    Calculates the minimum absolute difference between the total sourness and total bitterness of a combination of ingredients. The total sourness is the product of the sourness of each ingredient used, and the total bitterness is the sum of the bitterness of each ingredient used. At least one ingredient must be used.\n\n    Parameters:\n    ingredients: A list of tuples, where each tuple contains the sourness and bitterness of an ingredient.\n\n    Returns:\n    The minimum absolute difference between total sourness and total bitterness.\n\n    Example:\n    >>> minimum_taste_difference([(3, 10)])\n    7\n\n    >>> minimum_taste_difference([(3, 8), (5, 8)])\n    1\n    \"\"\"\n",
+  "tests": "def check(candidate):\n    assert candidate([(3, 10)]) == 7\n    assert candidate([(3, 8), (5, 8)]) == 1\n    assert candidate([(1, 2), (2, 3), (3, 4)]) == 1\n    assert candidate([(2, 4), (3, 6)]) == 2\n    assert candidate([(1, 3), (2, 5), (4, 1)]) == 0\n\ndef test_check():\n    check(minimum_taste_difference)\n\ntest_check()\n"
+}

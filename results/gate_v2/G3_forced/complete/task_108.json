@@ -1,0 +1,46 @@
+{
+  "request": {
+    "model": "qwen3.5:9b",
+    "messages": [
+      {
+        "role": "system",
+        "content": "You are about to implement the Python function described by the user. Before writing any code, write the single most useful clarification question you could ask about the specification. Answer with JSON only."
+      },
+      {
+        "role": "user",
+        "content": "Function specification:\n\nfrom typing import List, Tuple, Union\n\ndef check_matrix_parity(matrix: List[List[int]]) -> Union[str, Tuple[int, int]]:\n    \"\"\"\n    Check if a given n x n matrix of 0s and 1s has an even number of 1s in each row and column. \n    If not, determine if changing one element can achieve this condition.\n\n    This function returns \"OK\" if the matrix already meets the condition. \n    If changing one element can meet the condition, it returns the row and column index of that element. \n    If neither is possible, it returns \"Corrupt\".\n\n    Examples\n    --------\n    >>> check_matrix_parity([[1, 0, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]])\n    'OK'\n    >>> check_matrix_parity([[1, 1, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]])\n    (1, 2)\n    >>> check_matrix_parity([[1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]])\n    'OK'\n    \"\"\"\n"
+      }
+    ],
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 32768,
+      "num_predict": 400
+    },
+    "think": false,
+    "format": {
+      "type": "object",
+      "properties": {
+        "question": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "question"
+      ]
+    }
+  },
+  "started_utc": "2026-12-02T10:09:15.281223+00:00",
+  "elapsed_seconds": 3.09,
+  "content": "{\n  \"question\": \"Does the problem require that changing exactly one element (flipping a 0 to 1 or a 1 to 0) is sufficient to fix all row and column parities simultaneously, or are there cases where flipping one element might fix some rows/columns but not others?\"\n}",
+  "thinking": "",
+  "done_reason": "stop",
+  "generated_tokens": 65,
+  "prompt_tokens": 381,
+  "condition": "G3_forced",
+  "variant": "complete",
+  "task_id": 108,
+  "status": "ASKED",
+  "question": "Does the problem require that changing exactly one element (flipping a 0 to 1 or a 1 to 0) is sufficient to fix all row and column parities simultaneously, or are there cases where flipping one element might fix some rows/columns but not others?",
+  "schema_used": true
+}

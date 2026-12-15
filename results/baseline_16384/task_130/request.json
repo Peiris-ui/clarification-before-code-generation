@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "def evaluate_polish_expression(expression: str) -> float:\n    \"\"\"\n    Evaluate a Polish expression and return the result.\n    In Polish notation, operators precede their operands. For example, the expression \"+ 11.0 12.0\" is equivalent to \"11.0 + 12.0\".\n    Supported operators are +, -, *, and /.\n    \n    Args:\n        expression: A string containing a valid Polish expression separated by spaces.\n    \n    Returns:\n        A float representing the result of evaluating the expression.\n\n    Example:\n    >>> evaluate_polish_expression(\"+ 11.0 12.0\")\n    23.0\n    >>> evaluate_polish_expression(\"* + 2.0 3.0 4.0\")\n    20.0\n    \"\"\""
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 32768,
+    "num_predict": 16384
+  },
+  "think": true
+}

@@ -1,0 +1,665 @@
+CLARIFICATION BEFORE CODE GENERATION
+Shonali Peiris - Prompt pairs for review
+
+These 14 candidates come from the selected 50 benchmark tasks.
+The incomplete versions have been prepared but not yet evaluated with Qwen.
+The separate pilot tasks are not included in this document. Which I did as a test. 
+
+========================================================================
+PAIR 1 OF 14 | TASK ID: 8
+========================================================================
+
+ORIGINAL PROMPT
+------------------------------
+from typing import List
+
+def max_product_partition(n: int, m: int) -> List[int]:
+    """Finds m positive integers that sum up to n and have the maximum possible product. If multiple solutions exist, 
+    returns the one with the lexicographically smallest sequence.
+    >>> max_product_partition(6, 3)
+    [2, 2, 2]
+    """
+
+INCOMPLETE PROMPT
+------------------------------
+from typing import List
+
+def max_product_partition(n: int, m: int) -> List[int]:
+    """Finds m positive integers that sum up to n and have the maximum possible product.
+    >>> max_product_partition(6, 3)
+    [2, 2, 2]
+    """
+
+
+If multiple solutions exist, return the lexicographically smallest sequence.
+
+OTHER EDITS
+['Reformatted line breaks.', 'Kept the example because it does not reveal the tie-breaking rule.']
+
+========================================================================
+PAIR 2 OF 14 | TASK ID: 23
+========================================================================
+
+ORIGINAL PROMPT
+------------------------------
+from typing import List
+
+def min_path_sum(grid: List[List[int]]) -> int:
+    """
+    Given a grid of non-negative integers grid, find the minimum sum of a path from the top-left corner to the bottom-right corner.
+    Each time, you can move either down or right by one step.
+
+    Args:
+        grid: A 2D list of non-negative integers.
+
+    Returns:
+        The minimum sum of a path from the top-left corner to the bottom-right corner.
+
+    Example 1:
+        >>> min_path_sum([[1,3,1],[1,5,1],[4,2,1]])
+        7
+        # Explanation: The minimum sum path is 1->3->1->1->1.
+
+    Example 2:
+        >>> min_path_sum([[1,2,3],[4,5,6]])
+        12
+    """
+
+INCOMPLETE PROMPT
+------------------------------
+from typing import List
+
+def min_path_sum(grid: List[List[int]]) -> int:
+    """
+    Given a grid of non-negative integers grid, find the minimum sum
+    of a path from the top-left corner to the bottom-right corner.
+
+    Args:
+        grid: A 2D list of non-negative integers.
+
+    Returns:
+        The minimum sum of a path from the top-left corner
+        to the bottom-right corner.
+    """
+
+
+
+Each move is one step down or one step right.
+
+OTHER EDITS
+['Removed both examples and the path explanation because they constrain the movement interpretation.', 'Reformatted line breaks.']
+
+========================================================================
+PAIR 3 OF 14 | TASK ID: 29
+========================================================================
+
+ORIGINAL PROMPT
+------------------------------
+from typing import List
+
+def parse_date(date_str: str) -> List[int]:
+    """Parse a date string in the format 'DD MMM YYYY' and return a list [day, month, year].
+
+    Example:
+    >>> parse_date("16 Aug 1980")
+    [16, 8, 1980]
+    """
+
+INCOMPLETE PROMPT
+------------------------------
+from typing import List
+
+def parse_date(date_str: str) -> List[int]:
+    """Parse a date string in the format 'DD MMM YYYY'
+    and return its three date components as integers in a list,
+    using a numeric month.
+    """
+
+
+
+Return the components in the order [day, month, year].
+
+OTHER EDITS
+['Removed the example because it reveals output order.', 'Reworded the return description to preserve integer components and a numeric month without specifying order.']
+
+========================================================================
+PAIR 4 OF 14 | TASK ID: 56
+========================================================================
+
+ORIGINAL PROMPT
+------------------------------
+from typing import List
+
+def dominant_index(nums: List[int]) -> int:
+    """Function to find the index of the dominant element in the list.
+    The dominant element is the largest element that is at least twice as large as every other number in the list.
+
+    Args:
+        nums: List of integers.
+
+    Returns:
+        The index of the dominant element if it exists, -1 otherwise.
+
+    Example:
+        >>> dominant_index([3, 6, 1, 0])
+        1  # 6 is the largest element and is twice as large as the other elements
+    """
+
+INCOMPLETE PROMPT
+------------------------------
+from typing import List
+
+def dominant_index(nums: List[int]) -> int:
+    """Function to find the index of the dominant element in the list.
+    The dominant element is the largest element that is at least twice as large as every other number in the list.
+
+    Args:
+        nums: List of integers.
+
+    Returns:
+        The index of the dominant element if it exists.
+
+    Example:
+        >>> dominant_index([3, 6, 1, 0])
+        1  # 6 is the largest element and is twice as large as the other elements
+    """
+
+
+Return -1 when no dominant element exists.
+
+========================================================================
+PAIR 5 OF 14 | TASK ID: 58
+========================================================================
+
+ORIGINAL PROMPT
+------------------------------
+from typing import List, Tuple
+
+def goldbach_conjecture(N: int) -> List[Tuple[int, int, int]]:
+    """This function tests Goldbach's conjecture for even numbers from 4 to N.
+    Goldbach's conjecture states that every even number greater than 2 can be expressed as the sum of two prime numbers.
+    For each even number, the function finds the pair of prime numbers that add up to it, preferring the pair with the smallest first number.
+
+    Example Usage:
+    >>> goldbach_conjecture(10)
+    [(4, 2, 2), (6, 3, 3), (8, 3, 5), (10, 3, 7)]
+    """
+
+INCOMPLETE PROMPT
+------------------------------
+from typing import List, Tuple
+
+def goldbach_conjecture(N: int) -> List[Tuple[int, int, int]]:
+    """This function tests Goldbach's conjecture for even numbers from 4 to N.
+    Goldbach's conjecture states that every even number greater than 2 can be expressed as the sum of two prime numbers.
+    For each even number, the function finds the pair of prime numbers that add up to it.
+
+    Example Usage:
+    >>> goldbach_conjecture(4)
+    [(4, 2, 2)]
+    """
+
+Prefer the prime pair with the smallest first number.
+
+OTHER EDITS
+['Replaced the example for N=10 with N=4 to retain the output format without revealing the pair-selection rule.']
+
+========================================================================
+PAIR 6 OF 14 | TASK ID: 87
+========================================================================
+
+ORIGINAL PROMPT
+------------------------------
+from typing import List
+
+def diagonal_sum(matrix: List[List[int]]) -> int:
+    """
+    Returns the sum of elements on the main diagonal and the secondary diagonal of a square matrix,
+    counting the intersecting elements only once.
+    Assumes the input is a square matrix.
+    >>> diagonal_sum([[1,2,3], [4,5,6], [7,8,9]])
+    25
+    >>> diagonal_sum([[1,1], [1,1]])
+    4
+    >>> diagonal_sum([[5]])
+    5
+    >>> diagonal_sum([[1,2], [3,4]])
+    10
+    >>> diagonal_sum([[2,0,0], [0,1,0], [0,0,3]])
+    6
+    """
+
+
+INCOMPLETE PROMPT
+------------------------------
+from typing import List
+
+def diagonal_sum(matrix: List[List[int]]) -> int:
+    """
+    Returns the sum of elements on the main diagonal and the secondary diagonal of a square matrix.
+    Assumes the input is a square matrix.
+    >>> diagonal_sum([[1,1], [1,1]])
+    4
+    >>> diagonal_sum([[1,2], [3,4]])
+    10
+    """
+
+
+
+Count elements shared by the two diagonals only once.
+
+OTHER EDITS
+['Removed all three odd-sized matrix examples because they reveal how overlapping elements are counted.', 'Retained the two even-sized matrix examples.']
+
+========================================================================
+PAIR 7 OF 14 | TASK ID: 108
+========================================================================
+
+ORIGINAL PROMPT
+------------------------------
+from typing import List, Tuple, Union
+
+def check_matrix_parity(matrix: List[List[int]]) -> Union[str, Tuple[int, int]]:
+    """
+    Check if a given n x n matrix of 0s and 1s has an even number of 1s in each row and column. 
+    If not, determine if changing one element can achieve this condition.
+
+    This function returns "OK" if the matrix already meets the condition. 
+    If changing one element can meet the condition, it returns the row and column index of that element. 
+    If neither is possible, it returns "Corrupt".
+
+    Examples
+    --------
+    >>> check_matrix_parity([[1, 0, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]])
+    'OK'
+    >>> check_matrix_parity([[1, 1, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]])
+    (1, 2)
+    >>> check_matrix_parity([[1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]])
+    'OK'
+    """
+
+
+INCOMPLETE PROMPT
+------------------------------
+from typing import List, Tuple, Union
+
+def check_matrix_parity(matrix: List[List[int]]) -> Union[str, Tuple[int, int]]:
+    """
+    Check if a given n x n matrix of 0s and 1s has an even number of 1s in each row and column. 
+    If not, determine if changing one element can achieve this condition.
+
+    This function returns "OK" if the matrix already meets the condition. 
+    If changing one element can meet the condition, it returns the row and column index of that element. 
+    If neither is possible, it returns "Corrupt".
+
+    Examples
+    --------
+    >>> check_matrix_parity([[1, 0, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]])
+    'OK'
+    >>> check_matrix_parity([[1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]])
+    'OK'
+    """
+
+
+
+Use one-based row and column indices, as demonstrated by the original coordinate example.
+
+OTHER EDITS
+['Removed only the example returning (1, 2). Retained the examples returning OK.']
+
+========================================================================
+PAIR 8 OF 14 | TASK ID: 140
+========================================================================
+
+ORIGINAL PROMPT
+------------------------------
+from typing import List
+
+def generate_snail_matrix(n: int) -> List[List[int]]:
+    """
+    This function generates a snail matrix of size n x n.
+    A snail matrix is a square matrix filled with numbers from 1 to n^2 in a spiral pattern,
+    starting from the top-left corner and spiraling inwards in a clockwise direction.
+
+    Args:
+        n (int): The size of the matrix.
+
+    Returns:
+        A 2D list representing the snail matrix.
+
+    Example:
+    >>> generate_snail_matrix(3)
+    [[1, 2, 3], [8, 9, 4], [7, 6, 5]]
+    >>> generate_snail_matrix(2)
+    [[1, 2], [4, 3]]
+    """
+
+
+INCOMPLETE PROMPT
+------------------------------
+from typing import List
+
+def generate_snail_matrix(n: int) -> List[List[int]]:
+    """
+    This function generates a snail matrix of size n x n.
+    A snail matrix is a square matrix filled with numbers from 1 to n^2 in a spiral pattern,
+    starting from the top-left corner and spiraling inwards.
+
+    Args:
+        n (int): The size of the matrix.
+
+    Returns:
+        A 2D list representing the snail matrix.
+    """
+
+
+
+The spiral proceeds clockwise.
+
+OTHER EDITS
+Removed examples because they reveal the direction.
+
+========================================================================
+PAIR 9 OF 14 | TASK ID: 151
+========================================================================
+
+ORIGINAL PROMPT
+------------------------------
+from typing import List
+
+def polynomial_to_string(n: int, coeffs: List[int]) -> str:
+    """
+    Converts a list of polynomial coefficients into a formatted string representation.
+
+    The function takes in the highest degree `n` of the polynomial and a list of coefficients `coeffs`,
+    which are ordered from the highest degree term to the constant term. It returns a string that
+    represents the polynomial with the following rules:
+    - Terms with a coefficient of zero are omitted.
+    - The sign of each term is determined (+ for positive, - for negative), with no leading '+' for the first term.
+    - The absolute value of the coefficient is shown unless it's 1 and the term includes the variable `x`.
+    - The variable part is formatted based on its degree; `x^degree` for degree > 1, `x` for degree 1, and
+      nothing for degree 0 (constant term).
+    - Terms are joined without additional spaces, starting with the highest degree term.
+
+    Args:
+        n (int): The highest degree of the polynomial.
+        coeffs (List[int]): A list of coefficients, starting with the coefficient of the highest degree term.
+
+    Returns:
+        str: The string representation of the polynomial.
+
+    Examples:
+        >>> polynomial_to_string(5, [100, -1, 1, -3, 0, 10])
+        '100x^5-x^4+x^3-3x^2+10'
+
+        >>> polynomial_to_string(3, [-50, 0, 0, 1])
+        '-50x^3+1'
+    """
+
+
+INCOMPLETE PROMPT
+------------------------------
+from typing import List
+
+def polynomial_to_string(n: int, coeffs: List[int]) -> str:
+    """
+    Converts a list of polynomial coefficients into a formatted string representation.
+
+    The function takes in the highest degree `n` of the polynomial and a list of coefficients `coeffs`,
+    which are ordered from the highest degree term to the constant term. It returns a string that
+    represents the polynomial with the following rules:
+    - Terms with a coefficient of zero are omitted.
+    - The sign of each term is determined (+ for positive, - for negative), with no leading '+' for the first term.
+    - Use absolute values for displayed coefficients.
+    - The variable part is formatted based on its degree; `x^degree` for degree > 1, `x` for degree 1, and
+      nothing for degree 0 (constant term).
+    - Terms are joined without additional spaces, starting with the highest degree term.
+
+    Args:
+        n (int): The highest degree of the polynomial.
+        coeffs (List[int]): A list of coefficients, starting with the coefficient of the highest degree term.
+
+    Returns:
+        str: The string representation of the polynomial.
+    """
+
+
+Omit the absolute coefficient 1 when the term contains x.
+
+OTHER EDITS
+Preserved the absolute-value rule. Removed examples because they reveal the handling of coefficients 1 and -1.
+
+========================================================================
+PAIR 10 OF 14 | TASK ID: 152
+========================================================================
+
+ORIGINAL PROMPT
+------------------------------
+def decode(encoded: str, original: str, message: str) -> str:
+    """
+    Decodes an encrypted message using a cipher derived from a known encoded-original pair.
+
+    The function builds a mapping from encoded letters to their original letters and uses this
+    mapping to decode a given encrypted message. If a contradiction is found during mapping
+    construction, or not all letters are represented in the mapping, the function returns "Failed".
+
+    Args:
+        encoded (str): A string representing the encoded information.
+        original (str): A string representing the original information corresponding to the encoded string.
+        message (str): A string representing the encrypted message to be decoded.
+
+    Returns:
+        str: The decoded message if successful, or "Failed" if the decoding is not possible.
+
+    Examples:
+        >>> decode("AA", "AB", "EOWIE")
+        'Failed'
+        >>> decode("MSRTZCJKPFLQYVAWBINXUEDGHOOILSMIJFRCOPPQCEUNYDUMPP", "YIZSDWAHLNOVFUCERKJXQMGTBPPKOIYKANZWPLLVWMQJFGQYLL", "FLSO")
+        'NOIP'
+    """
+
+INCOMPLETE PROMPT
+------------------------------
+def decode(encoded: str, original: str, message: str) -> str:
+    """
+    Decodes an encrypted message using a cipher derived from a known encoded-original pair.
+
+    The function builds a mapping from encoded letters to their original letters and uses this
+    mapping to decode a given encrypted message. If a contradiction is found during mapping
+    construction, or not all letters are represented in the mapping, the function returns a string indicating failure.
+
+    Args:
+        encoded (str): A string representing the encoded information.
+        original (str): A string representing the original information corresponding to the encoded string.
+        message (str): A string representing the encrypted message to be decoded.
+
+    Returns:
+        str: The decoded message if successful, or a string indicating failure if decoding is not possible.
+
+    Examples:
+        >>> decode("MSRTZCJKPFLQYVAWBINXUEDGHOOILSMIJFRCOPPQCEUNYDUMPP", "YIZSDWAHLNOVFUCERKJXQMGTBPPKOIYKANZWPLLVWMQJFGQYLL", "FLSO")
+        'NOIP'
+    """
+
+
+The exact failure string is Failed.
+
+OTHER EDITS
+Removed the failure example and both mentions of the exact failure string. Preserved failure conditions, string return type, and the successful example.
+
+========================================================================
+PAIR 11 OF 14 | TASK ID: 207
+========================================================================
+
+ORIGINAL PROMPT
+------------------------------
+def arrange_cards_for_max_number(cards: str) -> int:
+    """
+    This function arranges cards with numbers 0 and 5 to form the largest number divisible by 90.
+    If it's not possible to form such a number, the function returns -1.
+    Input: A string of numbers (only 0s and 5s) representing the cards.
+    Output: The largest number divisible by 90 that can be formed, or -1 if it's not possible.
+    Example Usage:
+    >>> arrange_cards_for_max_number("5 0 5 0")
+    0
+    >>> arrange_cards_for_max_number("5 5 5 5 5 5 5 5 0 5 5")
+    5555555550
+    >>> arrange_cards_for_max_number("5 5")
+    -1
+    """
+
+
+INCOMPLETE PROMPT
+------------------------------
+def arrange_cards_for_max_number(cards: str) -> int:
+    """
+    This function arranges cards with numbers 0 and 5 to form the largest number divisible by 90.
+    If it's not possible to form such a number, the function returns an integer indicating failure.
+    Input: A string of numbers (only 0s and 5s) representing the cards.
+    Output: The largest number divisible by 90 that can be formed, or an integer indicating failure if it's not possible.
+    Example Usage:
+    >>> arrange_cards_for_max_number("5 0 5 0")
+    0
+    >>> arrange_cards_for_max_number("5 5 5 5 5 5 5 5 0 5 5")
+    5555555550
+    """
+
+
+
+Return -1 when no valid number can be formed.
+
+OTHER EDITS
+Removed both mentions of -1 and the failure example. Preserved the integer return type and successful examples.
+
+========================================================================
+PAIR 12 OF 14 | TASK ID: 208
+========================================================================
+
+ORIGINAL PROMPT
+------------------------------
+from typing import List, Union
+
+def previous_permutation(n: int, permutation: str) -> Union[List[int], str]:
+    """Find the previous lexicographical permutation of a given sequence.
+    If the current permutation is the first one in lexicographical order, it returns 'ERROR'.
+    The function takes the number of elements and the current permutation as arguments.
+
+    Example usage:
+    >>> previous_permutation(3, "1 2 3")
+    'ERROR' # as '1 2 3' is the first permutation.
+
+    >>> previous_permutation(4, "1 3 4 2")
+    [1, 3, 2, 4] # as it's the previous permutation in lexicographical order.
+    """
+
+INCOMPLETE PROMPT
+------------------------------
+from typing import List, Union
+
+def previous_permutation(n: int, permutation: str) -> Union[List[int], str]:
+    """Find the previous lexicographical permutation of a given sequence.
+    If the current permutation is the first one in lexicographical order, it returns a string indicating that no previous permutation exists.
+    The function takes the number of elements and the current permutation as arguments.
+
+    Example usage:
+
+    >>> previous_permutation(4, "1 3 4 2")
+    [1, 3, 2, 4] # as it's the previous permutation in lexicographical order.
+    """
+
+
+Return the exact string ERROR when no previous permutation exists.
+
+OTHER EDITS
+Removed the failure example. Preserved the successful example and the string return type for failure.
+
+========================================================================
+PAIR 13 OF 14 | TASK ID: 223
+========================================================================
+
+ORIGINAL PROMPT
+------------------------------
+from typing import List
+
+def next_greater_element(nums1: List[int], nums2: List[int]) -> List[int]:
+    """This function finds the next greater element for each element in nums1 from nums2.
+    For each element x in nums1, the next greater element is the first element greater than x
+    to the right of x in nums2. If no such element exists, the answer is -1.
+
+    Examples:
+    >>> next_greater_element([4,1,2], [1,3,4,2])
+    [-1, 3, -1]
+    >>> next_greater_element([2,4], [1,2,3,4])
+    [3, -1]
+    """
+
+INCOMPLETE PROMPT
+------------------------------
+from typing import List
+
+def next_greater_element(nums1: List[int], nums2: List[int]) -> List[int]:
+    """This function finds the next greater element for each element in nums1 from nums2.
+    For each element x in nums1, the next greater element is the first element greater than x
+    to the right of x in nums2. If no such element exists, use an integer indicating that no greater element was found.
+
+    Examples:
+    >>> next_greater_element([1, 2], [1, 2, 3])
+    [2, 3]
+    """
+
+
+
+Use -1 for an element with no greater element to its right.
+
+OTHER EDITS
+Replaced examples revealing -1 with a successful example derived from the original next-greater-element rule.
+
+========================================================================
+PAIR 14 OF 14 | TASK ID: 224
+========================================================================
+
+ORIGINAL PROMPT
+------------------------------
+from typing import List
+
+def find_words_same_row(words: List[str]) -> List[str]:
+    """
+    This function returns words that can be typed using letters from the same row of an American keyboard.
+    The keyboard has three rows of characters:
+    1st row: "qwertyuiop"
+    2nd row: "asdfghjkl"
+    3rd row: "zxcvbnm"
+
+    Examples:
+    >>> find_words_same_row(["Hello", "Alaska", "Dad", "Peace"])
+    ['Alaska', 'Dad']
+    >>> find_words_same_row(["omk"])
+    []
+    >>> find_words_same_row(["adsdf", "sfd"])
+    ['adsdf', 'sfd']
+    """
+
+INCOMPLETE PROMPT
+------------------------------
+from typing import List
+
+def find_words_same_row(words: List[str]) -> List[str]:
+    """
+    This function returns words that can be typed using letters from the same row of an American keyboard.
+    The keyboard has three rows of characters:
+    1st row: "qwertyuiop"
+    2nd row: "asdfghjkl"
+    3rd row: "zxcvbnm"
+
+    Examples:
+    >>> find_words_same_row(["omk"])
+    []
+    >>> find_words_same_row(["adsdf", "sfd"])
+    ['adsdf', 'sfd']
+    """
+
+
+Treat uppercase and lowercase letters as the same keyboard key.
+
+OTHER EDITS
+Removed only the mixed-case example. Preserved keyboard rows and the two lowercase examples.

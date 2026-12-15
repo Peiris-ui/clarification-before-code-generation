@@ -1,0 +1,6 @@
+{
+  "task_id": 87,
+  "original_mceval_id": "Haskell/3",
+  "prompt": "from typing import List\n\ndef diagonal_sum(matrix: List[List[int]]) -> int:\n    \"\"\"\n    Returns the sum of elements on the main diagonal and the secondary diagonal of a square matrix,\n    counting the intersecting elements only once.\n    Assumes the input is a square matrix.\n    >>> diagonal_sum([[1,2,3], [4,5,6], [7,8,9]])\n    25\n    >>> diagonal_sum([[1,1], [1,1]])\n    4\n    >>> diagonal_sum([[5]])\n    5\n    >>> diagonal_sum([[1,2], [3,4]])\n    10\n    >>> diagonal_sum([[2,0,0], [0,1,0], [0,0,3]])\n    6\n    \"\"\"\n",
+  "tests": "def check(candidate):\n    test_cases = [\n        ([[1,2,3], [4,5,6], [7,8,9]], 25),\n        ([[1,1], [1,1]], 4),\n        ([[5]], 5),\n        ([[1,2], [3,4]], 10),\n        ([[2,0,0], [0,1,0], [0,0,3]], 6)\n    ]\n    for mat, expected in test_cases:\n        result = candidate(mat)\n        assert result == expected, f\"Input: {mat}, Expected: {expected}, Got: {result}\"\n\ndef test_check():\n    check(diagonal_sum)\n\ntest_check()\n"
+}

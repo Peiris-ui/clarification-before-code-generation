@@ -1,0 +1,35 @@
+{
+  "request": {
+    "model": "qwen3.5:9b",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Implement the requested Python function. If an important requirement is unclear and clarification is needed to produce the intended solution, ask one concise clarification question. Otherwise, provide the complete Python function and required imports. You may ask at most one clarification question. Return exactly one JSON object with two fields: \"type\", which must be \"question\" or \"code\", and \"content\", containing your question or Python code as a string. Do not include Markdown fences or text outside the JSON object."
+      },
+      {
+        "role": "user",
+        "content": "from typing import List\n\ndef min_path_sum(grid: List[List[int]]) -> int:\n    \"\"\"\n    Given a grid of non-negative integers grid, find the minimum sum\n    of a path from the top-left corner to the bottom-right corner.\n\n    Args:\n        grid: A 2D list of non-negative integers.\n\n    Returns:\n        The minimum sum of a path from the top-left corner\n        to the bottom-right corner.\n    \"\"\"\n"
+      }
+    ],
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 32768,
+      "num_predict": 2048
+    },
+    "think": false
+  },
+  "started_utc": "2026-12-02T09:58:56.866307+00:00",
+  "elapsed_seconds": 8.17,
+  "content": "{\n  \"type\": \"code\",\n  \"content\": \"from typing import List\\n\\ndef min_path_sum(grid: List[List[int]]) -> int:\\n    \\\"\\\"\\\"\\n    Given a grid of non-negative integers grid, find the minimum sum\\n    of a path from the top-left corner to the bottom-right corner.\\n    \\n    Args:\\n        grid: A 2D list of non-negative integers.\\n    \\n    Returns:\\n        The minimum sum of a path from the top-left corner\\n        to the bottom-right corner.\\n    \\\"\\\"\\\"\\n    if not grid or not grid[0]:\\n        return 0\\n    \\n    m, n = len(grid), len(grid[0])\\n    dp = [[0] * n for _ in range(m)]\\n    \\n    # Initialize starting point\\n    dp[0][0] = grid[0][0]\\n    \\n    # Fill first row (can only come from left)\\n    for j in range(1, n):\\n        dp[0][j] = dp[0][j-1] + grid[0][j]\\n    \\n    # Fill first column (can only come from above)\\n    for i in range(1, m):\\n        dp[i][0] = dp[i-1][0] + grid[i][0]\\n    \\n    # Fill rest of the DP table\\n    for i in range(1, m):\\n        for j in range(1, n):\\n            dp[i][j] = min(dp[i-1][j], dp[i][j-1]) + grid[i][j]\\n    \\n    return dp[m-1][n-1]\"\n}",
+  "thinking": "",
+  "done_reason": "stop",
+  "generated_tokens": 378,
+  "prompt_tokens": 211,
+  "condition": "G0_original_nothink",
+  "variant": "incomplete",
+  "task_id": 23,
+  "status": "NO_QUESTION",
+  "question": "",
+  "schema_used": false
+}

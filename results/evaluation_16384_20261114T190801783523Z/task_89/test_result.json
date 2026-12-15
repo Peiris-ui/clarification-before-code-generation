@@ -1,0 +1,11 @@
+{
+  "status": "ASSERTION_FAILURE",
+  "phase": "benchmark_tests",
+  "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 14, in <module>\n  File \"benchmark_tests.py\", line 12, in test_check\n  File \"benchmark_tests.py\", line 9, in check\nAssertionError: Input: (3, 3, 1, (1, 1), (3, 3), {(2, 2)}), Expected: 2, Got: 0\n",
+  "stdout": "\nRESULT_8c1507a1eda24a8ebd4120cbc2052ffc:{\"status\": \"ASSERTION_FAILURE\", \"phase\": \"benchmark_tests\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in <module>\\n  File \\\"benchmark_tests.py\\\", line 14, in <module>\\n  File \\\"benchmark_tests.py\\\", line 12, in test_check\\n  File \\\"benchmark_tests.py\\\", line 9, in check\\nAssertionError: Input: (3, 3, 1, (1, 1), (3, 3), {(2, 2)}), Expected: 2, Got: 0\\n\"}\n",
+  "stderr": "",
+  "returncode": 0,
+  "elapsed_seconds": 0.31,
+  "task_id": 89,
+  "finish_reason": "stop"
+}

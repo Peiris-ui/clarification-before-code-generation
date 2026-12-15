@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "def count_coloring_methods(n: int, m: int) -> int:\n    \"\"\"\n    Counts the number of different coloring methods for n squares with m colors,\n    considering the requirement that adjacent squares and the first/last squares\n    must have different colors.\n\n    Args:\n        n (int): The number of squares.\n        m (int): The number of colors.\n\n    Returns:\n        int: The count of different coloring methods satisfying the specified conditions. Result is modulo 1000003.\n\n    >>> count_coloring_methods(1,1)\n    1\n    \"\"\""
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 32768,
+    "num_predict": 16384
+  },
+  "think": true
+}

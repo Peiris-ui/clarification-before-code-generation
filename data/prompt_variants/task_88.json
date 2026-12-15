@@ -1,0 +1,16 @@
+{
+  "task_id": 88,
+  "status": "draft_for_review",
+  "original_prompt": "def count_matches(items: list[list[str]], rule_key: str, rule_value: str) -> int:\n    \"\"\"\n    Counts the number of items that match the given search rule.\n\n    >>> count_matches([[\"phone\",\"blue\",\"pixel\"],[\"computer\",\"silver\",\"lenovo\"],[\"phone\",\"gold\",\"iphone\"]], \"color\", \"silver\")\n    1\n    >>> count_matches([[\"phone\",\"blue\",\"pixel\"],[\"computer\",\"silver\",\"phone\"],[\"phone\",\"gold\",\"iphone\"]], \"type\", \"phone\")\n    2\n    >>> count_matches([[\"phone\",\"blue\",\"pixel\"],[\"computer\",\"silver\",\"lenovo\"],[\"phone\",\"gold\",\"iphone\"]], \"name\", \"iphone\")\n    1\n    >>> count_matches([[\"phone\",\"blue\",\"pixel\"],[\"computer\",\"silver\",\"lenovo\"],[\"phone\",\"gold\",\"iphone\"]], \"color\", \"blue\")\n    1\n    >>> count_matches([[\"phone\",\"blue\",\"pixel\"],[\"computer\",\"silver\",\"lenovo\"],[\"phone\",\"gold\",\"iphone\"]], \"name\", \"lenovo\")\n    1\n    \"\"\"\n",
+  "incomplete_prompt": "def count_matches(items: list[list[str]], rule_key: str, rule_value: str) -> int:\n    \"\"\"\n    Counts the number of items that match the given search rule.\n    \"\"\"\n",
+  "removed_requirement": "Each item is a list [type, color, name]; rule_key is 'type', 'color' or 'name' and selects that position; an item matches if the selected field equals rule_value.",
+  "other_edits": [
+    "Removed all five doctest examples: they are the only place that shows the item layout and the valid rule keys."
+  ],
+  "possible_interpretations": [
+    "Item layout [type, color, name].",
+    "Any other order of the three fields."
+  ],
+  "clarification_answer_if_asked_about_item_layout": "Each item is a list [type, color, name]. rule_key is one of 'type', 'color' or 'name' and selects that position. An item matches when the selected field equals rule_value.",
+  "review_note": "A model using the layout [name, type, color] fails the original tests (checked by running it). Confidence: medium. This is a well-known public problem, so Qwen may recall the layout from memory without asking; the prompt is very short without the examples."
+}

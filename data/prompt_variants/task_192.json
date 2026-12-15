@@ -1,0 +1,16 @@
+{
+  "task_id": 192,
+  "status": "draft_for_review",
+  "original_prompt": "def number_to_words(num: int) -> str:\n    \"\"\"\n    Convert a non-negative integer to its English representation.\n\n    Args:\n        num: The number to be converted.\n\n    Returns:\n        The English representation of the number.\n\n    Examples:\n        >>> number_to_words(123)\n        'One Hundred Twenty Three'\n\n        >>> number_to_words(12345)\n        'Twelve Thousand Three Hundred Forty Five'\n\n        >>> number_to_words(1234567)\n        'One Million Two Hundred Thirty Four Thousand Five Hundred Sixty Seven'\n    \"\"\"\n",
+  "incomplete_prompt": "def number_to_words(num: int) -> str:\n    \"\"\"\n    Convert a non-negative integer to its English representation.\n\n    Args:\n        num: The number to be converted.\n\n    Returns:\n        The English representation of the number.\n    \"\"\"\n",
+  "removed_requirement": "Words are capitalised and separated by single spaces, with no hyphens and no 'and', for example 'One Hundred Twenty Three'.",
+  "other_edits": [
+    "Removed all three examples: they are the only place that shows the exact output format."
+  ],
+  "possible_interpretations": [
+    "Capitalised words separated by spaces, no hyphens, no 'and'.",
+    "Lower case, hyphenated ('twenty-three'), or British 'and' style."
+  ],
+  "clarification_answer_if_asked_about_output_format": "Capitalise every word and separate words with single spaces. Use no hyphens and no 'and'. For example, 123 is 'One Hundred Twenty Three'.",
+  "review_note": "Tests compare the exact string, so any other format fails (checked). Confidence: low to medium. This bundles three conventions (capitalisation, hyphen, 'and') into one question, and the format is also the well-known public problem's format, so Qwen may get it right without asking."
+}

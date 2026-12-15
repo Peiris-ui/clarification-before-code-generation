@@ -1,0 +1,122 @@
+{
+  "selected_tasks": 14,
+  "recorded_initial_responses": 14,
+  "counts": {
+    "OUTPUT_LIMIT": 3,
+    "CODE_READY": 11
+  },
+  "results": [
+    {
+      "task_id": 8,
+      "started_utc": "2026-11-29T16:17:36.578546+00:00",
+      "elapsed_seconds": 383.59285545896273,
+      "finish_reason": "length",
+      "generated_tokens": 16384,
+      "status": "OUTPUT_LIMIT"
+    },
+    {
+      "task_id": 23,
+      "started_utc": "2026-11-29T16:24:00.463190+00:00",
+      "elapsed_seconds": 111.20611666695913,
+      "finish_reason": "stop",
+      "generated_tokens": 3959,
+      "status": "CODE_READY"
+    },
+    {
+      "task_id": 29,
+      "started_utc": "2026-11-29T16:29:45.271572+00:00",
+      "elapsed_seconds": 164.85021108394722,
+      "finish_reason": "stop",
+      "generated_tokens": 5701,
+      "status": "CODE_READY"
+    },
+    {
+      "task_id": 56,
+      "started_utc": "2026-11-29T16:32:30.422307+00:00",
+      "elapsed_seconds": 90.13183741696412,
+      "finish_reason": "stop",
+      "generated_tokens": 3375,
+      "status": "CODE_READY"
+    },
+    {
+      "task_id": 58,
+      "started_utc": "2026-11-29T16:34:00.822048+00:00",
+      "elapsed_seconds": 149.60478941601468,
+      "finish_reason": "stop",
+      "generated_tokens": 5444,
+      "status": "CODE_READY"
+    },
+    {
+      "task_id": 87,
+      "started_utc": "2026-11-29T16:36:30.686530+00:00",
+      "elapsed_seconds": 116.10393587499857,
+      "finish_reason": "stop",
+      "generated_tokens": 4092,
+      "status": "CODE_READY"
+    },
+    {
+      "task_id": 108,
+      "started_utc": "2026-11-29T16:38:27.071579+00:00",
+      "elapsed_seconds": 151.25645858299686,
+      "finish_reason": "stop",
+      "generated_tokens": 5722,
+      "status": "CODE_READY"
+    },
+    {
+      "task_id": 140,
+      "started_utc": "2026-11-29T16:40:58.609249+00:00",
+      "elapsed_seconds": 379.4146306660259,
+      "finish_reason": "length",
+      "generated_tokens": 16384,
+      "status": "OUTPUT_LIMIT"
+    },
+    {
+      "task_id": 151,
+      "started_utc": "2026-11-29T16:47:18.292808+00:00",
+      "elapsed_seconds": 219.22543279197998,
+      "finish_reason": "stop",
+      "generated_tokens": 7949,
+      "status": "CODE_READY"
+    },
+    {
+      "task_id": 152,
+      "started_utc": "2026-11-29T16:50:57.785680+00:00",
+      "elapsed_seconds": 381.6335450409679,
+      "finish_reason": "length",
+      "generated_tokens": 16384,
+      "status": "OUTPUT_LIMIT"
+    },
+    {
+      "task_id": 207,
+      "started_utc": "2026-11-29T16:57:19.736263+00:00",
+      "elapsed_seconds": 256.29936670803,
+      "finish_reason": "stop",
+      "generated_tokens": 8694,
+      "status": "CODE_READY"
+    },
+    {
+      "task_id": 208,
+      "started_utc": "2026-11-29T17:01:36.322192+00:00",
+      "elapsed_seconds": 171.63119858299615,
+      "finish_reason": "stop",
+      "generated_tokens": 5772,
+      "status": "CODE_READY"
+    },
+    {
+      "task_id": 223,
+      "started_utc": "2026-11-29T17:04:28.250329+00:00",
+      "elapsed_seconds": 135.13372766698012,
+      "finish_reason": "stop",
+      "generated_tokens": 4543,
+      "status": "CODE_READY"
+    },
+    {
+      "task_id": 224,
+      "started_utc": "2026-11-29T17:06:43.673309+00:00",
+      "elapsed_seconds": 96.78777145897038,
+      "finish_reason": "stop",
+      "generated_tokens": 3538,
+      "status": "CODE_READY"
+    }
+  ]
+}

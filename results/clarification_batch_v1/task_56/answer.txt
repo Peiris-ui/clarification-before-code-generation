@@ -1,0 +1,4 @@
+{
+  "type": "code",
+  "content": "from typing import List\n\ndef dominant_index(nums: List[int]) -> int:\n    \"\"\"Function to find the index of the dominant element in the list.\n    The dominant element is the largest element that is at least twice as large as every other number in the list.\n\n    Args:\n        nums: List of integers.\n\n    Returns:\n        The index of the dominant element if it exists, otherwise -1.\n    \"\"\"\n    \n    if len(nums) < 2:\n        return -1\n    \n    max_val = -float('inf')\n    second_max_val = -float('inf')\n    max_idx = -1\n    \n    for i, num in enumerate(nums):\n        if num > max_val:\n            second_max_val = max_val\n            max_val = num\n            max_idx = i\n        elif num > second_max_val:\n            second_max_val = num\n    \n    if max_val >= 2 * second_max_val:\n        return max_idx\n    else:\n        return -1"
+}

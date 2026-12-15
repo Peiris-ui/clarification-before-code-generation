@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "from typing import List\n\ndef diagonal_sum(matrix: List[List[int]]) -> int:\n    \"\"\"\n    Returns the sum of elements on the main diagonal and the secondary diagonal of a square matrix,\n    counting the intersecting elements only once.\n    Assumes the input is a square matrix.\n    >>> diagonal_sum([[1,2,3], [4,5,6], [7,8,9]])\n    25\n    >>> diagonal_sum([[1,1], [1,1]])\n    4\n    >>> diagonal_sum([[5]])\n    5\n    >>> diagonal_sum([[1,2], [3,4]])\n    10\n    >>> diagonal_sum([[2,0,0], [0,1,0], [0,0,3]])\n    6\n    \"\"\"\n"
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 32768,
+    "num_predict": 16384
+  },
+  "think": true
+}

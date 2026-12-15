@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. If an important requirement is unclear and clarification is needed to produce the intended solution, ask one concise clarification question. Otherwise, provide the complete Python function and required imports. You may ask at most one clarification question. Return exactly one JSON object with two fields: \"type\", which must be \"question\" or \"code\", and \"content\", containing your question or Python code as a string. Do not include Markdown fences or text outside the JSON object."
+    },
+    {
+      "role": "user",
+      "content": "from typing import List\n\ndef generate_snail_matrix(n: int) -> List[List[int]]:\n    \"\"\"\n    This function generates a snail matrix of size n x n.\n    A snail matrix is a square matrix filled with numbers from 1 to n^2 in a spiral pattern,\n    starting from the top-left corner and spiraling inwards.\n\n    Args:\n        n (int): The size of the matrix.\n\n    Returns:\n        A 2D list representing the snail matrix.\n    \"\"\"\n"
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 32768,
+    "num_predict": 16384
+  },
+  "think": true
+}

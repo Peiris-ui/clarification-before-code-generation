@@ -1,0 +1,6 @@
+{
+  "task_id": 224,
+  "original_mceval_id": "Visual Basic/10",
+  "prompt": "from typing import List\n\ndef find_words_same_row(words: List[str]) -> List[str]:\n    \"\"\"\n    This function returns words that can be typed using letters from the same row of an American keyboard.\n    The keyboard has three rows of characters:\n    1st row: \"qwertyuiop\"\n    2nd row: \"asdfghjkl\"\n    3rd row: \"zxcvbnm\"\n\n    Examples:\n    >>> find_words_same_row([\"Hello\", \"Alaska\", \"Dad\", \"Peace\"])\n    ['Alaska', 'Dad']\n    >>> find_words_same_row([\"omk\"])\n    []\n    >>> find_words_same_row([\"adsdf\", \"sfd\"])\n    ['adsdf', 'sfd']\n    \"\"\"",
+  "tests": "def check(candidate):\n    assert candidate([\"Hello\", \"Alaska\", \"Dad\", \"Peace\"]) == [\"Alaska\", \"Dad\"]\n    assert candidate([\"omk\"]) == []\n    assert candidate([\"adsdf\", \"sfd\"]) == [\"adsdf\", \"sfd\"]\n    print(\"Pass\")\n\ndef test_check():\n    check(find_words_same_row)\n\ntest_check()\n"
+}

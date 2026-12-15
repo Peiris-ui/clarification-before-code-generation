@@ -1,0 +1,7 @@
+{
+  "task_id": 115,
+  "status": "on_hold_for_review",
+  "issue": "The return description says the second value is maxn-minn. For programming, maximum letter frequency is 2 and minimum frequency among present letters is 1, so the difference is 1. Both the prompt example and test instead expect ('No Answer', 0).",
+  "possible_explanation": "The intended rule may be to return 0 whenever the word is not lucky, but the written return description does not state that exception.",
+  "action": "Preserve original prompts, tests, and baseline results. Resolve or discuss the inconsistency before using this task for an incomplete-prompt comparison."
+}

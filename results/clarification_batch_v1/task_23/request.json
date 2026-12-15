@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. If an important requirement is unclear and clarification is needed to produce the intended solution, ask one concise clarification question. Otherwise, provide the complete Python function and required imports. You may ask at most one clarification question. Return exactly one JSON object with two fields: \"type\", which must be \"question\" or \"code\", and \"content\", containing your question or Python code as a string. Do not include Markdown fences or text outside the JSON object."
+    },
+    {
+      "role": "user",
+      "content": "from typing import List\n\ndef min_path_sum(grid: List[List[int]]) -> int:\n    \"\"\"\n    Given a grid of non-negative integers grid, find the minimum sum\n    of a path from the top-left corner to the bottom-right corner.\n\n    Args:\n        grid: A 2D list of non-negative integers.\n\n    Returns:\n        The minimum sum of a path from the top-left corner\n        to the bottom-right corner.\n    \"\"\"\n"
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 32768,
+    "num_predict": 16384
+  },
+  "think": true
+}

@@ -1,0 +1,53 @@
+{
+  "evaluated_tasks": 5,
+  "counts": {
+    "NO_ANSWER": 2,
+    "PASS": 1,
+    "ASSERTION_FAILURE": 2
+  },
+  "results": [
+    {
+      "status": "NO_ANSWER",
+      "task_id": 56,
+      "finish_reason": "length"
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "stdout": "\nRESULT_c9c9cf748d5a430da2e605334904e8e7:{\"status\": \"PASS\", \"phase\": \"benchmark_tests\", \"detail\": \"\"}\n",
+      "stderr": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.34,
+      "task_id": 57,
+      "finish_reason": "stop"
+    },
+    {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 16, in <module>\n  File \"benchmark_tests.py\", line 14, in test_check\n  File \"benchmark_tests.py\", line 11, in check\nAssertionError: Test case 2 failed: expected 4x-1, got +4x-1\n",
+      "stdout": "\nRESULT_374544da6f1e437d8e3c61f154df0123:{\"status\": \"ASSERTION_FAILURE\", \"phase\": \"benchmark_tests\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in <module>\\n  File \\\"benchmark_tests.py\\\", line 16, in <module>\\n  File \\\"benchmark_tests.py\\\", line 14, in test_check\\n  File \\\"benchmark_tests.py\\\", line 11, in check\\nAssertionError: Test case 2 failed: expected 4x-1, got +4x-1\\n\"}\n",
+      "stderr": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.34,
+      "task_id": 151,
+      "finish_reason": "stop"
+    },
+    {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 36, in <module>\n  File \"benchmark_tests.py\", line 22, in test_check_scenario\nAssertionError: Test case 2 failed\n",
+      "stdout": "\nRESULT_32114ab7383b4862a04cfce6698f1967:{\"status\": \"ASSERTION_FAILURE\", \"phase\": \"benchmark_tests\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in <module>\\n  File \\\"benchmark_tests.py\\\", line 36, in <module>\\n  File \\\"benchmark_tests.py\\\", line 22, in test_check_scenario\\nAssertionError: Test case 2 failed\\n\"}\n",
+      "stderr": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.3,
+      "task_id": 155,
+      "finish_reason": "stop"
+    },
+    {
+      "status": "NO_ANSWER",
+      "task_id": 211,
+      "finish_reason": "length"
+    }
+  ]
+}

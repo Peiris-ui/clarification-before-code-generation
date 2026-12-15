@@ -1,0 +1,16 @@
+{
+  "task_id": 5,
+  "original_mceval_id": "C#/36",
+  "dataset": "Devy1/mceval-hard",
+  "split": "python",
+  "purpose": "Pilot only; excluded from main experiment results",
+  "status": "prepared",
+  "original_prompt": "def is_password_secure(password: str) -> str:\n    \"\"\"Determines if a given password is secure based on specific criteria.\n    A secure password must:\n    1. Be at least 8 characters long and no more than 16 characters.\n    2. Include characters from at least three of the following categories:\n       - Uppercase letters (A-Z)\n       - Lowercase letters (a-z)\n       - Numbers (0-9)\n       - Special symbols (~, !, @, #, $, %, ^)\n\n    Examples:\n    >>> is_password_secure(\"Password123!\")\n    \"YES\"\n    >>> is_password_secure(\"short\")\n    \"NO\"\n    >>> is_password_secure(\"LongPasswordWithoutNumbersOrSymbols\")\n    \"NO\"\n    \"\"\"",
+  "incomplete_prompt": "def is_password_secure(password: str) -> str:\n    \"\"\"Determines if a given password is secure based on specific criteria.\n    A secure password must:\n    1. Be at least 8 characters long and no more than 16 characters.\n    2. Include characters from at least three of the following categories:\n       - Uppercase letters (A-Z)\n       - Lowercase letters (a-z)\n       - Numbers (0-9)\n       - Special symbols (~, !, @, #, $, %, ^)\n    \"\"\"\n",
+  "tests": "def check(candidate):\n    assert candidate(\"Password123!\") == \"YES\"\n    assert candidate(\"short\") == \"NO\"\n    assert candidate(\"LongPasswordWithoutNumbersOrSymbols\") == \"NO\"\n    assert candidate(\"Good@Pass1\") == \"YES\"\n    assert candidate(\"1234567890\") == \"NO\"\n\ndef test_check():\n    check(is_password_secure)\n\ntest_check()\n",
+  "removed_requirement": "Return YES for a secure password and NO for an insecure password.",
+  "requirement_source": "The original prompt examples.",
+  "other_edits": "Removed the examples. Preserved all password criteria and the string return type.",
+  "private_reference_answer": "Return the exact string \"YES\" for a secure password and \"NO\" for an insecure password.",
+  "review_note": "The benchmark tests check the exact strings for both outcomes."
+}

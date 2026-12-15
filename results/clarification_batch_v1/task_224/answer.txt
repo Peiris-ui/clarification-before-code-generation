@@ -1,0 +1,4 @@
+{
+  "type": "code",
+  "content": "from typing import List\n\ndef find_words_same_row(words: List[str]) -> List[str]:\n    row1 = set(\"qwertyuiop\")\n    row2 = set(\"asdfghjkl\")\n    row3 = set(\"zxcvbnm\")\n    \n    result = []\n    for word in words:\n        if not word:\n            continue\n        \n        lower_word = word.lower()\n        first_char = lower_word[0]\n        \n        if first_char in row1:\n            target_row = row1\n        elif first_char in row2:\n            target_row = row2\n        elif first_char in row3:\n            target_row = row3\n        else:\n            continue\n        \n        is_same_row = True\n        for char in lower_word:\n            if char not in target_row:\n                is_same_row = False\n                break\n        \n        if is_same_row:\n            result.append(word)\n    \n    return result"
+}

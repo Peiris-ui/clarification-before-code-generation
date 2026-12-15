@@ -1,0 +1,6 @@
+{
+  "task_id": 0,
+  "original_mceval_id": "C#/18",
+  "prompt": "from typing import List, Tuple\n\ndef find_amicable_numbers(limit: int) -> List[Tuple[int, int]]:\n    \"\"\"\n    find_amicable_numbers - Finds all amicable number pairs within a specified limit.\n    Amicable numbers are two different numbers so related that the sum of the proper divisors of each is equal to the other number.\n\n    Example usage:\n    >>> find_amicable_numbers(300)\n    [(220, 284)]\n    \"\"\"",
+  "tests": "def check(candidate):\n    assert candidate(300) == [(220, 284)]\n    assert candidate(2000) == [(220, 284), (1184, 1210)]\n    assert len(candidate(500)) == 1\n    assert len(candidate(100)) == 0\n    assert candidate(3000) == [(220, 284), (1184, 1210), (2620, 2924)]\n\ndef test_check():\n    check(find_amicable_numbers)\n\ntest_check()\n"
+}

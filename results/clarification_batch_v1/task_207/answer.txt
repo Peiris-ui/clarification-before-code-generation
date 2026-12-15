@@ -1,0 +1,4 @@
+{
+"type": "code",
+"content": "def arrange_cards_for_max_number(cards: str) -> int:\n    n5 = cards.count('5')\n    n0 = cards.count('0')\n    \n    if n0 == 0:\n        return -1\n    \n    k = (n5 // 9) * 9\n    result_str = '5' * k + '0' * n0\n    \n    return int(result_str)"
+}

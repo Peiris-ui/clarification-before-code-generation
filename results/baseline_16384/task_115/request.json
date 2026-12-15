@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "from typing import Tuple\n\ndef is_lucky_word(word: str) -> Tuple[str, int]:\n    \"\"\"\n    Determine if a word is a Lucky Word and calculate maxn - minn.\n\n    A word is considered a Lucky Word if the difference between the maximum and minimum\n    frequencies of letters in the word is a prime number.\n\n    Args:\n        word (str): The input word containing only lowercase letters.\n\n    Returns:\n        Tuple[str, int]: A tuple containing two elements:\n            - If the word is a Lucky Word, the first element is \"Lucky Word\", otherwise \"No Answer\".\n            - The second element is the value of maxn - minn, where maxn is the maximum frequency of\n              a letter in the word, and minn is the minimum frequency of a letter in the word.\n\n    Examples:\n        >>> is_lucky_word(\"error\")\n        ('Lucky Word', 2)\n\n        >>> is_lucky_word(\"olympic\")\n        ('No Answer', 0)\n\n        >>> is_lucky_word(\"programming\")\n        ('No Answer', 0)\n    \"\"\"\n"
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 32768,
+    "num_predict": 16384
+  },
+  "think": true
+}

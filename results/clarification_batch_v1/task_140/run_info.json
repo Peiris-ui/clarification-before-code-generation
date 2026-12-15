@@ -1,0 +1,8 @@
+{
+  "task_id": 140,
+  "started_utc": "2026-11-29T16:40:58.609249+00:00",
+  "elapsed_seconds": 379.4146306660259,
+  "finish_reason": "length",
+  "generated_tokens": 16384,
+  "status": "OUTPUT_LIMIT"
+}

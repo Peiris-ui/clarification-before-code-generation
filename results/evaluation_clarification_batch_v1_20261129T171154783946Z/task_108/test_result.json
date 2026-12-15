@@ -1,0 +1,13 @@
+{
+  "status": "ASSERTION_FAILURE",
+  "phase": "benchmark_tests",
+  "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 10, in <module>\n  File \"benchmark_tests.py\", line 8, in test_check\n  File \"benchmark_tests.py\", line 3, in check\nAssertionError\n",
+  "stdout": "\nRESULT_b2c2804fa32c4f4ea71a695a010de933:{\"status\": \"ASSERTION_FAILURE\", \"phase\": \"benchmark_tests\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in <module>\\n  File \\\"benchmark_tests.py\\\", line 10, in <module>\\n  File \\\"benchmark_tests.py\\\", line 8, in test_check\\n  File \\\"benchmark_tests.py\\\", line 3, in check\\nAssertionError\\n\"}\n",
+  "stderr": "",
+  "returncode": 0,
+  "elapsed_seconds": 0.27,
+  "task_id": 108,
+  "generation_status": "CODE_READY",
+  "finish_reason": "stop",
+  "source_folder": "/Users/shonalipeiris/neural-code-project/results/clarification_batch_v1/task_108"
+}

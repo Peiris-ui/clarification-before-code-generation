@@ -1,0 +1,104 @@
+{
+  "evaluated_tasks": 9,
+  "counts": {
+    "PASS": 8,
+    "NO_ANSWER": 1
+  },
+  "results": [
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.38,
+      "task_id": 6,
+      "finish_reason": "stop",
+      "generated_tokens": 1761,
+      "elapsed_seconds_generation": 48.57
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.22,
+      "task_id": 22,
+      "finish_reason": "stop",
+      "generated_tokens": 1217,
+      "elapsed_seconds_generation": 28.5
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 26,
+      "finish_reason": "stop",
+      "generated_tokens": 867,
+      "elapsed_seconds_generation": 20.55
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.21,
+      "task_id": 61,
+      "finish_reason": "stop",
+      "generated_tokens": 729,
+      "elapsed_seconds_generation": 16.32
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.29,
+      "task_id": 67,
+      "finish_reason": "stop",
+      "generated_tokens": 12512,
+      "elapsed_seconds_generation": 336.6
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 200,
+      "finish_reason": "stop",
+      "generated_tokens": 1217,
+      "elapsed_seconds_generation": 31.94
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 203,
+      "finish_reason": "stop",
+      "generated_tokens": 2508,
+      "elapsed_seconds_generation": 64.17
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 220,
+      "finish_reason": "stop",
+      "generated_tokens": 7544,
+      "elapsed_seconds_generation": 202.96
+    },
+    {
+      "status": "NO_ANSWER",
+      "task_id": 221,
+      "finish_reason": "length",
+      "generated_tokens": 16384,
+      "elapsed_seconds_generation": 401.3
+    }
+  ]
+}

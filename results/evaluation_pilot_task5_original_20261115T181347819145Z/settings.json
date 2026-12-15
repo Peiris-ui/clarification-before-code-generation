@@ -1,0 +1,9 @@
+{
+  "image_id": "sha256:fd95fa221297a88e1cf49c55ec1828edd7c5a428187e67b5d1805692d11588db",
+  "execution_timeout_seconds": 10,
+  "memory_limit": "512m",
+  "cpu_limit": 1,
+  "task_ids": [
+    5
+  ]
+}

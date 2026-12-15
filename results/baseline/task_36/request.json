@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "from typing import List\n\ndef calculate_table_tennis_scores(record: str) -> List[List[str]]:\n    \"\"\"This function takes a string of table tennis match records (composed of 'W', 'L', and 'E') \n    and calculates the scores under 11-point and 21-point systems.\n    'W' indicates a point won by the player, 'L' indicates a point won by the opponent, and 'E' marks the end of the record.\n    The function returns two lists: the first list contains the scores under the 11-point system, \n    and the second list contains the scores under the 21-point system.\n    \n    Example:\n    >>> calculate_table_tennis_scores(\"WWLLWE\")\n    ([\"2:2\"], [\"2:2\"])\n    >>> calculate_table_tennis_scores(\"WWWWWWWWWWWWLWE\")\n    ([\"11:0\", \"1:1\"], [\"12:1\"])\n    \"\"\""
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 4096
+  },
+  "think": true
+}

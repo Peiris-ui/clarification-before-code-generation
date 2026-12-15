@@ -1,0 +1,13 @@
+{
+  "status": "ASSERTION_FAILURE",
+  "phase": "benchmark_tests",
+  "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 16, in <module>\n  File \"benchmark_tests.py\", line 14, in test_check\n  File \"benchmark_tests.py\", line 11, in check\nAssertionError: Input: [[1, 2, 3], [4, 5, 6], [7, 8, 9]], Expected: 25, Got: 30\n",
+  "stdout": "\nRESULT_751a0694e61d4691ba879c44d7a96674:{\"status\": \"ASSERTION_FAILURE\", \"phase\": \"benchmark_tests\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in <module>\\n  File \\\"benchmark_tests.py\\\", line 16, in <module>\\n  File \\\"benchmark_tests.py\\\", line 14, in test_check\\n  File \\\"benchmark_tests.py\\\", line 11, in check\\nAssertionError: Input: [[1, 2, 3], [4, 5, 6], [7, 8, 9]], Expected: 25, Got: 30\\n\"}\n",
+  "stderr": "",
+  "returncode": 0,
+  "elapsed_seconds": 0.25,
+  "task_id": 87,
+  "generation_status": "CODE_READY",
+  "finish_reason": "stop",
+  "source_folder": "/Users/shonalipeiris/neural-code-project/results/clarification_batch_v1/task_87"
+}

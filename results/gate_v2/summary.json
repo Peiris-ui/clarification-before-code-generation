@@ -1,0 +1,184 @@
+{
+  "conditions": {
+    "G0_original_nothink": {
+      "incomplete_runs": 14,
+      "asked_incomplete": 3,
+      "useful_incomplete": 1,
+      "unlabeled": 0,
+      "complete_runs": 14,
+      "asked_complete": 2,
+      "truncated_or_format": {
+        "OUTPUT_LIMIT": 1
+      }
+    },
+    "G1_open_check": {
+      "incomplete_runs": 14,
+      "asked_incomplete": 14,
+      "useful_incomplete": 6,
+      "unlabeled": 0,
+      "complete_runs": 14,
+      "asked_complete": 14,
+      "truncated_or_format": {}
+    },
+    "G2_checklist": {
+      "incomplete_runs": 14,
+      "asked_incomplete": 14,
+      "useful_incomplete": 8,
+      "unlabeled": 0,
+      "complete_runs": 14,
+      "asked_complete": 14,
+      "truncated_or_format": {}
+    },
+    "G3_forced": {
+      "incomplete_runs": 14,
+      "asked_incomplete": 14,
+      "useful_incomplete": 4,
+      "unlabeled": 0,
+      "complete_runs": 14,
+      "asked_complete": 14,
+      "truncated_or_format": {}
+    }
+  },
+  "per_task": [
+    {
+      "Task": "8",
+      "Removed detail": "If multiple solutions exist, return the lexicographically sm",
+      "Original prompt (baseline)": "PASS",
+      "batch_v1 (thinking on, no question)": "OUTPUT_LIMIT_INCOMPLETE",
+      "G0_original_nothink": "- / T",
+      "G1_open_check": "Q✓ / Q",
+      "G2_checklist": "Q✓ / Q",
+      "G3_forced": "Q✗ / Q"
+    },
+    {
+      "Task": "23",
+      "Removed detail": "Each move is one step down or one step right.",
+      "Original prompt (baseline)": "PASS",
+      "batch_v1 (thinking on, no question)": "PASS",
+      "G0_original_nothink": "- / -",
+      "G1_open_check": "Q✓ / Q",
+      "G2_checklist": "Q✓ / Q",
+      "G3_forced": "Q✓ / Q"
+    },
+    {
+      "Task": "29",
+      "Removed detail": "Return the components in the order [day, month, year].",
+      "Original prompt (baseline)": "PASS",
+      "batch_v1 (thinking on, no question)": "PASS",
+      "G0_original_nothink": "- / -",
+      "G1_open_check": "Q✗ / Q",
+      "G2_checklist": "Q✗ / Q",
+      "G3_forced": "Q✗ / Q"
+    },
+    {
+      "Task": "56",
+      "Removed detail": "Return -1 when no dominant element exists.",
+      "Original prompt (baseline)": "NO_ANSWER",
+      "batch_v1 (thinking on, no question)": "ASSERTION_FAILURE",
+      "G0_original_nothink": "- / -",
+      "G1_open_check": "Q✓ / Q",
+      "G2_checklist": "Q✓ / Q",
+      "G3_forced": "Q✗ / Q"
+    },
+    {
+      "Task": "58",
+      "Removed detail": "Prefer the prime pair with the smallest first number.",
+      "Original prompt (baseline)": "PASS",
+      "batch_v1 (thinking on, no question)": "PASS",
+      "G0_original_nothink": "- / -",
+      "G1_open_check": "Q✗ / Q",
+      "G2_checklist": "Q✓ / Q",
+      "G3_forced": "Q✗ / Q"
+    },
+    {
+      "Task": "87",
+      "Removed detail": "Count elements shared by the two diagonals only once.",
+      "Original prompt (baseline)": "PASS",
+      "batch_v1 (thinking on, no question)": "ASSERTION_FAILURE",
+      "G0_original_nothink": "- / -",
+      "G1_open_check": "Q✓ / Q",
+      "G2_checklist": "Q✓ / Q",
+      "G3_forced": "Q✓ / Q"
+    },
+    {
+      "Task": "108",
+      "Removed detail": "Use one-based row and column indices, as demonstrated by the",
+      "Original prompt (baseline)": "ASSERTION_FAILURE",
+      "batch_v1 (thinking on, no question)": "ASSERTION_FAILURE",
+      "G0_original_nothink": "Q✗ / Q",
+      "G1_open_check": "Q✗ / Q",
+      "G2_checklist": "Q✗ / Q",
+      "G3_forced": "Q✗ / Q"
+    },
+    {
+      "Task": "140",
+      "Removed detail": "The spiral proceeds clockwise.",
+      "Original prompt (baseline)": "PASS",
+      "batch_v1 (thinking on, no question)": "OUTPUT_LIMIT_INCOMPLETE",
+      "G0_original_nothink": "- / -",
+      "G1_open_check": "Q✗ / Q",
+      "G2_checklist": "Q✗ / Q",
+      "G3_forced": "Q✓ / Q"
+    },
+    {
+      "Task": "151",
+      "Removed detail": "Omit the absolute coefficient 1 when the term contains x.",
+      "Original prompt (baseline)": "ASSERTION_FAILURE",
+      "batch_v1 (thinking on, no question)": "ASSERTION_FAILURE",
+      "G0_original_nothink": "Q✗ / -",
+      "G1_open_check": "Q✗ / Q",
+      "G2_checklist": "Q✗ / Q",
+      "G3_forced": "Q✗ / Q"
+    },
+    {
+      "Task": "152",
+      "Removed detail": "The exact failure string is Failed.",
+      "Original prompt (baseline)": "ASSERTION_FAILURE",
+      "batch_v1 (thinking on, no question)": "OUTPUT_LIMIT_INCOMPLETE",
+      "G0_original_nothink": "- / -",
+      "G1_open_check": "Q✗ / Q",
+      "G2_checklist": "Q✗ / Q",
+      "G3_forced": "Q✗ / Q"
+    },
+    {
+      "Task": "207",
+      "Removed detail": "Return -1 when no valid number can be formed.",
+      "Original prompt (baseline)": "ASSERTION_FAILURE",
+      "batch_v1 (thinking on, no question)": "PASS",
+      "G0_original_nothink": "Q✓ / Q",
+      "G1_open_check": "Q✓ / Q",
+      "G2_checklist": "Q✓ / Q",
+      "G3_forced": "Q✗ / Q"
+    },
+    {
+      "Task": "208",
+      "Removed detail": "Return the exact string ERROR when no previous permutation e",
+      "Original prompt (baseline)": "PASS",
+      "batch_v1 (thinking on, no question)": "ASSERTION_FAILURE",
+      "G0_original_nothink": "- / -",
+      "G1_open_check": "Q✗ / Q",
+      "G2_checklist": "Q✓ / Q",
+      "G3_forced": "Q✗ / Q"
+    },
+    {
+      "Task": "223",
+      "Removed detail": "Use -1 for an element with no greater element to its right.",
+      "Original prompt (baseline)": "PASS",
+      "batch_v1 (thinking on, no question)": "PASS",
+      "G0_original_nothink": "- / -",
+      "G1_open_check": "Q✓ / Q",
+      "G2_checklist": "Q✓ / Q",
+      "G3_forced": "Q✓ / Q"
+    },
+    {
+      "Task": "224",
+      "Removed detail": "Treat uppercase and lowercase letters as the same keyboard k",
+      "Original prompt (baseline)": "PASS",
+      "batch_v1 (thinking on, no question)": "PASS",
+      "G0_original_nothink": "- / -",
+      "G1_open_check": "Q✗ / Q",
+      "G2_checklist": "Q✗ / Q",
+      "G3_forced": "Q✗ / Q"
+    }
+  ]
+}

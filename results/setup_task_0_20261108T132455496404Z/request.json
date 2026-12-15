@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "from typing import List, Tuple\n\ndef find_amicable_numbers(limit: int) -> List[Tuple[int, int]]:\n    \"\"\"\n    find_amicable_numbers - Finds all amicable number pairs within a specified limit.\n    Amicable numbers are two different numbers so related that the sum of the proper divisors of each is equal to the other number.\n\n    Example usage:\n    >>> find_amicable_numbers(300)\n    [(220, 284)]\n    \"\"\""
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 4096
+  },
+  "think": true
+}

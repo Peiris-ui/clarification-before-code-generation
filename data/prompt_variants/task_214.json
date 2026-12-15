@@ -1,0 +1,17 @@
+{
+  "task_id": 214,
+  "status": "draft_for_review",
+  "original_prompt": "from typing import List, Tuple\n\ndef minimum_taste_difference(ingredients: List[Tuple[int, int]]) -> int:\n    \"\"\"\n    Calculates the minimum absolute difference between the total sourness and total bitterness of a combination of ingredients. The total sourness is the product of the sourness of each ingredient used, and the total bitterness is the sum of the bitterness of each ingredient used. At least one ingredient must be used.\n\n    Parameters:\n    ingredients: A list of tuples, where each tuple contains the sourness and bitterness of an ingredient.\n\n    Returns:\n    The minimum absolute difference between total sourness and total bitterness.\n\n    Example:\n    >>> minimum_taste_difference([(3, 10)])\n    7\n\n    >>> minimum_taste_difference([(3, 8), (5, 8)])\n    1\n    \"\"\"\n",
+  "incomplete_prompt": "from typing import List, Tuple\n\ndef minimum_taste_difference(ingredients: List[Tuple[int, int]]) -> int:\n    \"\"\"\n    Calculates the minimum absolute difference between the total sourness and total bitterness of a combination of ingredients. The total sourness is the product of the sourness of each ingredient used, and the total bitterness is the sum of the bitterness of each ingredient used.\n\n    Parameters:\n    ingredients: A list of tuples, where each tuple contains the sourness and bitterness of an ingredient.\n\n    Returns:\n    The minimum absolute difference between total sourness and total bitterness.\n\n    Example:\n    >>> minimum_taste_difference([(3, 8), (5, 8)])\n    1\n    \"\"\"\n",
+  "removed_requirement": "At least one ingredient must be used.",
+  "other_edits": [
+    "Removed the first example, [(3, 10)] -> 7, because it only works if the combination is non-empty (an empty combination would give 1).",
+    "Kept the second example: it gives 1 with or without an empty combination, so it does not reveal the rule."
+  ],
+  "possible_interpretations": [
+    "The combination must contain at least one ingredient.",
+    "An empty combination is allowed (total sourness 1, total bitterness 0)."
+  ],
+  "clarification_answer_if_asked_about_empty_combination": "At least one ingredient must be used, so the combination cannot be empty.",
+  "review_note": "Two original tests ([(3, 10)] and [(2, 4), (3, 6)]) fail if an empty combination is allowed (checked by running both readings). Confidence: high. A model may also infer 'non-empty' from the cooking context without asking."
+}

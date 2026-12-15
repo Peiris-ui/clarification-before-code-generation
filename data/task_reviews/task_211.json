@@ -1,0 +1,5 @@
+{
+  "task_id": 211,
+  "status": "pending_review",
+  "review_note": "The provided tests accept either valid endpoint completion of the arithmetic progression, consistent with the examples. No suitable single-requirement omission has been selected."
+}

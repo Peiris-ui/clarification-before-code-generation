@@ -1,0 +1,6 @@
+{
+  "task_id": 140,
+  "original_mceval_id": "Perl/29",
+  "prompt": "from typing import List\n\ndef generate_snail_matrix(n: int) -> List[List[int]]:\n    \"\"\"\n    This function generates a snail matrix of size n x n.\n    A snail matrix is a square matrix filled with numbers from 1 to n^2 in a spiral pattern,\n    starting from the top-left corner and spiraling inwards in a clockwise direction.\n\n    Args:\n        n (int): The size of the matrix.\n\n    Returns:\n        A 2D list representing the snail matrix.\n\n    Example:\n    >>> generate_snail_matrix(3)\n    [[1, 2, 3], [8, 9, 4], [7, 6, 5]]\n    >>> generate_snail_matrix(2)\n    [[1, 2], [4, 3]]\n    \"\"\"\n",
+  "tests": "def check(candidate):\n    assert candidate(3) == [[1, 2, 3], [8, 9, 4], [7, 6, 5]], \"Test failed for n=3!\"\n    assert candidate(2) == [[1, 2], [4, 3]], \"Test failed for n=2!\"\n    assert candidate(5) == [\n        [1, 2, 3, 4, 5],\n        [16, 17, 18, 19, 6],\n        [15, 24, 25, 20, 7],\n        [14, 23, 22, 21, 8],\n        [13, 12, 11, 10, 9]\n    ], \"Test failed for n=5!\"\n\ndef test_check():\n    check(generate_snail_matrix)\n    print(\"All tests passed!\")\n\ntest_check()\n"
+}

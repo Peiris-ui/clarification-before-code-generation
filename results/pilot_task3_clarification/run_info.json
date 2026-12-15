@@ -1,0 +1,8 @@
+{
+  "task_id": 3,
+  "started_utc": "2026-11-15T17:53:59.953135+00:00",
+  "elapsed_seconds": 177.5837515410003,
+  "finish_reason": "stop",
+  "generated_tokens": 6360,
+  "status": "CODE_READY"
+}

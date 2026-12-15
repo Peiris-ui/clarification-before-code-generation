@@ -1,0 +1,7 @@
+{
+  "task_id": 167,
+  "status": "pending_review",
+  "review_note": "Provided tests do not distinguish using each character occurrence once per word from unlimited reuse within a word. Reuse across different words is a separate requirement.",
+  "decision": "No incomplete prompt approved in this review. Retain the task in the original baseline. Final experiment inclusion remains undecided.",
+  "review_basis": "Initial manual review of the supplied prompt and, where available, benchmark tests."
+}

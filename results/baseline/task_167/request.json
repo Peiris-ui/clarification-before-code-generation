@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "from typing import List\n\ndef sum_of_words_you_know(words: List[str], chars: str) -> int:\n    \"\"\"\n    Given a list of words 'words' and a string 'chars', representing a character set,\n    this function calculates the sum of the lengths of the words in 'words' that can be\n    formed using the letters in 'chars'. Each letter in 'chars' can only be used once\n    per word.\n\n    Examples:\n    >>> sum_of_words_you_know([\"cat\", \"bt\", \"hat\", \"tree\"], \"atach\")\n    6\n    >>> sum_of_words_you_know([\"hello\", \"world\", \"leetcode\"], \"welldonehoneyr\")\n    10\n    \"\"\""
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "num_predict": 4096
+  },
+  "think": true
+}

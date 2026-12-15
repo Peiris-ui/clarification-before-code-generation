@@ -1,0 +1,413 @@
+{
+  "dataset": "Devy1/mceval-hard",
+  "split": "python",
+  "dataset_fingerprint": "9d7437c92f71813a",
+  "selection_seed": 42,
+  "how": "random.Random(seed).sample over all row numbers except the setup task, the 50 tasks in data/baseline_tasks.json and the tasks of every earlier extra_pool file",
+  "excluded_task_ids": [
+    0,
+    2,
+    3,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    16,
+    23,
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    33,
+    34,
+    36,
+    37,
+    39,
+    40,
+    41,
+    44,
+    48,
+    51,
+    53,
+    54,
+    56,
+    57,
+    58,
+    60,
+    63,
+    69,
+    71,
+    72,
+    76,
+    77,
+    78,
+    80,
+    83,
+    87,
+    88,
+    89,
+    91,
+    92,
+    95,
+    96,
+    98,
+    99,
+    101,
+    108,
+    109,
+    114,
+    115,
+    116,
+    117,
+    120,
+    121,
+    125,
+    126,
+    130,
+    137,
+    138,
+    140,
+    144,
+    146,
+    149,
+    151,
+    152,
+    155,
+    164,
+    165,
+    167,
+    174,
+    177,
+    179,
+    180,
+    183,
+    184,
+    189,
+    190,
+    192,
+    193,
+    195,
+    198,
+    204,
+    205,
+    207,
+    208,
+    209,
+    210,
+    211,
+    214,
+    215,
+    216,
+    217,
+    222,
+    223,
+    224
+  ],
+  "number_of_tasks": 50,
+  "tasks": [
+    {
+      "task_id": 1,
+      "original_mceval_id": "C#/22",
+      "prompt": "from typing import List\n\ndef determine_winner(rounds: int, pattern_a: List[int], pattern_b: List[int]) -> str:\n    \"\"\"Determines the winner in a game of Rock-Paper-Scissors played for a number of rounds.\n    Players A and B have their own repeating patterns of moves.\n    Rock (represented by 0) beats Scissors (2), Scissors beat Paper (5), and Paper beats Rock.\n    If both players choose the same move, the round is a draw.\n\n    Examples:\n    >>> determine_winner(10, [0, 2, 5], [0, 5, 0, 2])\n    \"A\"\n\n    >>> determine_winner(6, [2, 5, 0], [5, 0, 2])\n    \"A\"\n\n    >>> determine_winner(7, [5, 5, 2], [5, 5, 2])\n    \"draw\"\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate(10, [0, 2, 5], [0, 5, 0, 2]) == \"A\"\n    assert candidate(6, [2, 5, 0], [5, 0, 2]) == \"A\"\n    assert candidate(5, [0, 0, 0], [2, 2, 2]) == \"A\"\n    assert candidate(7, [5, 5, 2], [5, 5, 2]) == \"draw\"\n\ndef test_check():\n    check(determine_winner)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 6,
+      "original_mceval_id": "C#/37",
+      "prompt": "def count_queue_arrangements(total_kids: int, one_dollar_kids: int, two_dollar_kids: int) -> int:\n    \"\"\"Counts the number of ways a group of kids can queue up to buy tickets, ensuring the ticket seller can always give change.\n    - total_kids: Total number of kids.\n    - one_dollar_kids: Number of kids with exactly 1 dollar.\n    - two_dollar_kids: Number of kids with exactly 2 dollars.\n    The ticket seller has no change initially, and the ticket costs 1 dollar.\n    Different permutations of kids with the same amount are considered distinct arrangements.\n    Example:\n    >>> count_queue_arrangements(4, 2, 2)\n    8\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate(4, 2, 2) == 8\n    assert candidate(5, 3, 2) == 60\n    assert candidate(6, 4, 2) == 432\n\ndef test_check():\n    check(count_queue_arrangements)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 10,
+      "original_mceval_id": "C/18",
+      "prompt": "def create_id(word1: str, word2: str) -> str:\n    \"\"\"\n    Creates an ID by combining two words in a specific manner.\n\n    Parameters:\n    - word1 (str): The first word to be used in the ID.\n    - word2 (str): The second word to be used in the ID.\n\n    Returns:\n    str: A divine ID formed by reversing every other character of the second \n         word and combining it with the first word.\n\n    e.g.:\n        >>> create_id('fish', 'cat')\n        'ftiasch'\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate(\"fish\", \"cat\") == \"ftiasch\"\n    assert candidate(\"icpc\", \"acm\") == \"imccpac\"\n    assert candidate(\"oo\", \"w\") == \"owo\"\n    assert candidate(\"hello\", \"world\") == \"hdellrloow\"\n    assert candidate(\"abc\", \"def\") == \"afbecd\"\n    assert candidate(\"buaanb\", \"nbbuaa\") == \"bauaauabnbbn\"\n    assert candidate(\"xtuisgood\", \"ilovextu\") == \"xuttuxiesvgooloid\"\n\ndef test_check():\n    check(create_id)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 21,
+      "original_mceval_id": "CoffeeScript/7",
+      "prompt": "def find_added_letter(s: str, t: str) -> str:\n    \"\"\"Given two strings s and t, where t is formed by randomly shuffling the characters in s and adding one extra letter at a random position.\n    Find the letter that was added in t.\n\n    Args:\n        s: The original string.\n        t: The shuffled string with one extra letter.\n\n    Returns:\n        The letter that was added in t.\n\n    Examples:\n        >>> find_added_letter(\"abcd\", \"abcde\")\n        'e'\n        >>> find_added_letter(\"\", \"y\")\n        'y'\n\n    Constraints:\n        0 <= len(s) <= 1000\n        len(t) == len(s) + 1\n        s and t contain only lowercase letters.\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    assert candidate(\"abcd\", \"abcde\") == \"e\", 'Test Case 1 Failed'\n    assert candidate(\"\", \"y\") == \"y\", 'Test Case 2 Failed'\n    assert candidate(\"hello\", \"hlello\") == \"l\", 'Test Case 3 Failed'\n\ndef test_check():\n    check(find_added_letter)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 22,
+      "original_mceval_id": "CoffeeScript/11",
+      "prompt": "def min_steps(word1: str, word2: str) -> int:\n    \"\"\"\n    Given two words word1 and word2, return the minimum number of steps required to make word1 and word2 identical.\n    Each step can consist of deleting any character from either string.\n\n    :param word1: The first word.\n    :param word2: The second word.\n    :return: The minimum number of steps required.\n\n    Example 1:\n    >>> min_steps(\"sea\", \"eat\")\n    2\n    Explanation: The first step is to transform \"sea\" into \"ea\", then the second step is to transform \"eat\" into \"ea\".\n\n    Example 2:\n    >>> min_steps(\"leetcode\", \"etco\")\n    4\n\n    Constraints:\n    1 <= word1.length, word2.length <= 500\n    word1 and word2 only contain lowercase English letters.\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate(\"abc\", \"def\") == 6, 'Test Case 1 Failed'\n    assert candidate(\"hello\", \"world\") == 8, 'Test Case 2 Failed'\n    assert candidate(\"algorithm\", \"logarithm\") == 4, 'Test Case 3 Failed'\n\ndef test_check():\n    check(min_steps)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 26,
+      "original_mceval_id": "CoffeeScript/26",
+      "prompt": "from typing import List\n\ndef count_longest_increasing_subsequences(nums: List[int]) -> int:\n    \"\"\"Given a list of integers nums, return the number of longest increasing subsequences.\n    The subsequence must be strictly increasing.\n\n    Args:\n        nums: A list of integers.\n\n    Returns:\n        The number of longest increasing subsequences.\n\n    Example 1:\n    >>> count_longest_increasing_subsequences([1,3,5,4,7])\n    2\n    Explanation: There are two longest increasing subsequences: [1, 3, 4, 7] and [1, 3, 5, 7].\n\n    Example 2:\n    >>> count_longest_increasing_subsequences([2,2,2,2,2])\n    5\n    Explanation: The length of the longest increasing subsequence is 1, and there are 5 subsequences with length 1, so the output is 5.\n    \"\"\"",
+      "tests": "def check(candidate):\n    nums1 = [1, 3, 5, 4, 7]\n    assert candidate(nums1) == 2, \"Test case 1 failed\"\n\n    nums2 = [2, 2, 2, 2, 2]\n    assert candidate(nums2) == 5, \"Test case 2 failed\"\n\n    nums3 = [3, 1, 2, 4, 6, 5, 8]\n    assert candidate(nums3) == 2, \"Test case 3 failed\"\n\ndef test_check():\n    check(count_longest_increasing_subsequences)\n    print(\"All tests passed\")\n\ntest_check()\n"
+    },
+    {
+      "task_id": 28,
+      "original_mceval_id": "CoffeeScript/46",
+      "prompt": "from typing import List\n\ndef single_number(nums: List[int]) -> int:\n    \"\"\"\n    Given an integer list nums where every element appears three times except for one, which appears only once. Find and return the element that appears only once.\n\n    :param nums: An integer list where every element appears three times except for one.\n    :return: The element that appears only once.\n\n    Examples:\n    >>> single_number([2, 2, 3, 2])\n    3\n\n    >>> single_number([0, 1, 0, 1, 0, 1, 99])\n    99\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate([6, 1, 6, 6]) == 1, \"Test case 1 failed\"\n    assert candidate([22, 22, 22, 11, 11, 11, 55]) == 55, \"Test case 2 failed\"\n    assert candidate([-1, 3, -1, 3, -1, 3, 99]) == 99, \"Test case 3 failed\"\n\ndef test_check():\n    check(single_number)\n    print(\"All tests passed\")\n\ntest_check()\n"
+    },
+    {
+      "task_id": 38,
+      "original_mceval_id": "Dart/3",
+      "prompt": "from typing import List\n\ndef max_sum_in_grid(grid: List[List[int]], N: int) -> int:\n    \"\"\"Calculates the maximum sum of numbers that can be picked on a grid by two paths.\n\n    This function takes a square grid of integers and the size of the grid (N),\n    and computes the maximum sum of numbers that can be collected by two paths\n    starting from the top-left corner and ending at the bottom-right corner.\n    Each path can only move right or down, and no two paths can overlap.\n\n    Args:\n      grid (List[List[int]]): A 2D list of integers representing the grid.\n      N (int): The size of the dimensions of the square grid.\n\n    Returns:\n      int: The maximum sum of numbers picked by the two paths.\n\n    Example:\n      >>> max_sum_in_grid([\n      ...   [0, 0, 0, 0],\n      ...   [0, 4, 0, 0],\n      ...   [0, 0, 2, 0],\n      ...   [1, 0, 0, 0]\n      ... ], 4)\n      7\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    test_cases = [\n        {\n            'grid': [\n                [0, 0, 0, 0],\n                [0, 4, 0, 0],\n                [0, 0, 2, 0],\n                [1, 0, 0, 0]\n            ],\n            'N': 4,\n            'expected': 16\n        },\n        {\n            'grid': [\n                [0, 0, 13, 0],\n                [0, 0, 0, 6],\n                [0, 7, 0, 0],\n                [0, 0, 0, 0]\n            ],\n            'N': 4,\n            'expected': 58\n        },\n        # Add more test cases here\n    ]\n    for test_case in test_cases:\n        result = candidate(test_case['grid'], test_case['N'])\n        assert result == test_case['expected'], f\"Test case failed: Expected {test_case['expected']}, got {result}\"\n\ndef test_check():\n    check(max_sum_in_grid)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 43,
+      "original_mceval_id": "Dart/50",
+      "prompt": "def count_excellent_splits(s: str) -> int:\n    \"\"\"\n    Given a string, determine the number of substrings with excellent decomposition. A decomposition is considered excellent if it can be written in the form \"AABB\", where \"A\" and \"B\" are non-empty substrings.\n\n    >>> count_excellent_splits(\"abcdabc\")\n    0\n    >>> count_excellent_splits(\"aaabaaa\")\n    2\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate(\"abcdabc\") == 0\n    assert candidate(\"aabbbb\") == 3\n    assert candidate(\"cccccc\") == 4\n\ndef test_check():\n    check(count_excellent_splits)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 45,
+      "original_mceval_id": "Elixir/11",
+      "prompt": "from typing import List, Tuple\n\ndef find_indices(nums: List[int], target: int) -> Tuple[int, int]:\n    \"\"\"\n    Find two numbers in the list `nums` that add up to the target value `target`\n    and return their indices.\n    The function iterates through the list, keeping track of each number's complement\n    (target - nums[i]) and its index. If a number exists in the dictionary, it means its complement\n    was already seen, and we found a pair that adds up to the target.\n\n    Example:\n    >>> find_indices([2, 7, 11, 15], 9)\n    (0, 1)\n    >>> find_indices([3, 2, 4], 6)\n    (1, 2)\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate([2, 7, 11, 15], 9) == (0, 1)\n    assert candidate([3, 2, 4], 6) == (1, 2)\n    assert candidate([3, 3], 6) == (0, 1)\n\ndef test_check():\n    check(find_indices)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 52,
+      "original_mceval_id": "Elixir/37",
+      "prompt": "from typing import List\n\ndef binary_search(lst: List[int], target: int) -> int:\n    \"\"\"\n    Performs a binary search to find the index of a target value in a sorted list.\n\n    Args:\n        lst: A sorted list of integers.\n        target: An integer value to find in the list.\n\n    Returns:\n        The index of the target in the list if found, otherwise returns -1.\n\n    Examples:\n    >>> binary_search([1, 2, 3, 4, 5], 3)\n    2\n    >>> binary_search([1, 3, 5, 7, 9], 8)\n    -1\n    >>> binary_search([10, 20, 30, 40, 50], 10)\n    0\n    >>> binary_search([], 1)\n    -1\n    \"\"\"",
+      "tests": "def check(candidate):\n    # finds the target in the middle of the list\n    assert candidate([1, 2, 3, 4, 5], 3) == 2\n\n    # returns -1 if the target is not in the list\n    assert candidate([1, 3, 5, 7, 9], 8) == -1\n\n    # finds the target at the beginning of the list\n    assert candidate([10, 20, 30, 40, 50], 10) == 0\n\n    # handles an empty list\n    assert candidate([], 1) == -1\n\n    # finds the target at the end of the list\n    assert candidate([1, 2, 3, 4, 5], 5) == 4\n\ndef test_check():\n    check(binary_search)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 59,
+      "original_mceval_id": "Emacs Lisp/36",
+      "prompt": "import itertools\nfrom typing import List\n\ndef mars_finger_permutation(n: int, m: int, current_permutation: List[int]) -> List[int]:\n    \"\"\"\n    This function calculates the new arrangement of a Martian's fingers, \n    given the current permutation, the number of fingers, and a small integer to add. \n    Martians use a unique counting method with their fingers, where each permutation \n    of fingers represents a different number. The function finds the permutation that\n    represents the number obtained by adding the given small integer to the number \n    represented by the current permutation.\n\n    Example:\n    >>> mars_finger_permutation(5, 3, [1, 2, 3, 4, 5])\n    [1, 2, 4, 5, 3]\n    >>> mars_finger_permutation(3, 2, [1, 2, 3])\n    [1, 3, 2]\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate(5, 3, [1, 2, 3, 4, 5]) == [1, 2, 4, 5, 3]\n    assert candidate(3, 2, [1, 2, 3]) == [2, 1, 3]\n    assert candidate(4, 5, [1, 2, 3, 4]) == [1, 4, 3, 2]\n    assert candidate(6, 10, [1, 2, 3, 4, 5, 6]) == [1, 2, 4, 6, 3, 5]\n\ndef test_check():\n    check(mars_finger_permutation)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 61,
+      "original_mceval_id": "Erlang/20",
+      "prompt": "def get_prime(n: int) -> int:\n    \"\"\"\n    This function calculates the number of prime numbers from 1 up to a given number n (excluding n).\n    A prime number is a natural number greater than 1 that has no positive divisors other than 1 and itself.\n    The function takes an integer n and returns the number of prime numbers from 1 to n.\n\n    Examples:\n    >>> get_prime(10)\n    4\n    >>> get_prime(20)\n    8\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate(2) == 0\n    assert candidate(3) == 1\n    assert candidate(10) == 4\n    assert candidate(20) == 8\n\ndef test_check():\n    check(get_prime)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 62,
+      "original_mceval_id": "Erlang/21",
+      "prompt": "def quick_sort(arr: list[int]) -> list[int]:\n    \"\"\"\n    This function implements the Quick Sort algorithm to sort a list of integers.\n    Quick Sort is a divide-and-conquer algorithm that selects a 'pivot' element from the list\n    and partitions the other elements into two sub-lists, according to whether they are less than\n    or greater than the pivot. The sub-lists are then sorted recursively.\n    This function takes a list of integers and returns a sorted list.\n\n    Example:\n    >>> quick_sort([3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5])\n    [1, 1, 2, 3, 3, 4, 5, 5, 5, 6, 9]\n    >>> quick_sort([5, 4, 3, 2, 1])\n    [1, 2, 3, 4, 5]\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    assert candidate([3, 1, 4, 1, 5, 9, 2, 6, 5, 3, 5]) == [1, 1, 2, 3, 3, 4, 5, 5, 5, 6, 9]\n    assert candidate([5, 4, 3, 2, 1]) == [1, 2, 3, 4, 5]\n    assert candidate([]) == []\n    assert candidate([1]) == [1]\n    assert candidate([10, 9, 8, 7, 6, 5, 4, 3, 2, 1]) == [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]\n\ndef test_check():\n    check(quick_sort)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 65,
+      "original_mceval_id": "F#/8",
+      "prompt": "from typing import List\n\ndef create_target_array(nums: List[int], index: List[int]) -> List[int]:\n    \"\"\"\n    Creates a target list based on lists `nums` and `index`. Elements from `nums` are inserted into the target list at positions specified by `index`.\n    >>> create_target_array([0, 1, 2, 3, 4], [0, 1, 2, 2, 1])\n    [0, 4, 1, 3, 2]\n    >>> create_target_array([1, 2, 3, 4, 0], [0, 1, 2, 3, 0])\n    [0, 1, 2, 3, 4]\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    assert candidate([0, 1, 2, 3, 4], [0, 1, 2, 2, 1]) == [0, 4, 1, 3, 2], \"Test Case 1 failed\"\n    assert candidate([1, 2, 3, 4, 0], [0, 1, 2, 3, 0]) == [0, 1, 2, 3, 4], \"Test Case 2 failed\"\n    assert candidate([4, 3, 2, 1, 0], [0, 0, 0, 0, 0]) == [0, 1, 2, 3, 4], \"Test Case 3 failed\"\n\ndef test_check():\n    check(create_target_array)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 67,
+      "original_mceval_id": "F#/32",
+      "prompt": "def validate_isbn(isbn_input: str) -> str:\n    \"\"\"\n    Validates the given ISBN number. An ISBN is composed of 9 digits, a check digit, and 3 separators in the format x-xxx-xxxxx-x.\n    The check digit is calculated as the sum of the first 9 digits each multiplied by its position index (1 to 9), modulo 11.\n    If the check digit is 10, it is replaced by 'X'. This function checks the provided ISBN and returns 'Right' if valid,\n    or the correct ISBN if the check digit is wrong.\n\n    Example usage:\n    >>> validate_isbn(\"0-123-45678-9\")\n    'Right'\n\n    >>> validate_isbn(\"0-670-82162-0\")\n    '0-670-82162-4'\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    assert candidate(\"0-670-82162-4\") == \"Right\"\n    assert candidate(\"0-123-45678-9\") == \"Right\"\n    assert candidate(\"0-670-82162-0\") == \"0-670-82162-4\"\n    assert candidate(\"1-234-56789-5\") == \"1-234-56789-X\"\n    assert candidate(\"9-876-54321-1\") == \"9-876-54321-0\"\n    assert candidate(\"5-555-55555-5\") == \"Right\"\n\ndef test_check():\n    check(validate_isbn)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 70,
+      "original_mceval_id": "F#/37",
+      "prompt": "from typing import List, Tuple\n\ndef max_contests(contests: List[Tuple[int, int]]) -> int:\n    \"\"\"\n    This function calculates the maximum number of contests one can participate in, given each contest's start and end times.\n    The contests are represented as a list of tuples, where each tuple contains two integers representing the start and end times of a contest.\n    The function returns the maximum number of contests that can be attended without overlapping.\n\n    Example:\n    >>> max_contests([(1, 4), (2, 5), (6, 8)])\n    2\n\n    In this example, the participant can attend the contests (1, 4) and (6, 8), but not (2, 5) as it overlaps with (1, 4).\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate([(1, 3), (2, 5), (4, 6)]) == 2, \"Test Case 1 failed\"\n    assert candidate([(0, 2), (1, 3), (3, 5)]) == 2, \"Test Case 2 failed\"\n    assert candidate([(5, 7), (1, 3), (2, 4)]) == 2, \"Test Case 3 failed\"\n    assert candidate([(1, 4), (2, 5), (6, 8)]) == 2, \"Test Case 4 failed\"\n    assert candidate([(0, 1), (1, 2), (2, 3)]) == 3, \"Test Case 5 failed\"\n\ndef test_check():\n    check(max_contests)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 85,
+      "original_mceval_id": "Groovy/31",
+      "prompt": "from typing import List\n\ndef traverse_diagonally(matrix: List[List[int]]) -> List[int]:\n    \"\"\"\n    Traverse a given matrix in a diagonal order and return the elements in a list.\n    >>> traverse_diagonally([[1, 2, 3], [4, 5, 6], [7, 8, 9]])\n    [1, 2, 4, 7, 5, 3, 6, 8, 9]\n    >>> traverse_diagonally([[1, 2], [3, 4]])\n    [1, 2, 3, 4]\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    assert candidate([[1, 2, 3], [4, 5, 6], [7, 8, 9]]) == [1, 2, 4, 7, 5, 3, 6, 8, 9]\n    assert candidate([[1, 2], [3, 4]]) == [1, 2, 3, 4]\n    assert candidate([[1, 2, 3, 4], [5, 6, 7, 8], [9, 10, 11, 12]]) == [1, 2, 5, 9, 6, 3, 4, 7, 10, 11, 8, 12]\n    assert candidate([[1, 2, 3, 4, 5]]) == [1, 2, 3, 4, 5]\n    assert candidate([[1], [2], [3], [4], [5]]) == [1, 2, 3, 4, 5]\n\ndef test_check():\n    check(traverse_diagonally)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 86,
+      "original_mceval_id": "Groovy/43",
+      "prompt": "from typing import List\n\ndef longest_increasing_path(matrix: List[List[int]]) -> int:\n    \"\"\"\n    Find the length of the longest increasing path in the given matrix.\n    You can move in four directions: up, down, left, right.\n    You are not allowed to move diagonally or outside the boundary.\n    >>> longest_increasing_path([[9,9,4],[6,6,8],[2,1,1]])\n    4\n    >>> longest_increasing_path([[3,4,5],[3,2,6],[2,2,1]])\n    4\n    >>> longest_increasing_path([[1]])\n    1\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    assert candidate([[9,9,4],[6,6,8],[2,1,1]]) == 4\n    assert candidate([[3,4,5],[3,2,6],[2,2,1]]) == 4\n    assert candidate([[1]]) == 1\n    assert candidate([[1,2,3],[8,9,4],[7,6,5]]) == 9\n    assert candidate([[1,10,2],[9,3,3],[8,4,5]]) == 4\n    assert candidate([[1,10,2],[9,3,3],[8,4,5],[7,6,6]]) == 6\n    assert candidate([[1,10,2,11],[9,3,3,12],[8,4,5,13],[7,6,6,14]]) == 6\n\ndef test_check():\n    check(longest_increasing_path)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 90,
+      "original_mceval_id": "Haskell/28",
+      "prompt": "from typing import List\n\ndef max_removable_lamps(dist: int, n: int, lamps: List[int]) -> int:\n    \"\"\"\n    Calculates the maximum number of lamps that can be turned off while ensuring adequate lighting.\n    A lamp can be turned off if it's within 'dist' distance from both neighboring lamps.\n    The lamps at the start and end of the range must always be on.\n\n    >>> max_removable_lamps(3, 3, [1, 2, 3])\n    1\n    \"\"\"",
+      "tests": "def check(candidate):\n    test_cases = [\n        (3, 3, [1, 2, 3], 1),\n        (5, 2, [1, 3, 4, 6, 8], 0),\n        (4, 5, [2, 5, 7, 12], 1),\n        (6, 4, [3, 5, 8, 12, 16, 20], 0),\n        (3, 10, [5, 15, 25], 0)\n    ]\n    for n, dist, positions, expected in test_cases:\n        result = candidate(dist, n, positions)\n        assert result == expected, f\"Input: n={n}, dist={dist}, positions={positions}, Expected: {expected}, Result: {result}\"\n\ndef test_check():\n    check(max_removable_lamps)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 97,
+      "original_mceval_id": "Java/12",
+      "prompt": "from datetime import datetime\n\ndef convert_dates_to_weekdays(date: str) -> str:\n    \"\"\"\n    Given a date in the format \"MM dd yyyy\", return the weekday of the date.\n\n    Example:\n    >>> convert_dates_to_weekdays(\"11 15 1997\")\n    'November 15, 1997 is a Saturday'\n    >>> convert_dates_to_weekdays(\"01 01 2000\")\n    'January 1, 2000 is a Saturday'\n    >>> convert_dates_to_weekdays(\"07 04 1998\")\n    'July 4, 1998 is a Saturday'\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate(\"02 05 2024\") == \"February 5, 2024 is a Monday\"\n    assert candidate(\"01 12 2023\") == \"January 12, 2023 is a Thursday\"\n    assert candidate(\"09 14 2013\") == \"September 14, 2013 is a Saturday\"\n    print(\"All tests passed\")\n\ndef test_check():\n    check(convert_dates_to_weekdays)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 105,
+      "original_mceval_id": "Java/49",
+      "prompt": "def calculate_energy(s: str) -> int:\n    \"\"\"\n    Calculate the energy of the string, which is defined as the length of the longest non-empty substring containing only one character.\n\n    Args:\n        s: The input string.\n\n    Returns:\n        The energy of the string.\n\n    Example:\n        >>> calculate_energy(\"aabbccdd\")\n        2\n    \"\"\"",
+      "tests": "def check(candidate):\n    # Test cases\n    assert candidate(\"aabbccdd\") == 2  # Contains two characters 'aa', 'bb', 'cc', 'dd'\n    assert candidate(\"horizon\") == 1   # All characters are unique\n    assert candidate(\"success\") == 2   # Contains three characters 'ccc'\n\ndef test_check():\n    check(calculate_energy)\n\ntest_check()\nprint(\"All tests passed\")\n"
+    },
+    {
+      "task_id": 106,
+      "original_mceval_id": "JavaScript/27",
+      "prompt": "def transform_letter_case(letter: str) -> str:\n    \"\"\"\n    Transforms the case of a given letter.\n\n    Args:\n        letter (str): The input letter to be transformed.\n\n    Returns:\n        str: The letter with its case reversed. If the input is lowercase,\n        returns uppercase, and if the input is uppercase, returns lowercase.\n\n    Examples:\n        >>> transform_letter_case('b')\n        'B'\n        >>> transform_letter_case('Z')\n        'z'\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    assert candidate('b') == 'B'\n    assert candidate('B') == 'b'\n    # Additional test cases\n    assert candidate('z') == 'Z'\n    assert candidate('Z') == 'z'\n    assert candidate('m') == 'M'\n    assert candidate('M') == 'm'\n    assert candidate('1') == '1'  # Non-alphabetic, should be unchanged\n    assert candidate('!') == '!'  # Non-alphabetic, should be unchanged\n\ndef test_check():\n    check(transform_letter_case)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 111,
+      "original_mceval_id": "Julia/30",
+      "prompt": "from typing import List\n\ndef calculate_mine_proximity(grid: List[List[str]]) -> List[List[str]]:\n    \"\"\"\n    This function takes a grid representing a Minesweeper field and calculates the number\n    of adjacent mines for each non-mine cell. The grid is a 2D list of characters, where\n    '*' represents a mine and '?' represents an unknown cell. The function returns a new\n    grid where each '?' is replaced with the count of adjacent mines (including diagonals).\n\n    Example:\n    >>> calculate_mine_proximity([['*', '?', '?'], ['?', '?', '?'], ['?', '*', '?']])\n    [['*', '1', '0'], ['2', '2', '1'], ['1', '*', '1']]\n\n    >>> calculate_mine_proximity([['*', '*', '?'], ['?', '?', '?'], ['?', '?', '*']])\n    [['*', '*', '1'], ['2', '3', '2'], ['0', '1', '*']]\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    assert candidate([['*', '?', '?'], ['?', '?', '?'], ['?', '*', '?']]) == [['*', '1', '0'], ['2', '2', '1'], ['1', '*', '1']]\n    assert candidate([['*', '*', '?'], ['?', '?', '?'], ['?', '?', '*']]) == [['*', '*', '1'], ['2', '3', '2'], ['0', '1', '*']]\n    assert candidate([['?', '?', '?'], ['?', '*', '?'], ['?', '?', '?']]) == [['1', '1', '1'], ['1', '*', '1'], ['1', '1', '1']]\n\ndef test_check():\n    check(calculate_mine_proximity)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 124,
+      "original_mceval_id": "Kotlin/48",
+      "prompt": "def remaining_apples(apple_count: int, time_per_apple: int, time_passed: int) -> int:\n    \"\"\"\n    Calculates the number of whole apples left after a given time has passed,\n    assuming each apple is eaten one after another and each takes a certain amount of time to eat.\n\n    Args:\n        apple_count: The total number of apples initially available.\n        time_per_apple: The time in minutes it takes to eat a single apple.\n        time_passed: The time in minutes that has elapsed.\n\n    Returns:\n        The number of whole apples remaining.\n\n    Examples:\n        >>> remaining_apples(50, 10, 200)\n        30\n        >>> remaining_apples(5, 5, 3)\n        4\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate(50, 10, 200) == 30  # Test case based on example 1\n    assert candidate(5, 5, 3) == 4       # Test case based on example 2\n    assert candidate(10, 0, 100) == 0    # Test for edge case where time_per_apple is 0\n    assert candidate(100, 1, 10000) == 0 # Test for case where all apples can be eaten\n\ndef test_check():\n    check(remaining_apples)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 132,
+      "original_mceval_id": "PHP/38",
+      "prompt": "def count_distribution_methods(M: int, N: int) -> int:\n    \"\"\"\n    Question:\n    You have M identical apples that need to be placed into N identical plates. You are allowed\n    to have some plates empty. How many different ways are there to distribute the apples into the plates?\n    5,1,1 and 1,5,1 are the same division method.\n\n    Example:\n    >>> count_distribution_methods(7, 3)\n    8\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate(7, 3) == 8\n    assert candidate(5, 2) == 3\n    assert candidate(10, 5) == 30\n\ndef test_check():\n    check(count_distribution_methods)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 134,
+      "original_mceval_id": "PHP/40",
+      "prompt": "from typing import List\n\ndef max_distinct_letters(rows: int, cols: int, matrix: List[List[str]]) -> int:\n    \"\"\"\n    Calculates the maximum number of distinct letters one can pass through in a letter matrix.\n    Starting from the top-left corner, you can move up, down, left, or right, but cannot visit a cell more than once.\n    This function finds the maximum number of distinct letters that can be traversed in the matrix.\n\n    Args:\n        rows (int): The number of rows in the matrix.\n        cols (int): The number of columns in the matrix.\n        matrix (List[List[str]]): A 2D list representing the letter matrix.\n\n    Returns:\n        int: The maximum number of distinct letters that can be traversed.\n\n    Example:\n        >>> max_distinct_letters(3, 3, [['A', 'B', 'C'], ['D', 'E', 'F'], ['G', 'H', 'I']])\n        9\n    \"\"\"",
+      "tests": "def check(candidate):\n    matrix = [\n        ['H', 'F', 'D', 'F', 'F', 'B'],\n        ['A', 'J', 'H', 'G', 'D', 'H'],\n        ['D', 'G', 'A', 'G', 'E', 'H']\n    ]\n    assert candidate(3, 6, matrix) == 6\n\n    matrix = [\n        ['H', 'F', 'Y'],\n        ['A', 'J', 'Z'],\n        ['D', 'G', 'A']\n    ]\n    assert candidate(3, 3, matrix) == 8\n\n    matrix = [\n        ['A', 'D', 'G'],\n        ['B', 'E', 'H'],\n        ['C', 'F', 'I']\n    ]\n    assert candidate(3, 3, matrix) == 9\n\ndef test_check():\n    check(max_distinct_letters)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 141,
+      "original_mceval_id": "Perl/30",
+      "prompt": "def base_addition(base: int, num1: str, num2: str) -> str:\n    \"\"\"\n    Adds two numbers in a specified base (ranging from 2 to 36). \n    The numbers are provided as strings and the function returns their sum as a string in the same base.\n\n    Args:\n        base: An integer specifying the base (between 2 and 36).\n        num1: A string representing the first number in the specified base.\n        num2: A string representing the second number in the specified base.\n\n    Returns:\n        A string representing the sum of num1 and num2 in the specified base.\n\n    Examples:\n        >>> base_addition(2, '1010', '1101')\n        '10111'\n        >>> base_addition(16, '1A3', 'F2')\n        '295'\n        >>> base_addition(10, '123', '456')\n        '579'\n    \"\"\"\n",
+      "tests": "def test_base_addition():\n    assert base_addition(2, '1010', '1101') == '10111', \"Test failed: base 2\"\n    assert base_addition(16, '1A3', 'F2') == '295', \"Test failed: base 16\"\n    assert base_addition(10, '123', '456') == '579', \"Test failed: base 10\"\n    assert base_addition(36, '1Z', '2Y') == '4X', \"Test failed: base 36\"\n    assert base_addition(5, '123', '432') == '1110', \"Test failed: base 5\"\n    print(\"All tests passed!\")\n\ntest_base_addition()\n"
+    },
+    {
+      "task_id": 143,
+      "original_mceval_id": "PowerShell/5",
+      "prompt": "def my_atoi(s: str) -> int:\n    \"\"\"\n    Converts a string to a 32-bit signed integer.\n\n    The function first discards as many whitespace characters as necessary until the first non-whitespace character is found.\n    Then, starting from this character, takes an optional initial plus or minus sign followed by as many numerical digits as possible,\n    and interprets them as a numerical value.\n\n    Examples\n    --------\n    >>> my_atoi(\"42\")\n    42\n\n    >>> my_atoi(\" -42\")\n    -42\n\n    >>> my_atoi(\"4193 with words\")\n    4193\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate(\"42\") == 42, \"Test case 1 failed\"\n    assert candidate(\" -42\") == -42, \"Test case 2 failed\"\n    assert candidate(\"4193 with words\") == 4193, \"Test case 3 failed\"\n    assert candidate(\"words and 987\") == 0, \"Test case 4 failed\"\n\ndef test_check():\n    check(my_atoi)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 150,
+      "original_mceval_id": "Python/15",
+      "prompt": "def optimize_seating(M: int, N: int, K: int, L: int, D: int, chatting_pairs: list) -> tuple[str, str]:\n    \"\"\"\n    Optimize the placement of aisles in a classroom to minimize the amount of chatting between students.\n\n    Args:\n        M (int): The number of rows in the classroom.\n        N (int): The number of columns in the classroom.\n        K (int): The number of horizontal aisles to add.\n        L (int): The number of vertical aisles to add.\n        D (int): The number of chatting pairs in the classroom.\n        chatting_pairs (list of tuples): A list of tuples, each containing the positions (Xi, Yi) and (Pi, Qi) of a chatting pair.\n\n    Returns:\n        tuple[str, str]: Two space-separated strings representing the optimal row and column indices for the aisles.\n\n    The function works by counting the number of chatting pairs that can be separated by adding an aisle in each possible position.\n    It then selects the most effective positions for aisles, aiming to separate as many chatting pairs as possible.\n\n    Examples:\n        >>> optimize_seating(4, 5, 1, 2, 3, [(4, 2, 4, 3), (2, 3, 3, 3), (2, 5, 2, 4)])\n        ('2', '2 4')\n        >>> optimize_seating(3, 3, 1, 1, 2, [(1, 2, 1, 3), (2, 1, 3, 1)])\n        ('2', '2')\n    \"\"\"",
+      "tests": "def check(candidate):\n    # Test case 1 from the provided example\n    M, N, K, L, D = 4, 5, 1, 2, 3\n    chatting_pairs = [(4, 2, 4, 3), (2, 3, 3, 3), (2, 5, 2, 4)]\n    expected = ('2', '2 4')\n    row_output, col_output = candidate(M, N, K, L, D, chatting_pairs)\n    assert row_output == expected[0], f\"Test case 1 failed: row_output {row_output} does not match expected {expected[0]}\"\n    assert col_output == expected[1], f\"Test case 1 failed: col_output {col_output} does not match expected {expected[1]}\"\n\n    # Corrected Test case 2\n    M, N, K, L, D = 5, 6, 2, 3, 4\n    chatting_pairs = [(1, 1, 1, 2), (2, 2, 3, 2), (4, 5, 4, 6), (5, 1, 5, 2)]\n    expected = ('1 2', '1 2 5')\n    row_output, col_output = candidate(M, N, K, L, D, chatting_pairs)\n    assert row_output == expected[0], f\"Test case 2 failed: row_output {row_output} does not match expected {expected[0]}\"\n    assert col_output == expected[1], f\"Test case 2 failed: col_output {col_output} does not match expected {expected[1]}\"\n\n    # Test case 3\n    M, N, K, L, D = 3, 3, 1, 1, 2\n    chatting_pairs = [(1, 2, 1, 3), (2, 1, 3, 1)]\n    expected = ('2', '2')\n    row_output, col_output = candidate(M, N, K, L, D, chatting_pairs)\n    assert row_output == expected[0], f\"Test case 3 failed: row_output {row_output} does not match expected {expected[0]}\"\n    assert col_output == expected[1], f\"Test case 3 failed: col_output {col_output} does not match expected {expected[1]}\"\n\ndef test_check():\n    check(optimize_seating)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 154,
+      "original_mceval_id": "Python/31",
+      "prompt": "from collections import deque\nfrom typing import List, Tuple\n\ndef generate_numbers(n: int, rules: List[Tuple[int, int]]) -> int:\n    \"\"\"\n    Generate all unique numbers from the given number by applying transformation rules.\n\n    Each rule allows a single digit to be transformed into another. A breadth-first search\n    (BFS) is used to explore all possible transformations. The function returns the count\n    of unique numbers that can be generated from the original number, including the number itself.\n\n    Args:\n    - n (int): The original integer number to transform.\n    - rules (list of tuples): A list of transformation rules, where each rule is represented\n                              as a tuple (x, y) indicating that digit x can be transformed into y.\n\n    Returns:\n    - int: The total count of unique numbers that can be generated.\n\n    Examples:\n    >>> generate_numbers(234, [(2, 5), (3, 6)])\n    4\n    >>> generate_numbers(100, [(1, 9)])\n    2\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    # Test case 1\n    n1 = 234\n    rules1 = [(2, 5), (3, 6)]\n    assert candidate(n1, rules1) == 4, \"Test case 1 failed\"\n\n    # Test case 2\n    n2 = 123\n    rules2 = [(1, 9), (2, 8), (3, 7)]\n    assert candidate(n2, rules2) == 8, \"Test case 2 failed\"\n\n    # Test case 3\n    n3 = 999\n    rules3 = [(9, 1)]\n    assert candidate(n3, rules3) == 8, \"Test case 3 failed\"\n\ndef test_check():\n    check(generate_numbers)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 158,
+      "original_mceval_id": "R/5",
+      "prompt": "from typing import List\n\ndef teach_cooking_skills(member_teaching_preferences: List[List[int]]) -> int:\n    \"\"\"\n    This function 'teach_cooking_skills' is designed to calculate the minimum number of members who need to be taught a specific skill (e.g., cooking a dish) directly by an expert, so that the skill can be disseminated to all members of a group through peer teaching.\n    \n    The input is a list where each element represents a member and contains the members they can teach.\n    The function returns the minimum number of direct teachings required for all members to learn the skill.\n\n    Examples:\n    >>> teach_cooking_skills([[2, 4, 3], [4, 5], [], [], [1]])\n    1\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate([[2, 4, 3], [4, 5], [], [], [1]]) == 1\n    assert candidate([[2], [3], [], [], []]) == 3\n    assert candidate([[], [], [], [], []]) == 5\n    assert candidate([[2, 3, 4, 5], [3, 4, 5], [4, 5], [5], []]) == 1\n    assert candidate([[2, 3], [3], []]) == 1\n\ndef test_check():\n    check(teach_cooking_skills)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 159,
+      "original_mceval_id": "R/16",
+      "prompt": "from typing import List\n\ndef maximize_shortest_hop(L: int, N: int, M: int, distances: List[int]) -> int:\n    \"\"\"\n    This function `maximize_shortest_hop` is designed to determine the maximum possible minimum distance for a series of hops across a river, given a set of stones and the option to remove some of them. The river has stones placed at various distances from the start, and the goal is to ensure that the smallest hop distance between any two stones (including start and end) is as large as possible after removing up to M stones.\n\n    Args:\n        L: The total length of the river (an integer).\n        N: The number of stones in the river (an integer).\n        M: The maximum number of stones that can be removed (an integer).\n        distances: A list of integers representing the distances of each stone from the start.\n\n    Returns:\n        An integer representing the longest possible minimum distance between any two stones after removing up to M stones.\n\n    Examples:\n        >>> maximize_shortest_hop(25, 5, 2, [2, 11, 14, 17, 21])\n        4\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    assert candidate(25, 5, 2, [2, 11, 14, 17, 21]) == 4\n    assert candidate(100, 10, 3, [5, 15, 20, 30, 40, 50, 60, 70, 80, 90]) == 10\n    assert candidate(50, 4, 1, [10, 20, 30, 40]) == 10\n    assert candidate(30, 3, 1, [5, 15, 25]) == 5\n    assert candidate(200, 8, 3, [20, 40, 60, 80, 120, 140, 160, 180]) == 20\n\ndef test_check():\n    check(maximize_shortest_hop)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 161,
+      "original_mceval_id": "R/22",
+      "prompt": "def knight_tour_paths(n: int, m: int, sta_x: int, sta_y: int) -> int:\n    \"\"\"\n    This function calculates the number of ways a knight (马) in Chinese chess can traverse a given n x m chessboard, starting from position (x, y), without revisiting any point. The knight moves in an \"L\" shape, similar to the knight in international chess.\n\n    The function takes four arguments: n (number of rows), m (number of columns), and the starting coordinates x and y (1-indexed). The function returns the total number of unique paths the knight can take to cover every point on the board exactly once.\n\n    Examples:\n    >>> knight_tour_paths(5, 4, 1, 1)\n    32\n    >>> knight_tour_paths(3, 3, 1, 1)\n    0\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    assert candidate(5, 4, 1, 1) == 32\n    assert candidate(3, 3, 1, 1) == 0\n    assert candidate(3, 4, 1, 1) == 2\n\ndef test_check():\n    check(knight_tour_paths)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 163,
+      "original_mceval_id": "R/27",
+      "prompt": "from typing import List\n\ndef minimum_cost_path(grid: List[List[int]]) -> int:\n    \"\"\"\n    Calculates the minimum cost needed for a merchant to traverse from the top-left corner to the bottom-right corner of an N×N square grid within (2N-1) time units, where each cell of the grid has a specific cost associated with passing through it. The merchant can only move left, right, up, or down, but cannot move diagonally or leave the grid.\n\n    The function accepts a 2D list 'grid' where each element represents the cost of traversing that cell.\n\n    Examples:\n    >>> minimum_cost_path([[1, 2, 6, 10, 20], [4, 5, 8, 11, 23], [6, 7, 9, 12, 25], [8, 15, 18, 19, 29], [10, 17, 20, 21, 33]])\n    109\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    assert candidate([\n        [1, 2, 6, 10, 20],\n        [4, 5, 8, 11, 23],\n        [6, 7, 9, 12, 25],\n        [8, 15, 18, 19, 29],\n        [10, 17, 20, 21, 33]\n    ]) == 109\n\n    assert candidate([\n        [1, 2],\n        [6, 10]\n    ]) == 13\n\ndef test_check():\n    check(minimum_cost_path)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 169,
+      "original_mceval_id": "Racket/12",
+      "prompt": "import re\nfrom typing import List\n\ndef extract_numbers_from_string(s: str) -> List[int]:\n    \"\"\"Given a string, this function extracts all the numbers from the string and returns them as a list.\n    It considers consecutive digits as a single number.\n\n    Examples:\n    >>> extract_numbers_from_string(\"abc123def456\")\n    [123, 456]\n    >>> extract_numbers_from_string(\"123abc45def\")\n    [123, 45]\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate(\"abc123def456\") == [123, 456]\n    assert candidate(\"123abc45def\") == [123, 45]\n    assert candidate(\"no numbers\") == []\n    assert candidate(\"100 300\") == [100, 300]\n    assert candidate(\"abc123xyz\") == [123]\n\ndef test_check():\n    check(extract_numbers_from_string)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 175,
+      "original_mceval_id": "Ruby/4",
+      "prompt": "def binary_power_representation(n: int) -> str:\n    \"\"\"\n    Converts a positive integer into a unique binary power representation.\n    The function takes a single argument, n, which is a positive integer, and\n    returns a string representing n as a sum of powers of 2, with the powers \n    themselves also represented as sums of powers of 2 when applicable.\n\n    The representation is formatted as '2(b)' where 'b' is the power. If 'b' itself \n    is a power of 2, it's represented in a similar nested format. Spaces are not \n    used in the representation.\n\n    Example:\n    >>> binary_power_representation(137)\n    '2(2(2)+2+2(0))+2(2+2(0))+2(0)'\n    >>> binary_power_representation(1315)\n    '2(2(2+2(0))+2)+2(2(2+2(0)))+2(2(2)+2(0))+2+2(0)'\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    assert candidate(137) == \"2(2(2)+2+2(0))+2(2+2(0))+2(0)\", \"Test failed\"\n    assert candidate(1315) == \"2(2(2+2(0))+2)+2(2(2+2(0)))+2(2(2)+2(0))+2+2(0)\", \"Test failed\"\n    assert candidate(1) == \"2(0)\", \"Test failed\"\n    assert candidate(3) == \"2+2(0)\", \"Test failed\"\n    assert candidate(10) == \"2(2+2(0))+2\", \"Test failed\"\n\ndef test_check():\n    check(binary_power_representation)\n    print('All tests passed!')\n\ntest_check()\n"
+    },
+    {
+      "task_id": 187,
+      "original_mceval_id": "Rust/25",
+      "prompt": "def transform_password(input: str) -> str:\n    \"\"\"\n    Transforms a given password according to a specific algorithm.\n\n    The algorithm works as follows:\n    - Lowercase letters are transformed to numbers based on the telephone keypad mapping (e.g., abc -> 2, def -> 3, ...).\n    - Uppercase letters are first converted to lowercase and then shifted to the next letter in the alphabet (e.g., A -> b, Z -> a).\n    - Numbers and other symbols remain unchanged.\n\n    Arguments:\n    - input: A string representing the password to be transformed. The password length does not exceed 100 characters.\n\n    Returns:\n    - A new string representing the transformed password.\n\n    Examples:\n    >>> transform_password(\"YUANzi1987\")\n    'zvbo941987'\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate(\"YUANzi1987\") == \"zvbo941987\"\n    assert candidate(\"ABcdE\") == \"bc23f\"\n    assert candidate(\"Zebra123!\") == \"a3272123!\"\n\ndef test_check():\n    check(transform_password)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 188,
+      "original_mceval_id": "Rust/36",
+      "prompt": "def count_paths(n: int, m: int, horse_x: int, horse_y: int) -> int:\n    \"\"\"\n    Calculates the number of paths a pawn can take to move from the origin (0, 0) to a given point (n, m) on a chessboard,\n    avoiding the control points of a stationary horse located at (horse_x, horse_y).\n\n    The pawn can only move either one step to the right or one step down at a time. The horse's control points include its \n    current position and all the points it can reach in one move. The pawn must avoid these control points.\n\n    Arguments:\n    - n: x-coordinate of the destination point, an integer not exceeding 15.\n    - m: y-coordinate of the destination point, an integer not exceeding 15.\n    - horse_x: x-coordinate of the horse's position, an integer.\n    - horse_y: y-coordinate of the horse's position, an integer.\n\n    Returns:\n    - The total number of valid paths from (0, 0) to (n, m) avoiding the horse's control points.\n\n    Examples:\n    >>> count_paths(6, 6, 3, 3)\n    6\n    >>> count_paths(5, 5, 1, 1)\n    10\n    >>> count_paths(7, 7, 2, 2)\n    0\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    assert candidate(6, 6, 3, 3) == 6\n    assert candidate(5, 5, 1, 1) == 10\n    assert candidate(7, 7, 2, 2) == 0\n\ndef test_check():\n    check(count_paths)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 191,
+      "original_mceval_id": "Scala/15",
+      "prompt": "def is_k_palindrome(s: str, k: int) -> bool:\n    \"\"\"\n    Check if a string is a k-palindrome.\n\n    A k-palindrome is a string that can be converted into a palindrome by removing at most k characters.\n\n    Args:\n        s: The input string.\n        k: The maximum number of characters that can be removed.\n\n    Returns:\n        True if the string is a k-palindrome, otherwise False.\n\n    Examples:\n        >>> is_k_palindrome(\"abcdeca\", 2)\n        True\n\n        >>> is_k_palindrome(\"abbababa\", 1)\n        True\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    assert candidate(\"abcdeca\", 2) == True\n    assert candidate(\"abbababa\", 1) == True\n    assert candidate(\"abcdefg\", 3) == False\n\ndef test_check():\n    check(is_k_palindrome)\n\ntest_check()\nprint(\"All tests passed\")\n"
+    },
+    {
+      "task_id": 196,
+      "original_mceval_id": "Scheme/23",
+      "prompt": "from typing import Dict, Tuple\n\nmemo: Dict[Tuple[int, int, int], int] = {}\n\ndef w(a: int, b: int, c: int) -> int:\n    \"\"\"\n    Computes the value of the function w(a, b, c) based on the following rules:\n    - If any of a, b, or c are <= 0, return 1.\n    - If any of a, b, or c are > 20, return w(20, 20, 20).\n    - If a < b and b < c, return w(a, b, c-1) + w(a, b-1, c-1) - w(a, b-1, c).\n    - Otherwise, return w(a-1, b, c) + w(a-1, b-1, c) + w(a-1, b, c-1) - w(a-1, b-1, c-1).\n    This function uses memoization to optimize recursive calls.\n\n    Examples:\n    >>> w(0, 0, 0)\n    1\n    >>> w(21, 21, 21)\n    1048576\n    >>> w(10, 10, 10)\n    1024\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    assert candidate(0, 0, 0) == 1\n    assert candidate(21, 21, 21) == 1048576\n    assert candidate(10, 10, 10) == 1024\n    assert candidate(5, 5, 5) == 32\n    assert candidate(15, 15, 15) == 32768\n    assert candidate(20, 20, 20) == 1048576\n\ndef test_check():\n    check(w)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 197,
+      "original_mceval_id": "Scheme/25",
+      "prompt": "from typing import List, Tuple\n\ndef max_apples_collected(apple_data: List[Tuple[int, int]], chair_height: int, tao_max_reach: int, init_energy: int) -> int:\n    \"\"\"\n    Calculates the maximum number of apples Tao Tao can collect without his energy going below zero.\n\n    - apple_data: a list of tuples, each containing the apple's height and the energy required to pick it.\n    - chair_height: the height of the chair Tao Tao can stand on.\n    - tao_max_reach: the maximum height Tao Tao can reach with his arm extended.\n    - init_energy: Tao Tao's initial energy level.\n\n    Returns the maximum number of apples Tao Tao can pick.\n\n    Examples:\n    >>> max_apples_collected([(100, 4), (150, 3), (120, 5)], 20, 130, 10)\n    2\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate([(100, 4), (150, 3), (120, 5)], 20, 130, 10) == 2\n    assert candidate([(110, 7), (90, 3), (200, 6)], 15, 125, 8) == 1\n    assert candidate([(180, 2), (130, 1), (170, 4)], 25, 140, 15) == 1\n    assert candidate([(160, 3), (140, 5), (110, 2)], 30, 135, 12) == 3\n    assert candidate([(120, 1), (130, 2), (140, 3)], 15, 120, 5) == 2\n\ndef test_check():\n    check(max_apples_collected)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 199,
+      "original_mceval_id": "Scheme/32",
+      "prompt": "from typing import List, Tuple\n\ndef find_test_answers(exam_data: List[Tuple[str, str]], student_answers: List[List[str]]) -> List[str]:\n    \"\"\"\n    This function helps a student, Xiao D, to find the correct answers in a mock exam.\n    The exam consists of multiple-choice questions with four options each.\n    'exam_data' is a list of tuples, each tuple containing a question and its correct answer.\n    'student_answers' is a list of lists, where each list represents a question in the mock exam,\n    consisting of the question followed by four options.\n    The function returns a list of characters ('A', 'B', 'C', or 'D'), representing the correct option for each question.\n\n    Examples:\n    >>> find_test_answers([(\"q1\", \"ans1\"), (\"q2\", \"ans2\")], [[\"q1\", \"ans3\", \"ans1\", \"ans4\", \"ans5\"], [\"q2\", \"ans2\", \"ans6\", \"ans7\", \"ans8\"]])\n    ['B', 'A']\n    >>> find_test_answers([(\"q1\", \"ans1\")], [[\"q1\", \"ans2\", \"ans3\", \"ans1\", \"ans4\"]])\n    ['C']\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    # Test 1\n    exam_data = [(\"math\", \"C\"), (\"physics\", \"A\")]\n    student_answers = [\n        [\"math\", \"B\", \"C\", \"D\", \"A\"],\n        [\"physics\", \"A\", \"B\", \"C\", \"D\"]\n    ]\n    assert candidate(exam_data, student_answers) == [\"B\", \"A\"]\n\n    # Test 2\n    exam_data = [(\"history\", \"D\")]\n    student_answers = [\n        [\"history\", \"A\", \"B\", \"C\", \"D\"]\n    ]\n    assert candidate(exam_data, student_answers) == [\"D\"]\n\n    # Test 3\n    exam_data = [(\"geography\", \"A\"), (\"biology\", \"B\")]\n    student_answers = [\n        [\"geography\", \"A\", \"B\", \"C\", \"D\"],\n        [\"biology\", \"C\", \"D\", \"A\", \"B\"]\n    ]\n    assert candidate(exam_data, student_answers) == [\"A\", \"D\"]\n\ndef test_check():\n    check(find_test_answers)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 200,
+      "original_mceval_id": "Scheme/37",
+      "prompt": "def check_integer_preferences(x: int) -> list[int]:\n    \"\"\"\n    Determines the preferences of four individuals (A, B, C, D) for a given integer 'x'.\n    Each individual has different criteria for liking an integer:\n    - A likes integers that are both even and in the range 5 to 12 (inclusive).\n    - B likes integers that are either even or in the range 5 to 12 (inclusive).\n    - C likes integers that satisfy exactly one of the above two properties.\n    - D likes integers that satisfy neither property.\n    The function returns a list of four elements, each either 0 or 1, representing whether each individual likes the integer 'x'.\n\n    Examples:\n    >>> check_integer_preferences(10)\n    [1, 1, 0, 0]\n    >>> check_integer_preferences(3)\n    [0, 0, 0, 1]\n    >>> check_integer_preferences(13)\n    [0, 0, 0, 1]\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    assert candidate(10) == [1, 1, 0, 0]\n    assert candidate(3) == [0, 0, 0, 1]\n    assert candidate(13) == [0, 0, 0, 1]\n    assert candidate(8) == [1, 1, 0, 0]\n    assert candidate(5) == [0, 1, 1, 0]\n    assert candidate(2) == [0, 1, 1, 0]\n\ndef test_check():\n    check(check_integer_preferences)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 203,
+      "original_mceval_id": "Shell/12",
+      "prompt": "from typing import List\n\ndef next_permutation(nums: List[int]) -> List[int]:\n    \"\"\"Find the next permutation of the list in lexicographic order.\n    If the list is in descending order, rearrange it to the first permutation (ascending order).\n    The function takes a list of integers.\n    Returns the next permutation of the list.\n    >>> next_permutation([1, 2, 3])\n    [1, 3, 2]\n    >>> next_permutation([3, 2, 1])\n    [1, 2, 3]\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate([1, 2, 3]) == [1, 3, 2], \"Test 1 failed\"\n    assert candidate([3, 2, 1]) == [1, 2, 3], \"Test 2 failed\"\n    assert candidate([1, 3, 2]) == [2, 1, 3], \"Test 3 failed\"\n    assert candidate([2, 3, 1]) == [3, 1, 2], \"Test 4 failed\"\n    assert candidate([1, 1, 5]) == [1, 5, 1], \"Test 5 failed\"\n    assert candidate([2, 1, 3]) == [2, 3, 1], \"Test 6 failed\"\n    assert candidate([5, 4, 3, 2, 1]) == [1, 2, 3, 4, 5], \"Test 7 failed\"\n\ndef test_check():\n    check(next_permutation)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 206,
+      "original_mceval_id": "Shell/24",
+      "prompt": "def calculate_sine(a: int, b: int, c: int) -> str:\n    \"\"\"\n    This function calculates the sine of the smaller acute angle in a Pythagorean triplet (a, b, c).\n    It outputs the sine value in reduced fraction format.\n    The Pythagorean triplet is provided as three positive integers, which represent the sides of a right-angled triangle.\n    The function assumes that the input numbers form a valid Pythagorean triplet.\n    \n    Example Usage:\n    >>> calculate_sine(3, 5, 4)\n    '3/5'\n    >>> calculate_sine(5, 12, 13)\n    '5/13'\n    >>> calculate_sine(8, 15, 17)\n    '8/17'\n    \"\"\"",
+      "tests": "def check(candidate):\n    assert candidate(3, 5, 4) == \"3/5\"\n    assert candidate(5, 12, 13) == \"5/13\"\n    assert candidate(8, 15, 17) == \"8/17\"\n    assert candidate(7, 24, 25) == \"7/25\"\n    assert candidate(9, 40, 41) == \"9/41\"\n\ndef test_check():\n    check(calculate_sine)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 213,
+      "original_mceval_id": "Swift/38",
+      "prompt": "from datetime import datetime, timedelta\n\ndef latest_departure_time(distance: int, speed: int) -> str:\n    \"\"\"\n    Calculates the latest time yyy can leave for school without being late.\n    The school is 'distance' meters away, and yyy walks at a speed of 'speed' meters per minute.\n    Additionally, yyy spends an extra 10 minutes for garbage sorting on the way.\n\n    The school requires arrival by 08:00 AM. This function returns the latest departure time in HH:MM format.\n\n    Examples:\n    >>> latest_departure_time(100, 10)\n    '07:40'\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    assert candidate(100, 10) == \"07:40\"\n    assert candidate(50, 25) == \"07:48\"\n    assert candidate(120, 60) == \"07:48\"\n    assert candidate(80, 20) == \"07:46\"\n    assert candidate(200, 40) == \"07:45\"\n    assert candidate(90, 30) == \"07:47\"\n\ndef test_check():\n    check(latest_departure_time)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 219,
+      "original_mceval_id": "Tcl/35",
+      "prompt": "def max_submatrix_sum(matrix: list[list[int]]) -> int:\n    \"\"\"\n    Calculates the maximum sum of a submatrix within a given matrix.\n    The matrix is represented as a list of lists, where each inner list is a row in the matrix.\n    The elements of the matrix are integers in the range [-127, 127].\n    The function returns the maximum sum of any submatrix within the input matrix.\n\n    Example usage:\n    >>> max_submatrix_sum([[0, -2, -7, 0], [9, 2, -6, 2], [-4, 1, -4, 1], [-1, 8, 0, -2]])\n    15\n    >>> max_submatrix_sum([[-1, -1, -1], [-1, 9, -1], [-1, -1, -1]])\n    9\n    \"\"\"",
+      "tests": "def check(candidate):\n    def assert_equal(actual, expected, message):\n        assert actual == expected, f\"{message}. Expected {expected} but got {actual}\"\n        print(f\"{message} - Passed\")\n\n    # Test cases\n    assert_equal(candidate([[0, -2, -7, 0], [9, 2, -6, 2], [-4, 1, -4, 1], [-1, 8, 0, -2]]), 15, \"Test case 1\")\n    assert_equal(candidate([[-1, -1, -1], [-1, 9, -1], [-1, -1, -1]]), 9, \"Test case 2\")\n    assert_equal(candidate([[1, 2, 3], [4, 5, 6], [7, 8, 9]]), 45, \"Test case 3\")\n    assert_equal(candidate([[-1, -2, -3], [-4, -5, -6], [-7, -8, -9]]), -1, \"Test case 4\")\n    assert_equal(candidate([[5, -4, 2], [-3, 8, -1], [4, -2, 6]]), 15, \"Test case 5\")\n\ndef test_check():\n    check(max_submatrix_sum)\n\ntest_check()\n"
+    },
+    {
+      "task_id": 220,
+      "original_mceval_id": "Tcl/39",
+      "prompt": "def maximize_value(n: int, m: int, item_list: list[list[int]]) -> int:\n    \"\"\"\n    This function calculates the maximum value achievable within a given budget when purchasing a set of items,\n    each with its own price and importance. The value of an item is its price multiplied by its importance.\n    The function uses dynamic programming to solve this variation of the 0/1 knapsack problem.\n\n    Args:\n        n (int): The total money available.\n        m (int): The number of items available for purchase.\n        item_list (list of lists): A list where each element is a list of two integers [price, importance] of an item.\n\n    Returns:\n        int: The maximum total value of the items that can be purchased without exceeding the budget.\n\n    Example usage:\n    >>> maximize_value(1000, 5, [[800, 2], [400, 5], [300, 5], [400, 3], [200, 2]])\n    3900\n    \"\"\"",
+      "tests": "def check_maximize_value():\n    def assert_equal(actual, expected, message):\n        if actual != expected:\n            raise AssertionError(f\"{message}. Expected {expected} but got {actual}\")\n        else:\n            print(f\"{message} - Passed\")\n\n    # Test cases\n    assert_equal(maximize_value(1000, 5, [[800, 2], [400, 5], [300, 5], [400, 3], [200, 2]]), 3900, \"Test case 1\")\n    assert_equal(maximize_value(500, 3, [[300, 4], [200, 3], [100, 2]]), 1800, \"Test case 2\")\n    assert_equal(maximize_value(200, 2, [[100, 1], [50, 2]]), 200, \"Test case 3\")\n    assert_equal(maximize_value(700, 4, [[350, 3], [200, 2], [100, 5], [50, 2]]), 2050, \"Test case 4\")\n    assert_equal(maximize_value(1500, 6, [[500, 5], [400, 4], [300, 3], [200, 2], [100, 1], [50, 1]]), 5500, \"Test case 5\")\n\ncheck_maximize_value()\n"
+    },
+    {
+      "task_id": 221,
+      "original_mceval_id": "TypeScript/25",
+      "prompt": "def shift_characters(text: str) -> str:\n    \"\"\"\n    Shifts all characters by 5 positions in alphabetical order. Only letters\n    are replaced, and all letters are in uppercase.\n\n    Args:\n        text: The input text to be processed.\n\n    Returns:\n        The transformed text with characters shifted by 5 positions.\n\n    Example:\n    >>> shift_characters(\"NS BFW, JAJSYX TK NRUTWYFSHJ FWJ YMJ WJXZQY TK YWNANFQ HFZXJX\")\n    'IN WAR, EVENTS OF IMPORTANCE ARE THE RESULT OF TRIVIAL CAUSES'\n    \"\"\"\n",
+      "tests": "def check(candidate):\n    test1 = \"NS BFW, JAJSYX TK NRUTWYFSHJ FWJ YMJ WJXZQY TK YWNANFQ HFZXJX\"\n    test2 = \"N BTZQI WFYMJW GJ KNWXY NS F QNYYQJ NGJWNFS ANQQFLJ YMFS XJHTSI NS WTRJ\"\n    test3 = \"IFSLJW PSTBX KZQQ BJQQ YMFY HFJXFW NX RTWJ IFSLJWTZX YMFS MJ\"\n\n    assert candidate(test1) == \"IN WAR, EVENTS OF IMPORTANCE ARE THE RESULT OF TRIVIAL CAUSES\", \"Test 1 failed\"\n    assert candidate(test2) == \"I WOULD RATHER BE FIRST IN A LITTLE IBERIAN VILLAGE THAN SECOND IN ROME\", \"Test 2 failed\"\n    assert candidate(test3) == \"DANGER KNOWS FULL WELL THAT CAESAR IS MORE DANGEROUS THAN HE\", \"Test 3 failed\"\n\ndef test_check():\n    check(shift_characters)\n\ntest_check()\n"
+    }
+  ]
+}

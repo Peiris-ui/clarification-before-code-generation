@@ -1,0 +1,7 @@
+{
+  "task_id": 155,
+  "status": "pending_test_coverage_review",
+  "proposed_omission": "Ignore statements about the day of the week.",
+  "review_note": "All three tests expect False and already contain contradictions in guilt statements. The presence of weekday statements does not establish that these tests distinguish correct weekday handling from alternative handling.",
+  "decision": "Do not create an incomplete prompt for this omission yet. Original benchmark tests remain unchanged."
+}

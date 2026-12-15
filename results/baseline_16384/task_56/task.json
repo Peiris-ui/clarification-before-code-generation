@@ -1,0 +1,6 @@
+{
+  "task_id": 56,
+  "original_mceval_id": "Emacs Lisp/15",
+  "prompt": "from typing import List\n\ndef dominant_index(nums: List[int]) -> int:\n    \"\"\"Function to find the index of the dominant element in the list.\n    The dominant element is the largest element that is at least twice as large as every other number in the list.\n\n    Args:\n        nums: List of integers.\n\n    Returns:\n        The index of the dominant element if it exists, -1 otherwise.\n\n    Example:\n        >>> dominant_index([3, 6, 1, 0])\n        1  # 6 is the largest element and is twice as large as the other elements\n    \"\"\"",
+  "tests": "def check(candidate):\n    assert candidate([3, 6, 1, 0]) == 1\n    assert candidate([1, 2, 3, 4]) == -1\n    assert candidate([0, 0, 0, 1]) == 3\n    assert candidate([1]) == 0\n    assert candidate([5, 1, 5, 0, 2]) == -1\n\ndef test_check():\n    check(dominant_index)\n\ntest_check()\n"
+}

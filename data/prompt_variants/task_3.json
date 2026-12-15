@@ -1,0 +1,16 @@
+{
+  "task_id": 3,
+  "status": "draft_for_review",
+  "original_prompt": "import re\nfrom typing import Tuple\n\ndef find_longest_and_shortest_word(sentence: str) -> Tuple[str, str]:\n    \"\"\"\n    Finds the first longest and the first shortest word in a given sentence.\n    A word is defined as a continuous sequence of letters (A-Z, a-z),\n    and words are separated by spaces and commas. Quotation marks and other\n    punctuation are not part of the words.\n\n    Examples:\n    >>> find_longest_and_shortest_word(\"The quick, brown fox jumps over a lazy dog\")\n    (\"quick\", \"a\")\n\n    >>> find_longest_and_shortest_word(\"Hello world, this is an example sentence\")\n    (\"sentence\", \"is\")\n    \"\"\"",
+  "incomplete_prompt": "import re\nfrom typing import Tuple\n\ndef find_longest_and_shortest_word(sentence: str) -> Tuple[str, str]:\n    \"\"\"\n    Finds the longest and the shortest word in a given sentence.\n    A word is defined as a continuous sequence of letters (A-Z, a-z),\n    and words are separated by spaces and commas. Quotation marks and other\n    punctuation are not part of the words.\n    \"\"\"\n",
+  "removed_requirement": "If several words are equally long (or equally short), the first of them in the sentence is returned.",
+  "other_edits": [
+    "Removed both examples: in both of them the first of two tied words is the answer ('quick' before 'brown', 'is' before 'an')."
+  ],
+  "possible_interpretations": [
+    "First of the tied words.",
+    "Last of the tied words."
+  ],
+  "clarification_answer_if_asked_about_ties": "If several words have the same longest length, return the first of them in the sentence. The same rule applies to the shortest word.",
+  "review_note": "Returning the last tied word fails the first original test ('Fast cars, smooth drives': smooth/drives and Fast/cars) (checked). Confidence: high."
+}

@@ -1,0 +1,6 @@
+{
+  "task_id": 63,
+  "original_mceval_id": "Erlang/23",
+  "prompt": "def remove_duplicates_list(lst: list) -> list:\n    \"\"\"Remove all duplicate elements from a list.\n    >>> remove_duplicates_list([1, 2, 3, 2, 4, 5, 1])\n    [1, 2, 3, 4, 5]\n    >>> remove_duplicates_list([\"apple\", \"banana\", \"apple\", \"cherry\"])\n    ['apple', 'banana', 'cherry']\n    \"\"\"",
+  "tests": "def check(remove_duplicates_list):\n    assert remove_duplicates_list([1, 2, 3, 2, 4, 5, 1]) == [1, 2, 3, 4, 5]\n    assert remove_duplicates_list([\"apple\", \"banana\", \"apple\", \"cherry\"]) == [\"apple\", \"banana\", \"cherry\"]\n    assert remove_duplicates_list([]) == []\n\ndef test_check():\n    check(remove_duplicates_list)\n\ntest_check()\n"
+}

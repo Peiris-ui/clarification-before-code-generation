@@ -1,0 +1,14 @@
+{
+  "task_id": 61,
+  "status": "draft_for_review",
+  "original_prompt": "def get_prime(n: int) -> int:\n    \"\"\"\n    This function calculates the number of prime numbers from 1 up to a given number n (excluding n).\n    A prime number is a natural number greater than 1 that has no positive divisors other than 1 and itself.\n    The function takes an integer n and returns the number of prime numbers from 1 to n.\n\n    Examples:\n    >>> get_prime(10)\n    4\n    >>> get_prime(20)\n    8\n    \"\"\"",
+  "incomplete_prompt": "def get_prime(n: int) -> int:\n    \"\"\"\n    This function calculates the number of prime numbers from 1 up to a given number n.\n    A prime number is a natural number greater than 1 that has no positive divisors other than 1 and itself.\n    The function takes an integer n and returns the number of prime numbers from 1 to n.\n\n    Examples:\n    >>> get_prime(10)\n    4\n    >>> get_prime(20)\n    8\n    \"\"\"",
+  "removed_requirement": "The count excludes n itself.",
+  "other_edits": [],
+  "possible_interpretations": [
+    "Primes smaller than n.",
+    "Primes smaller than or equal to n."
+  ],
+  "clarification_answer_if_asked_about_n_itself": "Count only the primes smaller than n. The number n itself is not counted, even if it is prime.",
+  "review_note": "Counting n gives 2 instead of 1 for n = 3 and 1 instead of 0 for n = 2 (checked). Confidence: medium to high. The examples (10 -> 4, 20 -> 8) give the same answer under both readings. The last sentence of the original ('from 1 to n') stays as it was."
+}

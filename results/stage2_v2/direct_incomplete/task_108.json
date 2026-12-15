@@ -1,0 +1,35 @@
+{
+  "request": {
+    "model": "qwen3.5:9b",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+      },
+      {
+        "role": "user",
+        "content": "from typing import List, Tuple, Union\n\ndef check_matrix_parity(matrix: List[List[int]]) -> Union[str, Tuple[int, int]]:\n    \"\"\"\n    Check if a given n x n matrix of 0s and 1s has an even number of 1s in each row and column. \n    If not, determine if changing one element can achieve this condition.\n\n    This function returns \"OK\" if the matrix already meets the condition. \n    If changing one element can meet the condition, it returns the row and column index of that element. \n    If neither is possible, it returns \"Corrupt\".\n\n    Examples\n    --------\n    >>> check_matrix_parity([[1, 0, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]])\n    'OK'\n    >>> check_matrix_parity([[1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]])\n    'OK'\n    \"\"\"\n"
+      }
+    ],
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 32768,
+      "num_predict": 16384
+    },
+    "think": true
+  },
+  "started_utc": "2026-12-02T14:57:19.442616+00:00",
+  "elapsed_seconds": 32.86,
+  "content": "```python\nfrom typing import List, Tuple, Union\n\ndef check_matrix_parity(matrix: List[List[int]]) -> Union[str, Tuple[int, int]]:\n    \"\"\"\n    Check if a given n x n matrix of 0s and 1s has an even number of 1s in each row and column. \n    If not, determine if changing one element can achieve this condition.\n\n    This function returns \"OK\" if the matrix already meets the condition. \n    If changing one element can meet the condition, it returns the row and column index of that element. \n    If neither is possible, it returns \"Corrupt\".\n    \"\"\"\n    n = len(matrix)\n    \n    # Count 1s in each row and column\n    row_sums = [sum(row) for row in matrix]\n    col_sums = [sum(matrix[i][j] for i in range(n)) for j in range(n)]\n    \n    # Find rows and columns with odd number of 1s\n    odd_rows = []\n    odd_cols = []\n    \n    for i in range(n):\n        if row_sums[i] % 2 != 0:\n            odd_rows.append(i)\n        if col_sums[i] % 2 != 0:\n            odd_cols.append(i)\n    \n    # If no odd rows or columns, return OK\n    if not odd_rows and not odd_cols:\n        return \"OK\"\n    \n    # If we can fix with one flip, we need exactly one odd row and one odd column\n    if len(odd_rows) == 1 and len(odd_cols) == 1:\n        return (odd_rows[0], odd_cols[0])\n    \n    # Otherwise, it's corrupt\n    return \"Corrupt\"\n```",
+  "thinking": "Let me understand the problem:\n\n1. We have an n x n matrix of 0s and 1s\n2. We need to check if each row has an even number of 1s AND each column has an even number of 1s\n3. If it already satisfies this, return \"OK\"\n4. If changing exactly one element can make it satisfy the condition, return (row_index, col_index)\n5. Otherwise, return \"Corrupt\"\n\nLet me think about the logic:\n\nFirst, I need to count the number of 1s in each row and each column.\n\nFor a matrix to have even parity:\n- Each row must have an even number of 1s (sum % 2 == 0)\n- Each column must have an even number of 1s (sum % 2 == 0)\n\nIf we change one element from 0 to 1 or 1 to 0, it will flip the parity of exactly one row and exactly one column.\n\nSo if we have:\n- Some rows with odd parity\n- Some columns with odd parity\n\nFor a single flip to fix everything:\n- We need exactly one row with odd parity AND exactly one column with odd parity\n- The intersection of that row and column is where we should flip the element\n\nLet me trace through the examples:\n\nExample 1: [[1, 0, 1, 0], [0, 0, 0, 0], [1, 1, 1, 1], [0, 1, 0, 1]]\n- Row 0: 1+0+1+0 = 2 (even) ✓\n- Row 1: 0+0+0+0 = 0 (even) ✓\n- Row 2: 1+1+1+1 = 4 (even) ✓\n- Row 3: 0+1+0+1 = 2 (even) ✓\n\n- Col 0: 1+0+1+0 = 2 (even) ✓\n\n\n- Col 1: 0+0+1+1 = 2 (even) ✓\n- Col 2: 1+0+1+0 = 2 (even) ✓\n- Col 3: 0+0+1+1 = 2 (even) ✓\n\nAll rows and columns have even parity, so return \"OK\".\n\nExample 2: [[1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]]\n- All rows have 4 ones (even) ✓\n- All columns have 4 ones (even) ✓\n\nThis also returns \"OK\".\n\nNow I need to implement the logic: count row and column sums, check if all are even, then determine if a single flip can fix any odd parities.\n\n```python\ndef check_matrix_parity(matrix: List[List[int]]) -> Union[str, Tuple[int, int]]:\n    n = len(matrix)\n    \n    # Count 1s in each row and column\n    row_sums = [sum(row) for row in matrix]\n    col_sums = [sum(matrix[i][j] for i in range(n)) for j in range(n)]\n    \n    # Check if all rows and columns have even parity\n    odd_rows = []\n    odd_cols = []\n    \n    for i in range(n):\n        if row_sums[i] % 2 != 0:\n            odd_rows.append(i)\n        if col_sums[i] % 2 != 0:\n            odd_cols.append(i)\n    \n    # If no odd rows or columns, return OK\n    if not odd_rows and not odd_cols:\n        return \"OK\"\n    \n    # If we can fix with one flip, we need exactly one odd row and one odd column\n    if len(odd_rows) == 1 and len(odd_cols) == 1:\n        return (odd_rows[0], odd_cols[0])\n    \n    # Otherwise, it's corrupt\n    return \"Corrupt\"\n```\n\nI should verify this handles the edge cases correctly. When there are multiple odd rows or columns, a single flip can't fix everything since flipping one element only affects one row and one column.",
+  "done_reason": "stop",
+  "generated_tokens": 1328,
+  "prompt_tokens": 301,
+  "task_id": 108,
+  "mode": "direct_incomplete",
+  "status": "CODE_READY",
+  "question": null,
+  "answer_given": null,
+  "answer_source": null
+}

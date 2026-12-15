@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "def arrange_cards_for_max_number(cards: str) -> int:\n    \"\"\"\n    This function arranges cards with numbers 0 and 5 to form the largest number divisible by 90.\n    If it's not possible to form such a number, the function returns -1.\n    Input: A string of numbers (only 0s and 5s) representing the cards.\n    Output: The largest number divisible by 90 that can be formed, or -1 if it's not possible.\n    Example Usage:\n    >>> arrange_cards_for_max_number(\"5 0 5 0\")\n    0\n    >>> arrange_cards_for_max_number(\"5 5 5 5 5 5 5 5 0 5 5\")\n    5555555550\n    >>> arrange_cards_for_max_number(\"5 5\")\n    -1\n    \"\"\"\n"
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 16384,
+    "num_predict": 8192
+  },
+  "think": true
+}

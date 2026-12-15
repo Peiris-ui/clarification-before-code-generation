@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "from typing import List\n\ndef max_prime_factor_in_list(numbers: List[int]) -> int:\n    \"\"\"\n    Finds the number with the largest prime factor in a given list of numbers.\n\n    The function iterates through each number in the list and calculates its largest prime factor. \n    It then compares these factors to find the number with the largest prime factor.\n\n    Arguments:\n    - numbers: A list of integers.\n\n    Returns:\n    - The number from the list that has the largest prime factor.\n\n    Examples:\n    >>> max_prime_factor_in_list([36, 38, 40, 42])\n    38\n    >>> max_prime_factor_in_list([10, 15, 21, 22])\n    22\n    >>> max_prime_factor_in_list([7, 11, 13, 19])\n    19\n    \"\"\"\n"
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 32768,
+    "num_predict": 16384
+  },
+  "think": true
+}

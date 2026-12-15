@@ -1,0 +1,11 @@
+{
+  "status": "ASSERTION_FAILURE",
+  "phase": "benchmark_tests",
+  "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 16, in <module>\n  File \"benchmark_tests.py\", line 14, in test_check\n  File \"benchmark_tests.py\", line 11, in check\nAssertionError: Test case 1 failed: expected 3x^4-2x^3+x-5, got +3x^4-2x^3x-5\n",
+  "stdout": "\nRESULT_8d2e8c4cd200444c80f35cb0f550676e:{\"status\": \"ASSERTION_FAILURE\", \"phase\": \"benchmark_tests\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in <module>\\n  File \\\"benchmark_tests.py\\\", line 16, in <module>\\n  File \\\"benchmark_tests.py\\\", line 14, in test_check\\n  File \\\"benchmark_tests.py\\\", line 11, in check\\nAssertionError: Test case 1 failed: expected 3x^4-2x^3+x-5, got +3x^4-2x^3x-5\\n\"}\n",
+  "stderr": "",
+  "returncode": 0,
+  "elapsed_seconds": 0.28,
+  "task_id": 151,
+  "finish_reason": "stop"
+}

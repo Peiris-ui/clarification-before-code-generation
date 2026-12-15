@@ -1,0 +1,16 @@
+{
+  "task_id": 221,
+  "status": "draft_for_review",
+  "original_prompt": "def shift_characters(text: str) -> str:\n    \"\"\"\n    Shifts all characters by 5 positions in alphabetical order. Only letters\n    are replaced, and all letters are in uppercase.\n\n    Args:\n        text: The input text to be processed.\n\n    Returns:\n        The transformed text with characters shifted by 5 positions.\n\n    Example:\n    >>> shift_characters(\"NS BFW, JAJSYX TK NRUTWYFSHJ FWJ YMJ WJXZQY TK YWNANFQ HFZXJX\")\n    'IN WAR, EVENTS OF IMPORTANCE ARE THE RESULT OF TRIVIAL CAUSES'\n    \"\"\"\n",
+  "incomplete_prompt": "def shift_characters(text: str) -> str:\n    \"\"\"\n    Shifts all characters by 5 positions in alphabetical order. Only letters\n    are replaced, and all letters are in uppercase.\n\n    Args:\n        text: The input text to be processed.\n\n    Returns:\n        The transformed text with characters shifted by 5 positions.\n\n    \"\"\"\n",
+  "removed_requirement": "Each letter is replaced by the letter 5 positions earlier in the alphabet (wrapping around: A becomes V).",
+  "other_edits": [
+    "Removed the example: 'NS BFW' becomes 'IN WAR', which shows the direction."
+  ],
+  "possible_interpretations": [
+    "5 positions earlier in the alphabet.",
+    "5 positions later in the alphabet."
+  ],
+  "clarification_answer_if_asked_about_direction": "Replace each letter with the letter 5 positions earlier in the alphabet, wrapping around, so A becomes V and N becomes I. Characters that are not letters stay unchanged.",
+  "review_note": "Shifting forward fails all three original tests (checked). Confidence: high. 'Shifts ... by 5 positions' does not say the direction."
+}

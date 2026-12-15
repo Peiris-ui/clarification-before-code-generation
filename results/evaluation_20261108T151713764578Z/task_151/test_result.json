@@ -1,0 +1,11 @@
+{
+  "status": "ASSERTION_FAILURE",
+  "phase": "benchmark_tests",
+  "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 16, in <module>\n  File \"benchmark_tests.py\", line 14, in test_check\n  File \"benchmark_tests.py\", line 11, in check\nAssertionError: Test case 2 failed: expected 4x-1, got +4x-1\n",
+  "stdout": "\nRESULT_69e95accbddb487a9da00214061ab084:{\"status\": \"ASSERTION_FAILURE\", \"phase\": \"benchmark_tests\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in <module>\\n  File \\\"benchmark_tests.py\\\", line 16, in <module>\\n  File \\\"benchmark_tests.py\\\", line 14, in test_check\\n  File \\\"benchmark_tests.py\\\", line 11, in check\\nAssertionError: Test case 2 failed: expected 4x-1, got +4x-1\\n\"}\n",
+  "stderr": "",
+  "returncode": 0,
+  "elapsed_seconds": 0.22,
+  "task_id": 151,
+  "finish_reason": "stop"
+}

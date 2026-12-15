@@ -1,0 +1,6 @@
+{
+  "task_id": 27,
+  "original_mceval_id": "CoffeeScript/36",
+  "prompt": "def is_divisible_into_three_palindromes(s: str) -> bool:\n    \"\"\"\n    Given a string s, check if it can be divided into three non-empty palindrome substrings.\n\n    Args:\n        s: A string.\n\n    Returns:\n        True if s can be divided into three non-empty palindrome substrings, False otherwise.\n\n    Examples:\n        >>> is_divisible_into_three_palindromes(\"abcbdd\")\n        True\n\n        >>> is_divisible_into_three_palindromes(\"bcbddxy\")\n        False\n\n        >>> is_divisible_into_three_palindromes(\"abcba\")\n        False\n\n        >>> is_divisible_into_three_palindromes(\"aaa\")\n        True\n\n        >>> is_divisible_into_three_palindromes(\"abcde\")\n        False\n    \"\"\"",
+  "tests": "def check(candidate):\n    assert candidate(\"aaabbbccc\") == True, \"Test 1 Failed\"\n    assert candidate(\"madamracecar\") == False, \"Test 2 Failed\"\n    assert candidate(\"abacaba\") == True, \"Test 3 Failed\"\n    print(\"All tests passed\")\n\ndef test_check():\n    check(is_divisible_into_three_palindromes)\n\ntest_check()\n"
+}

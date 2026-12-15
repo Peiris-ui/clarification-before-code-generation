@@ -1,0 +1,16 @@
+{
+  "task_id": 198,
+  "status": "draft_for_review",
+  "original_prompt": "from typing import List\n\ndef max_calorie_value(max_volume: int, max_weight: int, food_items: List[List[int]]) -> int:\n    \"\"\"\n    Calculates the maximum total calories that can be carried within the given volume and weight constraints.\n    Each food item is represented as a list of three values: volume, weight, and calorie content.\n    The function selects a combination of these items to maximize the total calorie content without exceeding the volume and weight limits.\n    Each food item can only be used once.\n\n    Examples:\n    >>> max_calorie_value(300, 300, [[100, 50, 200], [200, 100, 300], [150, 150, 400]])\n    600\n    \"\"\"",
+  "incomplete_prompt": "from typing import List\n\ndef max_calorie_value(max_volume: int, max_weight: int, food_items: List[List[int]]) -> int:\n    \"\"\"\n    Calculates the maximum total calories that can be carried within the given volume and weight constraints.\n    Each food item is represented as a list of three values: volume, weight, and calorie content.\n    The function selects a combination of these items to maximize the total calorie content without exceeding the volume and weight limits.\n    \"\"\"\n",
+  "removed_requirement": "Each food item can be used at most once.",
+  "other_edits": [
+    "Removed the example: if items could be reused, the example would give 800, not 600, so it shows that each item is used once."
+  ],
+  "possible_interpretations": [
+    "Each item at most once (0/1 selection).",
+    "Items can be reused."
+  ],
+  "clarification_answer_if_asked_about_repeated_items": "Each food item can be used at most once.",
+  "review_note": "Allowing repeated items fails the original tests (checked). Confidence: low to medium. The word 'combination' and the usual knapsack reading make 'once' the natural default."
+}

@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "from typing import List\n\ndef unique_morse_representations(words: List[str]) -> int:\n    \"\"\"Count the number of unique Morse code translations of words.\n\n    Args:\n        words: List of strings representing words.\n\n    Returns:\n        The number of unique Morse code translations.\n\n    Example:\n        >>> unique_morse_representations([\"gin\", \"zen\", \"gig\", \"msg\"])\n        2\n    \"\"\""
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 16384,
+    "num_predict": 8192
+  },
+  "think": true
+}

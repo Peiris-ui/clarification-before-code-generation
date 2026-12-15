@@ -1,0 +1,119 @@
+{
+  "evaluated_tasks": 10,
+  "counts": {
+    "PASS": 9,
+    "ASSERTION_FAILURE": 1
+  },
+  "results": [
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.41,
+      "task_id": 3,
+      "finish_reason": "stop",
+      "generated_tokens": 5454,
+      "elapsed_seconds_generation": 150.96
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 30,
+      "finish_reason": "stop",
+      "generated_tokens": 1026,
+      "elapsed_seconds_generation": 26.91
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 69,
+      "finish_reason": "stop",
+      "generated_tokens": 947,
+      "elapsed_seconds_generation": 25.82
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 77,
+      "finish_reason": "stop",
+      "generated_tokens": 12785,
+      "elapsed_seconds_generation": 359.93
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.27,
+      "task_id": 120,
+      "finish_reason": "stop",
+      "generated_tokens": 5022,
+      "elapsed_seconds_generation": 128.22
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.33,
+      "task_id": 146,
+      "finish_reason": "stop",
+      "generated_tokens": 913,
+      "elapsed_seconds_generation": 22.69
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.37,
+      "task_id": 198,
+      "finish_reason": "stop",
+      "generated_tokens": 8154,
+      "elapsed_seconds_generation": 212.4
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 204,
+      "finish_reason": "stop",
+      "generated_tokens": 5850,
+      "elapsed_seconds_generation": 147.1
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.28,
+      "task_id": 215,
+      "finish_reason": "stop",
+      "generated_tokens": 876,
+      "elapsed_seconds_generation": 20.26
+    },
+    {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 13, in <module>\n  File \"benchmark_tests.py\", line 11, in test_check\n  File \"benchmark_tests.py\", line 2, in check\nAssertionError: Test case 1 Failed\n",
+      "returncode": 0,
+      "elapsed_seconds": 0.28,
+      "task_id": 216,
+      "finish_reason": "stop",
+      "generated_tokens": 2088,
+      "elapsed_seconds_generation": 50.07
+    }
+  ]
+}

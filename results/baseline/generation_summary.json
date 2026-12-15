@@ -1,0 +1,361 @@
+{
+  "counts": {
+    "saved_responses": 50,
+    "with_answer": 37,
+    "finish_stop": 36,
+    "without_answer": 13,
+    "finish_length": 14
+  },
+  "tasks": [
+    {
+      "task_id": 2,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 1246,
+      "generated_tokens": 902
+    },
+    {
+      "task_id": 7,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 1121,
+      "generated_tokens": 981
+    },
+    {
+      "task_id": 8,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 509,
+      "generated_tokens": 870
+    },
+    {
+      "task_id": 9,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 841,
+      "generated_tokens": 819
+    },
+    {
+      "task_id": 23,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 544,
+      "generated_tokens": 2888
+    },
+    {
+      "task_id": 24,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 777,
+      "generated_tokens": 721
+    },
+    {
+      "task_id": 25,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 1176,
+      "generated_tokens": 3949
+    },
+    {
+      "task_id": 27,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 368,
+      "generated_tokens": 1232
+    },
+    {
+      "task_id": 29,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 353,
+      "generated_tokens": 2106
+    },
+    {
+      "task_id": 36,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 1547,
+      "generated_tokens": 968
+    },
+    {
+      "task_id": 40,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 1283,
+      "generated_tokens": 825
+    },
+    {
+      "task_id": 41,
+      "finish_reason": "length",
+      "has_answer": false,
+      "answer_characters": 0,
+      "generated_tokens": 4096
+    },
+    {
+      "task_id": 51,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 1284,
+      "generated_tokens": 920
+    },
+    {
+      "task_id": 56,
+      "finish_reason": "length",
+      "has_answer": false,
+      "answer_characters": 0,
+      "generated_tokens": 4096
+    },
+    {
+      "task_id": 57,
+      "finish_reason": "length",
+      "has_answer": false,
+      "answer_characters": 0,
+      "generated_tokens": 4096
+    },
+    {
+      "task_id": 58,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 1079,
+      "generated_tokens": 3288
+    },
+    {
+      "task_id": 60,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 579,
+      "generated_tokens": 947
+    },
+    {
+      "task_id": 63,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 443,
+      "generated_tokens": 3195
+    },
+    {
+      "task_id": 71,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 706,
+      "generated_tokens": 3220
+    },
+    {
+      "task_id": 72,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 259,
+      "generated_tokens": 1672
+    },
+    {
+      "task_id": 87,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 689,
+      "generated_tokens": 1695
+    },
+    {
+      "task_id": 88,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 1089,
+      "generated_tokens": 3220
+    },
+    {
+      "task_id": 89,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 1867,
+      "generated_tokens": 1314
+    },
+    {
+      "task_id": 92,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 557,
+      "generated_tokens": 3406
+    },
+    {
+      "task_id": 98,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 1156,
+      "generated_tokens": 1083
+    },
+    {
+      "task_id": 108,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 722,
+      "generated_tokens": 3111
+    },
+    {
+      "task_id": 109,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 494,
+      "generated_tokens": 3506
+    },
+    {
+      "task_id": 115,
+      "finish_reason": "length",
+      "has_answer": true,
+      "answer_characters": 24,
+      "generated_tokens": 4096
+    },
+    {
+      "task_id": 130,
+      "finish_reason": "length",
+      "has_answer": false,
+      "answer_characters": 0,
+      "generated_tokens": 4096
+    },
+    {
+      "task_id": 140,
+      "finish_reason": "length",
+      "has_answer": false,
+      "answer_characters": 0,
+      "generated_tokens": 4096
+    },
+    {
+      "task_id": 144,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 703,
+      "generated_tokens": 724
+    },
+    {
+      "task_id": 151,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 2186,
+      "generated_tokens": 1493
+    },
+    {
+      "task_id": 152,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 699,
+      "generated_tokens": 798
+    },
+    {
+      "task_id": 155,
+      "finish_reason": "length",
+      "has_answer": false,
+      "answer_characters": 0,
+      "generated_tokens": 4096
+    },
+    {
+      "task_id": 164,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 794,
+      "generated_tokens": 2828
+    },
+    {
+      "task_id": 167,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 394,
+      "generated_tokens": 1927
+    },
+    {
+      "task_id": 174,
+      "finish_reason": "length",
+      "has_answer": false,
+      "answer_characters": 0,
+      "generated_tokens": 4096
+    },
+    {
+      "task_id": 179,
+      "finish_reason": "length",
+      "has_answer": false,
+      "answer_characters": 0,
+      "generated_tokens": 4096
+    },
+    {
+      "task_id": 180,
+      "finish_reason": "length",
+      "has_answer": false,
+      "answer_characters": 0,
+      "generated_tokens": 4096
+    },
+    {
+      "task_id": 184,
+      "finish_reason": "length",
+      "has_answer": false,
+      "answer_characters": 0,
+      "generated_tokens": 4096
+    },
+    {
+      "task_id": 189,
+      "finish_reason": "length",
+      "has_answer": false,
+      "answer_characters": 0,
+      "generated_tokens": 4096
+    },
+    {
+      "task_id": 190,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 1239,
+      "generated_tokens": 856
+    },
+    {
+      "task_id": 192,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 1963,
+      "generated_tokens": 1390
+    },
+    {
+      "task_id": 207,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 757,
+      "generated_tokens": 3211
+    },
+    {
+      "task_id": 208,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 1398,
+      "generated_tokens": 1074
+    },
+    {
+      "task_id": 211,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 1236,
+      "generated_tokens": 1162
+    },
+    {
+      "task_id": 214,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 1317,
+      "generated_tokens": 1003
+    },
+    {
+      "task_id": 217,
+      "finish_reason": "stop",
+      "has_answer": true,
+      "answer_characters": 461,
+      "generated_tokens": 757
+    },
+    {
+      "task_id": 223,
+      "finish_reason": "length",
+      "has_answer": false,
+      "answer_characters": 0,
+      "generated_tokens": 4096
+    },
+    {
+      "task_id": 224,
+      "finish_reason": "length",
+      "has_answer": false,
+      "answer_characters": 0,
+      "generated_tokens": 4096
+    }
+  ]
+}

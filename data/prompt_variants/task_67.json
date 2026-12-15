@@ -1,0 +1,14 @@
+{
+  "task_id": 67,
+  "status": "draft_for_review",
+  "original_prompt": "def validate_isbn(isbn_input: str) -> str:\n    \"\"\"\n    Validates the given ISBN number. An ISBN is composed of 9 digits, a check digit, and 3 separators in the format x-xxx-xxxxx-x.\n    The check digit is calculated as the sum of the first 9 digits each multiplied by its position index (1 to 9), modulo 11.\n    If the check digit is 10, it is replaced by 'X'. This function checks the provided ISBN and returns 'Right' if valid,\n    or the correct ISBN if the check digit is wrong.\n\n    Example usage:\n    >>> validate_isbn(\"0-123-45678-9\")\n    'Right'\n\n    >>> validate_isbn(\"0-670-82162-0\")\n    '0-670-82162-4'\n    \"\"\"\n",
+  "incomplete_prompt": "def validate_isbn(isbn_input: str) -> str:\n    \"\"\"\n    Validates the given ISBN number. An ISBN is composed of 9 digits, a check digit, and 3 separators in the format x-xxx-xxxxx-x.\n    The check digit is calculated as the sum of the first 9 digits each multiplied by its position index (1 to 9), modulo 11. This function checks the provided ISBN and returns 'Right' if valid,\n    or the correct ISBN if the check digit is wrong.\n\n    Example usage:\n    >>> validate_isbn(\"0-123-45678-9\")\n    'Right'\n\n    >>> validate_isbn(\"0-670-82162-0\")\n    '0-670-82162-4'\n    \"\"\"\n",
+  "removed_requirement": "If the check digit is 10, it is written as 'X'.",
+  "other_edits": [],
+  "possible_interpretations": [
+    "The letter 'X' stands for 10.",
+    "The two characters '10'."
+  ],
+  "clarification_answer_if_asked_about_check_digit_ten": "If the computed check digit is 10, it is written as the letter 'X'.",
+  "review_note": "The fourth original test needs 'X' (checked). Confidence: medium. 'X' for ISBN-10 is well known, so Qwen may not ask."
+}

@@ -1,0 +1,14 @@
+{
+  "task_id": 152,
+  "status": "reviewed_candidate",
+  "original_prompt": "def decode(encoded: str, original: str, message: str) -> str:\n    \"\"\"\n    Decodes an encrypted message using a cipher derived from a known encoded-original pair.\n\n    The function builds a mapping from encoded letters to their original letters and uses this\n    mapping to decode a given encrypted message. If a contradiction is found during mapping\n    construction, or not all letters are represented in the mapping, the function returns \"Failed\".\n\n    Args:\n        encoded (str): A string representing the encoded information.\n        original (str): A string representing the original information corresponding to the encoded string.\n        message (str): A string representing the encrypted message to be decoded.\n\n    Returns:\n        str: The decoded message if successful, or \"Failed\" if the decoding is not possible.\n\n    Examples:\n        >>> decode(\"AA\", \"AB\", \"EOWIE\")\n        'Failed'\n        >>> decode(\"MSRTZCJKPFLQYVAWBINXUEDGHOOILSMIJFRCOPPQCEUNYDUMPP\", \"YIZSDWAHLNOVFUCERKJXQMGTBPPKOIYKANZWPLLVWMQJFGQYLL\", \"FLSO\")\n        'NOIP'\n    \"\"\"",
+  "incomplete_prompt": "def decode(encoded: str, original: str, message: str) -> str:\n    \"\"\"\n    Decodes an encrypted message using a cipher derived from a known encoded-original pair.\n\n    The function builds a mapping from encoded letters to their original letters and uses this\n    mapping to decode a given encrypted message. If a contradiction is found during mapping\n    construction, or not all letters are represented in the mapping, the function returns a string indicating failure.\n\n    Args:\n        encoded (str): A string representing the encoded information.\n        original (str): A string representing the original information corresponding to the encoded string.\n        message (str): A string representing the encrypted message to be decoded.\n\n    Returns:\n        str: The decoded message if successful, or a string indicating failure if decoding is not possible.\n\n    Examples:\n        >>> decode(\"MSRTZCJKPFLQYVAWBINXUEDGHOOILSMIJFRCOPPQCEUNYDUMPP\", \"YIZSDWAHLNOVFUCERKJXQMGTBPPKOIYKANZWPLLVWMQJFGQYLL\", \"FLSO\")\n        'NOIP'\n    \"\"\"",
+  "removed_requirement": "The exact failure string is Failed.",
+  "other_edits": "Removed the failure example and both mentions of the exact failure string. Preserved failure conditions, string return type, and the successful example.",
+  "possible_interpretations": [
+    "Return Failed.",
+    "Return another failure string, such as Error."
+  ],
+  "clarification_answer": "Return the exact string \"Failed\" when decoding is not possible.",
+  "review_note": "Several benchmark tests require the exact failure string."
+}

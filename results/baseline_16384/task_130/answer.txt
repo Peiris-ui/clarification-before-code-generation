@@ -1,0 +1,38 @@
+def evaluate_polish_expression(expression: str) -> float:
+    """
+    Evaluate a Polish expression and return the result.
+    In Polish notation, operators precede their operands. For example, the expression "+ 11.0 12.0" is equivalent to "11.0 + 12.0".
+    Supported operators are +, -, *, and /.
+    
+    Args:
+        expression: A string containing a valid Polish expression separated by spaces.
+    
+    Returns:
+        A float representing the result of evaluating the expression.
+
+    Example:
+    >>> evaluate_polish_expression("+ 11.0 12.0")
+    23.0
+    >>> evaluate_polish_expression("* + 2.0 3.0 4.0")
+    20.0
+    """
+    tokens = expression.split()
+    stack = []
+
+    for token in reversed(tokens):
+        if token in ('+', '-', '*', '/'):
+            b = stack.pop()
+            a = stack.pop()
+            if token == '+':
+                res = a + b
+            elif token == '-':
+                res = a - b
+            elif token == '*':
+                res = a * b
+            else:
+                res = a / b
+            stack.append(res)
+        else:
+            stack.append(float(token))
+
+    return stack[0]

@@ -1,0 +1,6 @@
+{
+  "task_id": 57,
+  "original_mceval_id": "Emacs Lisp/17",
+  "prompt": "from typing import List\n\ndef unique_morse_representations(words: List[str]) -> int:\n    \"\"\"Count the number of unique Morse code translations of words.\n\n    Args:\n        words: List of strings representing words.\n\n    Returns:\n        The number of unique Morse code translations.\n\n    Example:\n        >>> unique_morse_representations([\"gin\", \"zen\", \"gig\", \"msg\"])\n        2\n    \"\"\"",
+  "tests": "def check(candidate):\n    assert candidate([\"gin\", \"zen\", \"gig\", \"msg\"]) == 2\n    assert candidate([\"a\", \"b\", \"c\", \"d\"]) == 4\n    assert candidate([\"cab\", \"abc\", \"bca\"]) == 3\n\ndef test_check():\n    check(unique_morse_representations)\n\ntest_check()\n"
+}

@@ -1,0 +1,6 @@
+{
+  "task_id": 217,
+  "original_mceval_id": "Tcl/22",
+  "prompt": "from typing import List\n\ndef can_be_equal_by_rotation(mat: List[List[int]], target: List[List[int]]) -> bool:\n    \"\"\"\n    Check if rotating 'mat' 90 degrees clockwise any number of times\n    can make it identical to 'target'.\n\n    >>> can_be_equal_by_rotation([[0, 1], [1, 0]], [[1, 0], [0, 1]])\n    True\n    >>> can_be_equal_by_rotation([[0, 1], [1, 1]], [[1, 0], [0, 1]])\n    False\n    \"\"\"",
+  "tests": "def check(candidate):\n    assert candidate([[1, 0], [0, 1]], [[0, 1], [1, 0]]) == True, \"Test case 1 Failed\"\n    assert candidate([[0, 1], [1, 1]], [[1, 0], [0, 1]]) == False, \"Test case 2 Failed\"\n    assert candidate([[1, 1, 0], [0, 0, 1], [0, 1, 0]], [[0, 0, 1], [1, 1, 0], [0, 1, 0]]) == False, \"Test case 3 Failed\"\n    assert candidate([[1, 1], [1, 0]], [[0, 1], [1, 1]]) == True, \"Test case 4 Failed\"\n    assert candidate([[0, 0], [0, 0]], [[0, 0], [0, 0]]) == True, \"Test case 5 Failed\"\n    assert candidate([[1, 0, 0], [0, 1, 0], [0, 0, 1]], [[0, 0, 1], [0, 1, 0], [1, 0, 0]]) == True, \"Test case 6 Failed\"\n    assert candidate([[1, 0, 1], [0, 1, 0], [1, 0, 1]], [[1, 0, 1], [0, 1, 0], [1, 0, 1]]) == True, \"Test case 7 Failed\"\n\ndef test_check():\n    check(can_be_equal_by_rotation)\n\ntest_check()\n"
+}

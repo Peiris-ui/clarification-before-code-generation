@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "def calculate_string_distance(string1: str, string2: str) -> int:\n    \"\"\"\n    This function, calculate_string_distance, computes the \"distance\" between two strings. The distance is defined as the minimum number of single-character edits (insertions, deletions, or substitutions) required to change one string into the other. \n    This kind of measurement is often known as Levenshtein distance.\n\n    Examples:\n    >>> calculate_string_distance(\"abcdefg\", \"abcdef\")\n    1\n    >>> calculate_string_distance(\"ab\", \"ab\")\n    0\n    >>> calculate_string_distance(\"mnklj\", \"jlknm\")\n    4\n    \"\"\""
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 16384,
+    "num_predict": 8192
+  },
+  "think": true
+}

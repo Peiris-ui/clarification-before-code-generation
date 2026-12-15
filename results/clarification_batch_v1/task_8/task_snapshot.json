@@ -1,0 +1,39 @@
+{
+  "task_id": 8,
+  "status": "reviewed_candidate",
+  "original_prompt": "from typing import List\n\ndef max_product_partition(n: int, m: int) -> List[int]:\n    \"\"\"Finds m positive integers that sum up to n and have the maximum possible product. If multiple solutions exist, \n    returns the one with the lexicographically smallest sequence.\n    >>> max_product_partition(6, 3)\n    [2, 2, 2]\n    \"\"\"",
+  "incomplete_prompt": "from typing import List\n\ndef max_product_partition(n: int, m: int) -> List[int]:\n    \"\"\"Finds m positive integers that sum up to n and have the maximum possible product.\n    >>> max_product_partition(6, 3)\n    [2, 2, 2]\n    \"\"\"\n",
+  "removed_requirement": "If multiple solutions exist, return the lexicographically smallest sequence.",
+  "other_edits": [
+    "Reformatted line breaks.",
+    "Kept the example because it does not reveal the tie-breaking rule."
+  ],
+  "possible_interpretations": [
+    "Return any ordered sequence achieving the maximum product.",
+    "Return the lexicographically smallest sequence achieving that product."
+  ],
+  "illustrative_input": {
+    "n": 7,
+    "m": 3
+  },
+  "illustrative_outputs": [
+    [
+      2,
+      2,
+      3
+    ],
+    [
+      2,
+      3,
+      2
+    ],
+    [
+      3,
+      2,
+      2
+    ]
+  ],
+  "clarification_answer_if_asked_about_ties": "If multiple sequences achieve the maximum product, return the lexicographically smallest sequence.",
+  "review_note": "Removing the lexicographic tie-breaker preserves the main optimisation goal but allows multiple output orderings. The retained example [2, 2, 2] does not reveal the tie-breaker. The original tests for (8, 3) and (7, 3) require a particular ordering through exact list equality. Tests remain unchanged.",
+  "evaluation_interpretation": "Test success measures agreement with the original intended behaviour. A different ordering can satisfy the incomplete prompt while failing the original tests."
+}

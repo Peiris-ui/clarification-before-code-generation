@@ -1,0 +1,174 @@
+{
+  "evaluated_tasks": 14,
+  "counts": {
+    "OUTPUT_LIMIT_INCOMPLETE": 3,
+    "PASS": 6,
+    "ASSERTION_FAILURE": 5
+  },
+  "results": [
+    {
+      "status": "OUTPUT_LIMIT_INCOMPLETE",
+      "task_id": 8,
+      "generation_status": "OUTPUT_LIMIT",
+      "finish_reason": "length",
+      "source_folder": "/Users/shonalipeiris/neural-code-project/results/clarification_batch_v1/task_8"
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "stdout": "All tests passed\n\nRESULT_fece82cccd4143beb27b30b0b9afe1e3:{\"status\": \"PASS\", \"phase\": \"benchmark_tests\", \"detail\": \"\"}\n",
+      "stderr": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.32,
+      "task_id": 23,
+      "generation_status": "CODE_READY",
+      "finish_reason": "stop",
+      "source_folder": "/Users/shonalipeiris/neural-code-project/results/clarification_batch_v1/task_23"
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "stdout": "\nRESULT_649e59b3e12642f1bb4966b82470e347:{\"status\": \"PASS\", \"phase\": \"benchmark_tests\", \"detail\": \"\"}\n",
+      "stderr": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 29,
+      "generation_status": "CODE_READY",
+      "finish_reason": "stop",
+      "source_folder": "/Users/shonalipeiris/neural-code-project/results/clarification_batch_v1/task_29"
+    },
+    {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 11, in <module>\n  File \"benchmark_tests.py\", line 9, in test_check\n  File \"benchmark_tests.py\", line 5, in check\nAssertionError\n",
+      "stdout": "\nRESULT_66a702f271d64410a39dfb87fd6a3903:{\"status\": \"ASSERTION_FAILURE\", \"phase\": \"benchmark_tests\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in <module>\\n  File \\\"benchmark_tests.py\\\", line 11, in <module>\\n  File \\\"benchmark_tests.py\\\", line 9, in test_check\\n  File \\\"benchmark_tests.py\\\", line 5, in check\\nAssertionError\\n\"}\n",
+      "stderr": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 56,
+      "generation_status": "CODE_READY",
+      "finish_reason": "stop",
+      "source_folder": "/Users/shonalipeiris/neural-code-project/results/clarification_batch_v1/task_56"
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "stdout": "\nRESULT_b68588aeaf984320939294428f8c1c2a:{\"status\": \"PASS\", \"phase\": \"benchmark_tests\", \"detail\": \"\"}\n",
+      "stderr": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.27,
+      "task_id": 58,
+      "generation_status": "CODE_READY",
+      "finish_reason": "stop",
+      "source_folder": "/Users/shonalipeiris/neural-code-project/results/clarification_batch_v1/task_58"
+    },
+    {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 16, in <module>\n  File \"benchmark_tests.py\", line 14, in test_check\n  File \"benchmark_tests.py\", line 11, in check\nAssertionError: Input: [[1, 2, 3], [4, 5, 6], [7, 8, 9]], Expected: 25, Got: 30\n",
+      "stdout": "\nRESULT_751a0694e61d4691ba879c44d7a96674:{\"status\": \"ASSERTION_FAILURE\", \"phase\": \"benchmark_tests\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in <module>\\n  File \\\"benchmark_tests.py\\\", line 16, in <module>\\n  File \\\"benchmark_tests.py\\\", line 14, in test_check\\n  File \\\"benchmark_tests.py\\\", line 11, in check\\nAssertionError: Input: [[1, 2, 3], [4, 5, 6], [7, 8, 9]], Expected: 25, Got: 30\\n\"}\n",
+      "stderr": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.25,
+      "task_id": 87,
+      "generation_status": "CODE_READY",
+      "finish_reason": "stop",
+      "source_folder": "/Users/shonalipeiris/neural-code-project/results/clarification_batch_v1/task_87"
+    },
+    {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 10, in <module>\n  File \"benchmark_tests.py\", line 8, in test_check\n  File \"benchmark_tests.py\", line 3, in check\nAssertionError\n",
+      "stdout": "\nRESULT_b2c2804fa32c4f4ea71a695a010de933:{\"status\": \"ASSERTION_FAILURE\", \"phase\": \"benchmark_tests\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in <module>\\n  File \\\"benchmark_tests.py\\\", line 10, in <module>\\n  File \\\"benchmark_tests.py\\\", line 8, in test_check\\n  File \\\"benchmark_tests.py\\\", line 3, in check\\nAssertionError\\n\"}\n",
+      "stderr": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.27,
+      "task_id": 108,
+      "generation_status": "CODE_READY",
+      "finish_reason": "stop",
+      "source_folder": "/Users/shonalipeiris/neural-code-project/results/clarification_batch_v1/task_108"
+    },
+    {
+      "status": "OUTPUT_LIMIT_INCOMPLETE",
+      "task_id": 140,
+      "generation_status": "OUTPUT_LIMIT",
+      "finish_reason": "length",
+      "source_folder": "/Users/shonalipeiris/neural-code-project/results/clarification_batch_v1/task_140"
+    },
+    {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 16, in <module>\n  File \"benchmark_tests.py\", line 14, in test_check\n  File \"benchmark_tests.py\", line 11, in check\nAssertionError: Test case 1 failed: expected 3x^4-2x^3+x-5, got 3x^4-2x^3+1x-5\n",
+      "stdout": "\nRESULT_806fba8d71af496ba49001ce82ceb0f8:{\"status\": \"ASSERTION_FAILURE\", \"phase\": \"benchmark_tests\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in <module>\\n  File \\\"benchmark_tests.py\\\", line 16, in <module>\\n  File \\\"benchmark_tests.py\\\", line 14, in test_check\\n  File \\\"benchmark_tests.py\\\", line 11, in check\\nAssertionError: Test case 1 failed: expected 3x^4-2x^3+x-5, got 3x^4-2x^3+1x-5\\n\"}\n",
+      "stderr": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 151,
+      "generation_status": "CODE_READY",
+      "finish_reason": "stop",
+      "source_folder": "/Users/shonalipeiris/neural-code-project/results/clarification_batch_v1/task_151"
+    },
+    {
+      "status": "OUTPUT_LIMIT_INCOMPLETE",
+      "task_id": 152,
+      "generation_status": "OUTPUT_LIMIT",
+      "finish_reason": "length",
+      "source_folder": "/Users/shonalipeiris/neural-code-project/results/clarification_batch_v1/task_152"
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "stdout": "\nRESULT_79cda3937bab49d28f904e037b8352ef:{\"status\": \"PASS\", \"phase\": \"benchmark_tests\", \"detail\": \"\"}\n",
+      "stderr": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 207,
+      "generation_status": "CODE_READY",
+      "finish_reason": "stop",
+      "source_folder": "/Users/shonalipeiris/neural-code-project/results/clarification_batch_v1/task_207"
+    },
+    {
+      "status": "ASSERTION_FAILURE",
+      "phase": "benchmark_tests",
+      "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 11, in <module>\n  File \"benchmark_tests.py\", line 9, in test_check\n  File \"benchmark_tests.py\", line 3, in check\nAssertionError: Test 2 failed\n",
+      "stdout": "\nRESULT_caf683c8bfdf42f1955e8c912a8f4a39:{\"status\": \"ASSERTION_FAILURE\", \"phase\": \"benchmark_tests\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in <module>\\n  File \\\"benchmark_tests.py\\\", line 11, in <module>\\n  File \\\"benchmark_tests.py\\\", line 9, in test_check\\n  File \\\"benchmark_tests.py\\\", line 3, in check\\nAssertionError: Test 2 failed\\n\"}\n",
+      "stderr": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.24,
+      "task_id": 208,
+      "generation_status": "CODE_READY",
+      "finish_reason": "stop",
+      "source_folder": "/Users/shonalipeiris/neural-code-project/results/clarification_batch_v1/task_208"
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "stdout": "Pass\n\nRESULT_ca8fc96bdcbe4e33bdaf758cf7c035a8:{\"status\": \"PASS\", \"phase\": \"benchmark_tests\", \"detail\": \"\"}\n",
+      "stderr": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.23,
+      "task_id": 223,
+      "generation_status": "CODE_READY",
+      "finish_reason": "stop",
+      "source_folder": "/Users/shonalipeiris/neural-code-project/results/clarification_batch_v1/task_223"
+    },
+    {
+      "status": "PASS",
+      "phase": "benchmark_tests",
+      "detail": "",
+      "stdout": "Pass\n\nRESULT_efc7e35f449a420c93dfc93387f1e9c4:{\"status\": \"PASS\", \"phase\": \"benchmark_tests\", \"detail\": \"\"}\n",
+      "stderr": "",
+      "returncode": 0,
+      "elapsed_seconds": 0.26,
+      "task_id": 224,
+      "generation_status": "CODE_READY",
+      "finish_reason": "stop",
+      "source_folder": "/Users/shonalipeiris/neural-code-project/results/clarification_batch_v1/task_224"
+    }
+  ]
+}

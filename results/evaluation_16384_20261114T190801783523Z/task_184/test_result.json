@@ -1,0 +1,11 @@
+{
+  "status": "RUNTIME_ERROR",
+  "phase": "benchmark_tests",
+  "detail": "Traceback (most recent call last):\n  File \"<string>\", line 23, in <module>\n  File \"benchmark_tests.py\", line 8, in <module>\n  File \"benchmark_tests.py\", line 6, in test_check\n  File \"benchmark_tests.py\", line 2, in check\n  File \"generated_code.py\", line 45, in count_plane_sections\nIndexError: list index out of range\n",
+  "stdout": "\nRESULT_1e9b91859c3c4bf5908583844c8db29c:{\"status\": \"RUNTIME_ERROR\", \"phase\": \"benchmark_tests\", \"detail\": \"Traceback (most recent call last):\\n  File \\\"<string>\\\", line 23, in <module>\\n  File \\\"benchmark_tests.py\\\", line 8, in <module>\\n  File \\\"benchmark_tests.py\\\", line 6, in test_check\\n  File \\\"benchmark_tests.py\\\", line 2, in check\\n  File \\\"generated_code.py\\\", line 45, in count_plane_sections\\nIndexError: list index out of range\\n\"}\n",
+  "stderr": "",
+  "returncode": 0,
+  "elapsed_seconds": 0.33,
+  "task_id": 184,
+  "finish_reason": "stop"
+}

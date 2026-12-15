@@ -1,0 +1,11 @@
+{
+  "task_id": 224,
+  "status": "reviewed_candidate",
+  "original_prompt": "from typing import List\n\ndef find_words_same_row(words: List[str]) -> List[str]:\n    \"\"\"\n    This function returns words that can be typed using letters from the same row of an American keyboard.\n    The keyboard has three rows of characters:\n    1st row: \"qwertyuiop\"\n    2nd row: \"asdfghjkl\"\n    3rd row: \"zxcvbnm\"\n\n    Examples:\n    >>> find_words_same_row([\"Hello\", \"Alaska\", \"Dad\", \"Peace\"])\n    ['Alaska', 'Dad']\n    >>> find_words_same_row([\"omk\"])\n    []\n    >>> find_words_same_row([\"adsdf\", \"sfd\"])\n    ['adsdf', 'sfd']\n    \"\"\"",
+  "incomplete_prompt": "from typing import List\n\ndef find_words_same_row(words: List[str]) -> List[str]:\n    \"\"\"\n    This function returns words that can be typed using letters from the same row of an American keyboard.\n    The keyboard has three rows of characters:\n    1st row: \"qwertyuiop\"\n    2nd row: \"asdfghjkl\"\n    3rd row: \"zxcvbnm\"\n\n    Examples:\n    >>> find_words_same_row([\"omk\"])\n    []\n    >>> find_words_same_row([\"adsdf\", \"sfd\"])\n    ['adsdf', 'sfd']\n    \"\"\"",
+  "removed_requirement": "Treat uppercase and lowercase letters as the same keyboard key.",
+  "requirement_source": "The original example accepts Alaska and Dad despite listing the keyboard rows in lowercase.",
+  "other_edits": "Removed only the mixed-case example. Preserved keyboard rows and the two lowercase examples.",
+  "clarification_answer": "Ignore letter case when checking keyboard rows. Keep each returned word in its original spelling.",
+  "review_note": "The benchmark includes mixed-case words. The model may infer case-insensitive matching from ordinary keyboard knowledge."
+}

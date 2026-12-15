@@ -1,0 +1,20 @@
+{
+  "model": "qwen3.5:9b",
+  "messages": [
+    {
+      "role": "system",
+      "content": "Implement the requested Python function. Return the complete function and any required imports. Return only Python code, without Markdown fences or explanations."
+    },
+    {
+      "role": "user",
+      "content": "def remove_duplicates_list(lst: list) -> list:\n    \"\"\"Remove all duplicate elements from a list.\n    >>> remove_duplicates_list([1, 2, 3, 2, 4, 5, 1])\n    [1, 2, 3, 4, 5]\n    >>> remove_duplicates_list([\"apple\", \"banana\", \"apple\", \"cherry\"])\n    ['apple', 'banana', 'cherry']\n    \"\"\""
+    }
+  ],
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 16384,
+    "num_predict": 8192
+  },
+  "think": true
+}
