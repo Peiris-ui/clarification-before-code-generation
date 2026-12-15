@@ -1,6 +1,7 @@
 {
   "task_id": 88,
-  "status": "draft_for_review",
+  "status": "reviewed",
+  "final_review": "Reviewed by the author on 15 December 2026, after the final run. The prompts were not changed.",
   "original_prompt": "def count_matches(items: list[list[str]], rule_key: str, rule_value: str) -> int:\n    \"\"\"\n    Counts the number of items that match the given search rule.\n\n    >>> count_matches([[\"phone\",\"blue\",\"pixel\"],[\"computer\",\"silver\",\"lenovo\"],[\"phone\",\"gold\",\"iphone\"]], \"color\", \"silver\")\n    1\n    >>> count_matches([[\"phone\",\"blue\",\"pixel\"],[\"computer\",\"silver\",\"phone\"],[\"phone\",\"gold\",\"iphone\"]], \"type\", \"phone\")\n    2\n    >>> count_matches([[\"phone\",\"blue\",\"pixel\"],[\"computer\",\"silver\",\"lenovo\"],[\"phone\",\"gold\",\"iphone\"]], \"name\", \"iphone\")\n    1\n    >>> count_matches([[\"phone\",\"blue\",\"pixel\"],[\"computer\",\"silver\",\"lenovo\"],[\"phone\",\"gold\",\"iphone\"]], \"color\", \"blue\")\n    1\n    >>> count_matches([[\"phone\",\"blue\",\"pixel\"],[\"computer\",\"silver\",\"lenovo\"],[\"phone\",\"gold\",\"iphone\"]], \"name\", \"lenovo\")\n    1\n    \"\"\"\n",
   "incomplete_prompt": "def count_matches(items: list[list[str]], rule_key: str, rule_value: str) -> int:\n    \"\"\"\n    Counts the number of items that match the given search rule.\n    \"\"\"\n",
   "removed_requirement": "Each item is a list [type, color, name]; rule_key is 'type', 'color' or 'name' and selects that position; an item matches if the selected field equals rule_value.",

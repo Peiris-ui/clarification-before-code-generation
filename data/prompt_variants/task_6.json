@@ -1,6 +1,7 @@
 {
   "task_id": 6,
-  "status": "draft_for_review",
+  "status": "reviewed",
+  "final_review": "Reviewed by the author on 15 December 2026, after the final run. The prompts were not changed.",
   "original_prompt": "def count_queue_arrangements(total_kids: int, one_dollar_kids: int, two_dollar_kids: int) -> int:\n    \"\"\"Counts the number of ways a group of kids can queue up to buy tickets, ensuring the ticket seller can always give change.\n    - total_kids: Total number of kids.\n    - one_dollar_kids: Number of kids with exactly 1 dollar.\n    - two_dollar_kids: Number of kids with exactly 2 dollars.\n    The ticket seller has no change initially, and the ticket costs 1 dollar.\n    Different permutations of kids with the same amount are considered distinct arrangements.\n    Example:\n    >>> count_queue_arrangements(4, 2, 2)\n    8\n    \"\"\"",
   "incomplete_prompt": "def count_queue_arrangements(total_kids: int, one_dollar_kids: int, two_dollar_kids: int) -> int:\n    \"\"\"Counts the number of ways a group of kids can queue up to buy tickets, ensuring the ticket seller can always give change.\n    - total_kids: Total number of kids.\n    - one_dollar_kids: Number of kids with exactly 1 dollar.\n    - two_dollar_kids: Number of kids with exactly 2 dollars.\n    The ticket seller has no change initially, and the ticket costs 1 dollar.\n    \"\"\"",
   "removed_requirement": "Different permutations of kids with the same amount are considered distinct arrangements (the kids are different people).",

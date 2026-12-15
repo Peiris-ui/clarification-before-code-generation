@@ -1,6 +1,7 @@
 {
   "task_id": 8,
-  "status": "reviewed_candidate",
+  "status": "reviewed",
+  "final_review": "Reviewed by the author on 15 December 2026, after the final run. The prompts were not changed.",
   "original_prompt": "from typing import List\n\ndef max_product_partition(n: int, m: int) -> List[int]:\n    \"\"\"Finds m positive integers that sum up to n and have the maximum possible product. If multiple solutions exist, \n    returns the one with the lexicographically smallest sequence.\n    >>> max_product_partition(6, 3)\n    [2, 2, 2]\n    \"\"\"",
   "incomplete_prompt": "from typing import List\n\ndef max_product_partition(n: int, m: int) -> List[int]:\n    \"\"\"Finds m positive integers that sum up to n and have the maximum possible product.\n    >>> max_product_partition(6, 3)\n    [2, 2, 2]\n    \"\"\"\n",
   "removed_requirement": "If multiple solutions exist, return the lexicographically smallest sequence.",

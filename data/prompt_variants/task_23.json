@@ -1,6 +1,7 @@
 {
   "task_id": 23,
-  "status": "reviewed_candidate",
+  "status": "reviewed",
+  "final_review": "Reviewed by the author on 15 December 2026, after the final run. The prompts were not changed.",
   "original_prompt": "from typing import List\n\ndef min_path_sum(grid: List[List[int]]) -> int:\n    \"\"\"\n    Given a grid of non-negative integers grid, find the minimum sum of a path from the top-left corner to the bottom-right corner.\n    Each time, you can move either down or right by one step.\n\n    Args:\n        grid: A 2D list of non-negative integers.\n\n    Returns:\n        The minimum sum of a path from the top-left corner to the bottom-right corner.\n\n    Example 1:\n        >>> min_path_sum([[1,3,1],[1,5,1],[4,2,1]])\n        7\n        # Explanation: The minimum sum path is 1->3->1->1->1.\n\n    Example 2:\n        >>> min_path_sum([[1,2,3],[4,5,6]])\n        12\n    \"\"\"",
   "incomplete_prompt": "from typing import List\n\ndef min_path_sum(grid: List[List[int]]) -> int:\n    \"\"\"\n    Given a grid of non-negative integers grid, find the minimum sum\n    of a path from the top-left corner to the bottom-right corner.\n\n    Args:\n        grid: A 2D list of non-negative integers.\n\n    Returns:\n        The minimum sum of a path from the top-left corner\n        to the bottom-right corner.\n    \"\"\"\n",
   "removed_requirement": "Each move is one step down or one step right.",

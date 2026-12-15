@@ -1,6 +1,7 @@
 {
   "task_id": 174,
-  "status": "draft_for_review",
+  "status": "reviewed",
+  "final_review": "Reviewed by the author on 15 December 2026, after the final run. The prompts were not changed.",
   "original_prompt": "from typing import List, Tuple\n\ndef max_herb_value(T: int, M: int, herb_data: List[Tuple[int, int]]) -> int:\n    \"\"\"Calculate the maximum total value of herbs that can be collected within a given time constraint.\n    Each herb has a time requirement and a value.\n\n    Args:\n        T: Total time available for collecting herbs.\n        M: Number of herbs available.\n        herb_data: List of tuples, each containing time to collect a herb and its value.\n\n    Returns:\n        Maximum total value of herbs that can be collected within the time constraint.\n\n    Examples:\n        >>> max_herb_value(10, 2, [(5, 10), (4, 7)])\n        17\n        >>> max_herb_value(10, 3, [(3, 6), (4, 7), (2, 4)])\n        17\n    \"\"\"",
   "incomplete_prompt": "from typing import List, Tuple\n\ndef max_herb_value(T: int, M: int, herb_data: List[Tuple[int, int]]) -> int:\n    \"\"\"Calculate the maximum total value of herbs that can be collected within a given time constraint.\n    Each herb has a time requirement and a value.\n\n    Args:\n        T: Total time available for collecting herbs.\n        M: Number of herbs available.\n        herb_data: List of tuples, each containing time to collect a herb and its value.\n\n    Returns:\n        Maximum total value of herbs that can be collected within the time constraint.\n    \"\"\"\n",
   "removed_requirement": "Each herb can be collected at most once.",
